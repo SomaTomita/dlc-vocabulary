@@ -80,7 +80,6 @@
   },
   "course-042bdfc055756320": {
     "meanings": [
-      "close",
       "thick",
       "tight"
     ]
@@ -163,7 +162,6 @@
   },
   "course-0eccfe263668d171": {
     "meanings": [
-      "limburg",
       "netherlands",
       "north brabant"
     ]
@@ -193,7 +191,6 @@
   },
   "course-15f3b852d2465ae5": {
     "meanings": [
-      "limburg",
       "netherlands",
       "north brabant"
     ]
@@ -219,7 +216,6 @@
   "course-1beb68fbd75e50dc": {
     "meanings": [
       "friesland",
-      "limburg",
       "netherlands",
       "north brabant",
       "surname"
@@ -384,7 +380,8 @@
   "course-2e23f8b81d15612b": {
     "meanings": [
       "for",
-      "over"
+      "over",
+      "roundabout"
     ]
   },
   "course-2e430262c9aedd8e": {
@@ -456,6 +453,11 @@
       "twig"
     ]
   },
+  "course-34c0f35da836417f": {
+    "meanings": [
+      "type of small round bread bun"
+    ]
+  },
   "course-3568735c14bc4c65": {
     "meanings": [
       "belgium"
@@ -511,8 +513,7 @@
   },
   "course-3d9fc4bde7ceef05": {
     "meanings": [
-      "bar",
-      "close"
+      "bar"
     ]
   },
   "course-3e17c0d0d0bf5252": {
@@ -581,7 +582,7 @@
   },
   "course-484aab2f2cd0f77b": {
     "meanings": [
-      "pardon"
+      "excuse me"
     ]
   },
   "course-48fa221b8181d15d": {
@@ -678,12 +679,16 @@
   },
   "course-50921aabea9cbd4f": {
     "meanings": [
-      "limburg",
       "netherlands",
       "north brabant"
     ],
     "sounds": [
       "ɦɑu̯t"
+    ]
+  },
+  "course-509842b4ab3067cb": {
+    "meanings": [
+      "netherlands"
     ]
   },
   "course-512d0f29088c76da": {
@@ -733,7 +738,6 @@
   "course-52e8a95800e02017": {
     "meanings": [
       "friesland",
-      "limburg",
       "netherlands",
       "north brabant"
     ]
@@ -795,6 +799,11 @@
       "north brabant"
     ]
   },
+  "course-5977f4208c663f7c": {
+    "meanings": [
+      "take off"
+    ]
+  },
   "course-599e6dccb20ee7ee": {
     "meanings": [
       "bank",
@@ -825,7 +834,6 @@
   },
   "course-5b1dfbb58964ae86": {
     "meanings": [
-      "limburg",
       "netherlands",
       "north brabant"
     ]
@@ -1020,6 +1028,7 @@
     "meanings": [
       "location",
       "position",
+      "post office",
       "station",
       "surname"
     ]
@@ -1086,8 +1095,7 @@
   },
   "course-7807c93cedb3aa4e": {
     "meanings": [
-      "character",
-      "roll"
+      "character"
     ]
   },
   "course-7878a8f2eb2ee5b9": {
@@ -1218,7 +1226,6 @@
   },
   "course-88c0a2817d5440d9": {
     "meanings": [
-      "limburg",
       "netherlands",
       "rather",
       "very",
@@ -1263,6 +1270,11 @@
       "rather"
     ]
   },
+  "course-8f5c570f55dd7921": {
+    "meanings": [
+      "sandwich"
+    ]
+  },
   "course-90038b3e25c48431": {
     "meanings": [
       "netherlands"
@@ -1285,8 +1297,8 @@
   },
   "course-925cf4c82856eb81": {
     "meanings": [
-      "step",
-      "walk"
+      "march",
+      "step"
     ]
   },
   "course-934447d103c468d8": {
@@ -1389,6 +1401,11 @@
       "pot"
     ]
   },
+  "course-a00413d4f81f6cf8": {
+    "meanings": [
+      "intersection"
+    ]
+  },
   "course-a03adcf0ac8910d1": {
     "meanings": [
       "ask"
@@ -1424,7 +1441,6 @@
   },
   "course-a29a8b8314be2566": {
     "meanings": [
-      "limburg",
       "netherlands",
       "small"
     ]
@@ -1576,7 +1592,6 @@
   },
   "course-b22e3aa965c669d2": {
     "meanings": [
-      "limburg",
       "netherlands"
     ]
   },
@@ -1867,7 +1882,6 @@
   },
   "course-d86e5e937a1ca094": {
     "meanings": [
-      "limburg",
       "netherlands",
       "north brabant"
     ]
@@ -2029,7 +2043,8 @@
       "like",
       "plaza",
       "square",
-      "town"
+      "town",
+      "village"
     ]
   },
   "course-ec38063c881f0a5e": {
@@ -2039,7 +2054,6 @@
   },
   "course-ecd11d5e27ec4eba": {
     "meanings": [
-      "limburg",
       "netherlands"
     ]
   },
@@ -2134,7 +2148,6 @@
   },
   "course-f46d2a7680ecabd5": {
     "meanings": [
-      "limburg",
       "netherlands"
     ]
   },
@@ -2210,7 +2223,6 @@
   "de-berg-8c8cad": {
     "meanings": [
       "belgium",
-      "limburg",
       "netherlands",
       "north brabant",
       "reserve",
@@ -2255,8 +2267,6 @@
   },
   "de-straat-2ec1a4": {
     "meanings": [
-      "hamlet in roermond",
-      "limburg",
       "netherlands",
       "paved way",
       "straight"
@@ -2373,7 +2383,6 @@
     "meanings": [
       "big",
       "complete",
-      "limburg",
       "netherlands"
     ]
   },
@@ -2435,6 +2444,69 @@
   "kopen-255b97": {
     "meanings": [
       "purchase"
+    ]
+  },
+  "lesson-039a3ad499b3d0b4": {
+    "meanings": [
+      "friesland",
+      "netherlands",
+      "north brabant",
+      "surname"
+    ]
+  },
+  "lesson-1bd15c4d4420135c": {
+    "meanings": [
+      "assistant"
+    ]
+  },
+  "lesson-2ca4009104319f10": {
+    "meanings": [
+      "come into possession of"
+    ]
+  },
+  "lesson-547fade450994701": {
+    "meanings": [
+      "prepare",
+      "wait"
+    ]
+  },
+  "lesson-618be3624eb9baa7": {
+    "meanings": [
+      "netherlands"
+    ]
+  },
+  "lesson-875ddb59283b64af": {
+    "meanings": [
+      "apartment"
+    ]
+  },
+  "lesson-8861698cdd980157": {
+    "meanings": [
+      "move"
+    ]
+  },
+  "lesson-c163650a733d90f0": {
+    "meanings": [
+      "hallway",
+      "netherlands",
+      "north brabant"
+    ]
+  },
+  "lesson-c64f66074592667a": {
+    "meanings": [
+      "leave",
+      "position"
+    ]
+  },
+  "lesson-f1ae777299a0f54c": {
+    "meanings": [
+      "degree"
+    ]
+  },
+  "lesson-f8e1a3ce30d8e4d3": {
+    "meanings": [
+      "netherlands",
+      "north brabant"
     ]
   },
   "lopen-4396b7": {

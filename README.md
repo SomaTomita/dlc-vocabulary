@@ -2,7 +2,9 @@
 
 [Open practice](https://somatomita.github.io/dlc-vocabulary/)
 
-The deck has 2,144 study entries, including larger numbers from Lessons 9 and 10. A source review of 807 flagged readings confirmed 35 for the deck and ruled out 633. Another 139 OCR-only readings lacked source confirmation and were left out. Checking the original pages also recovered five entries outside that review set. The source index records 2,191 Dutch candidates and selected expressions.
+Choose Lesson 14 or Lesson 15 under Topics to practise vocabulary from those slides. Mixed practice cycles through four choices, listening, typing and flashcards in a single round. Word details include pronunciation, forms and related examples.
+
+The deck has 2,243 study entries. The source index records 2,272 Dutch candidates and expressions across 1,152 PDF pages. An earlier review of 807 flagged readings confirmed 35 for the deck and ruled out 633. Another 139 OCR-only readings lacked source confirmation and were left out.
 
 ## Development
 
@@ -10,7 +12,7 @@ Run `npm ci` and `npm run dev`. Run `npm run build` to validate the content and 
 
 ## Add cards
 
-Add a reviewed entry to `content/words.json`, with a stable ID and a source locator. Define reusable review groups in `content/review.json`. Keep IDs unchanged when correcting an existing card. Generate any missing audio, then run the build.
+Add a reviewed entry to `content/words.json`, with a stable ID and a source locator. Define reusable review groups in `content/review.json` and add card IDs to the lesson filters in `content/lessons.json`. Keep IDs unchanged when correcting an existing card. Generate any missing audio, then run the build.
 
 Audio is generated with the Belgian Flemish [Piper rdh medium voice](https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_BE/rdh/medium). The [Piper voice licensing notes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) identify the underlying rdh dataset as CC0. With Piper and ffmpeg installed, download the voice with `python -m piper.download_voices nl_BE-rdh-medium` and run `python scripts/generate-audio.py /path/to/nl_BE-rdh-medium.onnx`.
 

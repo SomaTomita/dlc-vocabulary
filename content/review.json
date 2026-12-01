@@ -581,5 +581,359 @@
         "you will; will you?"
       ]
     ]
+  },
+  "lesson-time": {
+    "title": "Time and duration",
+    "members": [
+      "hoe laat",
+      "hoe laat is het?",
+      "hoelang",
+      "tot hoe laat",
+      "halfvijf",
+      "het kwartier",
+      "anderhalf",
+      "anderhalve",
+      "anderhalf uur",
+      "anderhalve dag"
+    ],
+    "rows": [
+      [
+        "Clock time",
+        "Het is halfvijf.",
+        "It is half past four."
+      ],
+      [
+        "Starting time",
+        "De trein vertrekt om halfvijf.",
+        "The train leaves at half past four."
+      ],
+      [
+        "Time from now",
+        "over drie kwartier",
+        "in forty-five minutes"
+      ],
+      [
+        "End time",
+        "tot twaalf uur",
+        "until twelve o’clock"
+      ],
+      [
+        "Duration · het uur",
+        "anderhalf uur",
+        "an hour and a half"
+      ],
+      [
+        "Duration · de dag",
+        "anderhalve dag",
+        "a day and a half"
+      ]
+    ]
+  },
+  "lesson-questions": {
+    "title": "Questions with hoe",
+    "members": [
+      "hoe ver",
+      "hoe laat",
+      "hoe oud",
+      "hoe vaak",
+      "hoelang",
+      "hoeveel",
+      "tot hoe laat",
+      "tot wanneer"
+    ],
+    "rows": [
+      [
+        "Distance",
+        "Hoe ver is het station?",
+        "How far is the station?"
+      ],
+      [
+        "Age",
+        "Hoe oud ben je?",
+        "How old are you?"
+      ],
+      [
+        "Frequency",
+        "Hoe vaak ontbijt je?",
+        "How often do you have breakfast?"
+      ],
+      [
+        "Duration",
+        "Hoelang duurt de les?",
+        "How long does the lesson last?"
+      ],
+      [
+        "End time",
+        "Tot hoe laat duurt de les?",
+        "What time does the lesson finish?"
+      ]
+    ]
+  },
+  "lesson-separable-verbs": {
+    "title": "Separable verbs in sentences",
+    "members": [
+      "het scheidbaar werkwoord",
+      "opstaan",
+      "aantrekken",
+      "uittrekken",
+      "aandoen",
+      "uitdoen",
+      "meerijden",
+      "klaarstaan",
+      "oversteken"
+    ],
+    "rows": [
+      [
+        "Statement",
+        "Ik sta om zeven uur op.",
+        "I get up at seven."
+      ],
+      [
+        "Question",
+        "Sta je om zeven uur op?",
+        "Do you get up at seven?"
+      ],
+      [
+        "With a modal verb",
+        "Ik moet om zeven uur opstaan.",
+        "I have to get up at seven."
+      ],
+      [
+        "Clothes",
+        "Ik trek mijn jas aan.",
+        "I put on my coat."
+      ],
+      [
+        "Lights",
+        "Ik doe het licht uit.",
+        "I turn off the light."
+      ],
+      [
+        "Directions",
+        "Ik steek de straat over.",
+        "I cross the street."
+      ]
+    ]
+  },
+  "lesson-breakfast": {
+    "title": "Breakfast in Flanders",
+    "members": [
+      "het ontbijt",
+      "ontbijten",
+      "het broodje",
+      "de pistolet",
+      "de sandwich",
+      "de koffiekoek",
+      "het spiegelei",
+      "het spek",
+      "de ontbijtgranen"
+    ],
+    "rows": [
+      [
+        "Meal",
+        "het ontbijt",
+        "breakfast"
+      ],
+      [
+        "Action",
+        "Ik ontbijt elke ochtend.",
+        "I have breakfast every morning."
+      ],
+      [
+        "Crisp round roll",
+        "de pistolet",
+        "small crusty bread roll"
+      ],
+      [
+        "Soft roll",
+        "de sandwich",
+        "soft oblong bread roll"
+      ],
+      [
+        "Filled roll",
+        "het broodje",
+        "filled bread roll"
+      ],
+      [
+        "Pastry",
+        "de koffiekoek",
+        "breakfast pastry"
+      ]
+    ]
+  },
+  "lesson-help": {
+    "title": "Asking for help and thanking",
+    "members": [
+      "de hulp",
+      "om hulp vragen",
+      "pardon",
+      "excuseer",
+      "mag ik iets vragen?",
+      "kunt u mij helpen?",
+      "kun je mij helpen?",
+      "vraagt u maar",
+      "vraag maar",
+      "dank je",
+      "dank u wel",
+      "bedanken",
+      "bedankt",
+      "geen dank",
+      "graag gedaan"
+    ],
+    "rows": [
+      [
+        "Formal",
+        "Kunt u mij helpen, alstublieft?",
+        "Can you help me, please?"
+      ],
+      [
+        "Informal",
+        "Kun je mij helpen, alsjeblieft?",
+        "Can you help me, please?"
+      ],
+      [
+        "Formal response",
+        "Vraagt u maar.",
+        "Go ahead and ask."
+      ],
+      [
+        "Thanks",
+        "Dank u wel.",
+        "Thank you."
+      ],
+      [
+        "Response",
+        "Graag gedaan.",
+        "You’re welcome."
+      ]
+    ]
+  },
+  "lesson-directions": {
+    "title": "Asking for and giving directions",
+    "members": [
+      "de weg vragen",
+      "waar is het station?",
+      "het kruispunt",
+      "de rotonde",
+      "het rondpunt",
+      "het zebrapad",
+      "de zebra",
+      "het verkeerslicht",
+      "linksaf",
+      "rechtsaf",
+      "rechtdoor",
+      "de linkerkant",
+      "de rechterkant",
+      "oversteken",
+      "het einde",
+      "eerste straat links",
+      "tweede straat links",
+      "eerste straat rechts",
+      "tweede straat rechts"
+    ],
+    "rows": [
+      [
+        "Ask",
+        "Waar is het station, alstublieft?",
+        "Where is the station, please?"
+      ],
+      [
+        "Straight",
+        "U gaat rechtdoor.",
+        "Go straight ahead."
+      ],
+      [
+        "Turn",
+        "U neemt de eerste straat links.",
+        "Take the first street on the left."
+      ],
+      [
+        "Cross",
+        "U steekt de straat over.",
+        "Cross the street."
+      ],
+      [
+        "Landmark",
+        "Aan de rechterkant van de straat ligt de kerk.",
+        "The church is on the right-hand side of the street."
+      ]
+    ]
+  },
+  "lesson-traffic": {
+    "title": "Traffic signs and modal verbs",
+    "members": [
+      "het verkeersbord",
+      "het verkeerslicht",
+      "parkeren",
+      "tanken",
+      "inrijden",
+      "moeten",
+      "mogen",
+      "kunnen"
+    ],
+    "rows": [
+      [
+        "Required",
+        "U moet hier stoppen.",
+        "You must stop here."
+      ],
+      [
+        "Not allowed",
+        "Hier mag u niet parkeren.",
+        "You may not park here."
+      ],
+      [
+        "Possible",
+        "U kan hier tanken.",
+        "You can refuel here."
+      ]
+    ]
+  },
+  "lesson-housing": {
+    "title": "Floors and rooms in a home",
+    "members": [
+      "het huis",
+      "het appartement",
+      "de studio",
+      "de studentenkamer",
+      "de verdieping",
+      "het gelijkvloers",
+      "de eerste verdieping",
+      "de kelder",
+      "de zolder",
+      "de woonkamer",
+      "de living",
+      "de slaapkamer",
+      "de eetkamer",
+      "de trap",
+      "de lift"
+    ],
+    "rows": [
+      [
+        "Below ground",
+        "de kelder",
+        "basement"
+      ],
+      [
+        "Ground level",
+        "het gelijkvloers",
+        "ground floor"
+      ],
+      [
+        "One floor up",
+        "de eerste verdieping",
+        "first floor above ground level"
+      ],
+      [
+        "Under the roof",
+        "de zolder",
+        "attic"
+      ],
+      [
+        "Getting upstairs",
+        "Ik neem de trap.",
+        "I take the stairs."
+      ]
+    ]
   }
 }

@@ -652,5 +652,350 @@
   },
   "zijn-bb07d1": {
     "en": "to be; his (possessive)"
+  },
+  "course-95369c6107bb6bca": {
+    "nl": "het broodje",
+    "en": "filled bread roll, sandwich"
+  },
+  "course-2fd04f3bd8f35acd": {
+    "en": "filled bread rolls, sandwiches",
+    "forms": [
+      {
+        "label": "Base form",
+        "text": "het broodje"
+      }
+    ]
+  },
+  "course-75ce36e13b32cf0c": {
+    "nl": "de koffiekoek",
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de koffiekoeken"
+      }
+    ]
+  },
+  "course-8f5c570f55dd7921": {
+    "nl": "de sandwich",
+    "en": "soft oblong bread roll (Belgian Dutch)",
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de sandwiches"
+      }
+    ]
+  },
+  "course-e25f64295614b2f8": {
+    "en": "soft oblong bread rolls (Belgian Dutch)",
+    "forms": [
+      {
+        "label": "Base form",
+        "text": "de sandwich"
+      }
+    ]
+  },
+  "course-9b0c749272648e75": {
+    "nl": "de ontbijtgranen",
+    "en": "breakfast cereal"
+  },
+  "course-e1b4e88e1eae11ed": {
+    "nl": "het spek",
+    "en": "bacon"
+  },
+  "course-e648d7f3141ade66": {
+    "en": "drinking glass"
+  },
+  "course-aac58e1869ef308a": {
+    "nl": "het kopje",
+    "en": "small cup",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 52"
+    }
+  },
+  "course-a44c82a6449dbb59": {
+    "en": "small cups",
+    "forms": [
+      {
+        "label": "Base form",
+        "text": "het kopje"
+      }
+    ]
+  },
+  "course-34c0f35da836417f": {
+    "en": "small crusty round bread roll (Belgian Dutch)"
+  },
+  "course-e1fc3de5af884ddc": {
+    "en": "game piece, pawn",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 7"
+    }
+  },
+  "course-5c566addabaffd8f": {
+    "en": "stem of a word (grammar)"
+  },
+  "course-925cf4c82856eb81": {
+    "en": "to walk (Belgian Dutch)"
+  },
+  "course-19ea4ac2e1a53b12": {
+    "en": "different, differently"
+  },
+  "course-0836cbbef7ae5b6b": {
+    "en": "trees",
+    "kind": "noun",
+    "forms": [
+      {
+        "label": "Base form",
+        "text": "de boom"
+      }
+    ]
+  },
+  "course-7f5f3945666fb10f": {
+    "en": "things",
+    "kind": "noun",
+    "forms": [
+      {
+        "label": "Base form",
+        "text": "het ding"
+      }
+    ]
+  },
+  "course-269aa33b536da917": {
+    "nl": "Vlaamse",
+    "en": "Flemish (attributive form)",
+    "kind": "adjective",
+    "forms": []
+  },
+  "course-5977f4208c663f7c": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik doe uit"
+      },
+      {
+        "label": "Past",
+        "text": "deed uit"
+      },
+      {
+        "label": "Past participle",
+        "text": "uitgedaan"
+      }
+    ],
+    "en": "to turn off (e.g. a light)"
+  },
+  "course-a344d9a6110bdc78": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik doe aan"
+      },
+      {
+        "label": "Past",
+        "text": "deed aan"
+      },
+      {
+        "label": "Past participle",
+        "text": "aangedaan"
+      }
+    ]
+  },
+  "course-d8a77779149a1a53": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik trek aan"
+      },
+      {
+        "label": "Past",
+        "text": "trok aan"
+      },
+      {
+        "label": "Past participle",
+        "text": "aangetrokken"
+      }
+    ]
+  },
+  "course-e44dbc601c94780b": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik trek uit"
+      },
+      {
+        "label": "Past",
+        "text": "trok uit"
+      },
+      {
+        "label": "Past participle",
+        "text": "uitgetrokken"
+      }
+    ]
+  },
+  "course-2c6ce33e214319a2": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik rijd mee"
+      },
+      {
+        "label": "Past",
+        "text": "reed mee"
+      },
+      {
+        "label": "Past participle",
+        "text": "meegereden"
+      }
+    ]
+  },
+  "course-408c2ba4ac46806d": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik blijf thuis"
+      },
+      {
+        "label": "Past",
+        "text": "bleef thuis"
+      },
+      {
+        "label": "Past participle",
+        "text": "thuisgebleven"
+      }
+    ]
+  },
+  "course-6b11a99a6c1d2997": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik kom thuis"
+      },
+      {
+        "label": "Past",
+        "text": "kwam thuis"
+      },
+      {
+        "label": "Past participle",
+        "text": "thuisgekomen"
+      }
+    ]
+  },
+  "course-7f373ccd5c4d75fe": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik spreek af"
+      },
+      {
+        "label": "Past",
+        "text": "sprak af"
+      },
+      {
+        "label": "Past participle",
+        "text": "afgesproken"
+      }
+    ]
+  },
+  "course-dd8aafb639004e18": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik bel op"
+      },
+      {
+        "label": "Past",
+        "text": "belde op"
+      },
+      {
+        "label": "Past participle",
+        "text": "opgebeld"
+      }
+    ]
+  },
+  "course-3625ca8fe6d90b72": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik schrijf op"
+      },
+      {
+        "label": "Past",
+        "text": "schreef op"
+      },
+      {
+        "label": "Past participle",
+        "text": "opgeschreven"
+      }
+    ]
+  },
+  "course-509842b4ab3067cb": {
+    "nl": "het einde",
+    "en": "end",
+    "kind": "noun",
+    "dictionary": "einde",
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de einden"
+      }
+    ],
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 68"
+    }
+  },
+  "course-fa066c66474c2d56": {
+    "en": "intersection, crossroads",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 45"
+    }
+  },
+  "course-210760fba8185013": {
+    "en": "desk, home office",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 77"
+    }
+  },
+  "course-3e17c0d0d0bf5252": {
+    "en": "hallway, corridor",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 77"
+    }
+  },
+  "course-2f05d4b689d270ca": {
+    "en": "bathtub",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 81"
+    }
+  },
+  "course-fe397e2192f3f3b7": {
+    "en": "excuse me",
+    "kind": "phrase",
+    "forms": [],
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    }
+  },
+  "course-f655427ea405d9c5": {
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik steek over"
+      },
+      {
+        "label": "Past",
+        "text": "stak over"
+      },
+      {
+        "label": "Past participle",
+        "text": "overgestoken"
+      }
+    ],
+    "en": "to cross (e.g. a street)"
   }
 }

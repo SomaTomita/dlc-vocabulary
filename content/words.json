@@ -4297,6 +4297,14 @@
     "en": "to turn on (e.g. a light)",
     "forms": [
       {
+        "label": "Present",
+        "text": "ik doe aan"
+      },
+      {
+        "label": "Past",
+        "text": "deed aan"
+      },
+      {
         "label": "Past participle",
         "text": "aangedaan"
       }
@@ -4347,7 +4355,20 @@
     "nl": "aantrekken",
     "kind": "verb",
     "en": "to put on (clothes)",
-    "forms": [],
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik trek aan"
+      },
+      {
+        "label": "Past",
+        "text": "trok aan"
+      },
+      {
+        "label": "Past participle",
+        "text": "aangetrokken"
+      }
+    ],
     "groups": [],
     "topic": "Course vocabulary",
     "id": "course-d8a77779149a1a53",
@@ -4822,7 +4843,20 @@
     "nl": "afspreken",
     "kind": "verb",
     "en": "to arrange to meet",
-    "forms": [],
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik spreek af"
+      },
+      {
+        "label": "Past",
+        "text": "sprak af"
+      },
+      {
+        "label": "Past participle",
+        "text": "afgesproken"
+      }
+    ],
     "groups": [],
     "topic": "Course vocabulary",
     "id": "course-7f373ccd5c4d75fe",
@@ -5140,7 +5174,7 @@
   {
     "nl": "anders",
     "kind": "word",
-    "en": "otherwise",
+    "en": "different, differently",
     "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
@@ -5881,7 +5915,7 @@
   {
     "nl": "het bad",
     "kind": "noun",
-    "en": "bath (object)",
+    "en": "bathtub",
     "forms": [
       {
         "label": "Plural",
@@ -5893,8 +5927,8 @@
     "dictionary": "bad",
     "id": "course-2f05d4b689d270ca",
     "source": {
-      "file": "Dutch Language and Cultures_Les 12_19-11-26.pdf",
-      "location": "p. 55"
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 81"
     }
   },
   {
@@ -7557,9 +7591,14 @@
   },
   {
     "nl": "bomen",
-    "kind": "verb",
-    "en": "to close/shut with a beam",
-    "forms": [],
+    "kind": "noun",
+    "en": "trees",
+    "forms": [
+      {
+        "label": "Base form",
+        "text": "de boom"
+      }
+    ],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bomen",
@@ -8081,9 +8120,9 @@
     }
   },
   {
-    "nl": "broodje",
+    "nl": "het broodje",
     "kind": "noun",
-    "en": "sandwich or roll (shortened raised biscuit or bread)",
+    "en": "filled bread roll, sandwich",
     "forms": [
       {
         "label": "Plural",
@@ -8102,11 +8141,11 @@
   {
     "nl": "broodjes",
     "kind": "noun",
-    "en": "sandwich or roll (shortened raised biscuit or bread) (plural)",
+    "en": "filled bread rolls, sandwiches",
     "forms": [
       {
         "label": "Base form",
-        "text": "broodje"
+        "text": "het broodje"
       }
     ],
     "groups": [],
@@ -8264,7 +8303,7 @@
   {
     "nl": "het bureau",
     "kind": "noun",
-    "en": "desk",
+    "en": "desk, home office",
     "forms": [
       {
         "label": "Plural",
@@ -8276,8 +8315,8 @@
     "dictionary": "bureau",
     "id": "course-210760fba8185013",
     "source": {
-      "file": "Dutch Language and Cultures_Les 11_17-11-26.pdf",
-      "location": "p. 87"
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 77"
     }
   },
   {
@@ -10525,12 +10564,12 @@
   },
   {
     "nl": "dingen",
-    "kind": "verb",
-    "en": "to solicit",
+    "kind": "noun",
+    "en": "things",
     "forms": [
       {
-        "label": "Past participle",
-        "text": "gedongen"
+        "label": "Base form",
+        "text": "het ding"
       }
     ],
     "groups": [],
@@ -11659,17 +11698,22 @@
     }
   },
   {
-    "nl": "Einde",
-    "kind": "word",
-    "en": "a hamlet in Roermond, Limburg, Netherlands",
-    "forms": [],
+    "nl": "het einde",
+    "kind": "noun",
+    "en": "end",
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de einden"
+      }
+    ],
     "groups": [],
     "topic": "Course vocabulary",
-    "dictionary": "Einde",
+    "dictionary": "einde",
     "id": "course-509842b4ab3067cb",
     "source": {
-      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
-      "location": "p. 37"
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 68"
     }
   },
   {
@@ -12190,21 +12234,16 @@
   },
   {
     "nl": "excuseer",
-    "kind": "verb",
-    "en": "to excuse, to pardon, to forgive (inflected form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "excuseren"
-      }
-    ],
+    "kind": "phrase",
+    "en": "excuse me",
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "excuseren",
     "id": "course-fe397e2192f3f3b7",
     "source": {
-      "file": "Dutch Language and Cultures_Les 11_17-11-26.pdf",
-      "location": "p. 47"
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
     }
   },
   {
@@ -13090,7 +13129,7 @@
   {
     "nl": "de gang",
     "kind": "noun",
-    "en": "passageway, alley",
+    "en": "hallway, corridor",
     "forms": [
       {
         "label": "Plural",
@@ -13102,8 +13141,8 @@
     "dictionary": "gang",
     "id": "course-3e17c0d0d0bf5252",
     "source": {
-      "file": "Dutch Language and Cultures_Les 12_19-11-26.pdf",
-      "location": "p. 55"
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 77"
     }
   },
   {
@@ -13759,7 +13798,7 @@
   {
     "nl": "het glas",
     "kind": "noun",
-    "en": "glass (material)",
+    "en": "drinking glass",
     "forms": [
       {
         "label": "Plural",
@@ -18420,10 +18459,15 @@
     }
   },
   {
-    "nl": "koffiekoek",
+    "nl": "de koffiekoek",
     "kind": "noun",
     "en": "breakfast pastry",
-    "forms": [],
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de koffiekoeken"
+      }
+    ],
     "groups": [],
     "topic": "Course vocabulary",
     "id": "course-75ce36e13b32cf0c",
@@ -18657,9 +18701,9 @@
     }
   },
   {
-    "nl": "kopje",
+    "nl": "het kopje",
     "kind": "noun",
-    "en": "an act of rubbing one's face on someone or something to spread pheromones",
+    "en": "small cup",
     "forms": [
       {
         "label": "Plural",
@@ -18671,18 +18715,18 @@
     "dictionary": "kopje",
     "id": "course-aac58e1869ef308a",
     "source": {
-      "file": "Dutch Language and Cultures_Les 10_12-11-26.pdf",
-      "location": "p. 75"
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 52"
     }
   },
   {
     "nl": "kopjes",
     "kind": "noun",
-    "en": "an act of rubbing one's face on someone or something to spread pheromones (plural)",
+    "en": "small cups",
     "forms": [
       {
         "label": "Base form",
-        "text": "kopje"
+        "text": "het kopje"
       }
     ],
     "groups": [],
@@ -18997,7 +19041,7 @@
   {
     "nl": "het kruispunt",
     "kind": "noun",
-    "en": "intersection of lines",
+    "en": "intersection, crossroads",
     "forms": [
       {
         "label": "Plural",
@@ -19009,8 +19053,8 @@
     "dictionary": "kruispunt",
     "id": "course-fa066c66474c2d56",
     "source": {
-      "file": "Lijst preposities.pdf",
-      "location": "p. 2"
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 45"
     }
   },
   {
@@ -21639,6 +21683,14 @@
     "kind": "verb",
     "en": "to ride along, to ride a vehicle as a passenger",
     "forms": [
+      {
+        "label": "Present",
+        "text": "ik rijd mee"
+      },
+      {
+        "label": "Past",
+        "text": "reed mee"
+      },
       {
         "label": "Past participle",
         "text": "meegereden"
@@ -24553,9 +24605,9 @@
     }
   },
   {
-    "nl": "ontbijtgranen",
+    "nl": "de ontbijtgranen",
     "kind": "noun",
-    "en": "a breakfast cereal",
+    "en": "breakfast cereal",
     "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
@@ -24866,6 +24918,14 @@
     "en": "to call (up) (to contact by telephone)",
     "forms": [
       {
+        "label": "Present",
+        "text": "ik bel op"
+      },
+      {
+        "label": "Past",
+        "text": "belde op"
+      },
+      {
         "label": "Past participle",
         "text": "opgebeld"
       }
@@ -25032,6 +25092,14 @@
     "kind": "verb",
     "en": "to write down",
     "forms": [
+      {
+        "label": "Present",
+        "text": "ik schrijf op"
+      },
+      {
+        "label": "Past",
+        "text": "schreef op"
+      },
       {
         "label": "Past participle",
         "text": "opgeschreven"
@@ -25337,8 +25405,16 @@
   {
     "nl": "oversteken",
     "kind": "verb",
-    "en": "to cross, to traverse",
+    "en": "to cross (e.g. a street)",
     "forms": [
+      {
+        "label": "Present",
+        "text": "ik steek over"
+      },
+      {
+        "label": "Past",
+        "text": "stak over"
+      },
       {
         "label": "Past participle",
         "text": "overgestoken"
@@ -26178,7 +26254,7 @@
   {
     "nl": "de pion",
     "kind": "noun",
-    "en": "pawn",
+    "en": "game piece, pawn",
     "forms": [
       {
         "label": "Plural",
@@ -26190,8 +26266,8 @@
     "dictionary": "pion",
     "id": "course-e1fc3de5af884ddc",
     "source": {
-      "file": "Dutch Language and Cultures_Les 5_13-10-26.pdf",
-      "location": "p. 17"
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 7"
     }
   },
   {
@@ -26216,7 +26292,7 @@
   {
     "nl": "de pistolet",
     "kind": "noun",
-    "en": "a type of small round bread bun",
+    "en": "small crusty round bread roll (Belgian Dutch)",
     "forms": [
       {
         "label": "Plural",
@@ -28414,10 +28490,15 @@
     }
   },
   {
-    "nl": "sandwich",
+    "nl": "de sandwich",
     "kind": "noun",
-    "en": "sandwich",
-    "forms": [],
+    "en": "soft oblong bread roll (Belgian Dutch)",
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de sandwiches"
+      }
+    ],
     "groups": [],
     "topic": "Course vocabulary",
     "id": "course-8f5c570f55dd7921",
@@ -28430,8 +28511,13 @@
   {
     "nl": "sandwiches",
     "kind": "noun",
-    "en": "sandwiches",
-    "forms": [],
+    "en": "soft oblong bread rolls (Belgian Dutch)",
+    "forms": [
+      {
+        "label": "Base form",
+        "text": "de sandwich"
+      }
+    ],
     "groups": [],
     "topic": "Course vocabulary",
     "id": "course-e25f64295614b2f8",
@@ -29696,7 +29782,7 @@
     }
   },
   {
-    "nl": "spek",
+    "nl": "het spek",
     "kind": "noun",
     "en": "bacon",
     "forms": [
@@ -30086,7 +30172,7 @@
   {
     "nl": "de stam",
     "kind": "noun",
-    "en": "trunk of a tree",
+    "en": "stem of a word (grammar)",
     "forms": [
       {
         "label": "Plural",
@@ -30157,7 +30243,7 @@
   {
     "nl": "stappen",
     "kind": "verb",
-    "en": "to march",
+    "en": "to walk (Belgian Dutch)",
     "forms": [
       {
         "label": "Past participle",
@@ -31725,6 +31811,14 @@
     "en": "to stay at home",
     "forms": [
       {
+        "label": "Present",
+        "text": "ik blijf thuis"
+      },
+      {
+        "label": "Past",
+        "text": "bleef thuis"
+      },
+      {
         "label": "Past participle",
         "text": "thuisgebleven"
       }
@@ -31743,6 +31837,14 @@
     "kind": "verb",
     "en": "to come home",
     "forms": [
+      {
+        "label": "Present",
+        "text": "ik kom thuis"
+      },
+      {
+        "label": "Past",
+        "text": "kwam thuis"
+      },
       {
         "label": "Past participle",
         "text": "thuisgekomen"
@@ -32745,8 +32847,16 @@
   {
     "nl": "uitdoen",
     "kind": "verb",
-    "en": "to take off (clothes)",
+    "en": "to turn off (e.g. a light)",
     "forms": [
+      {
+        "label": "Present",
+        "text": "ik doe uit"
+      },
+      {
+        "label": "Past",
+        "text": "deed uit"
+      },
       {
         "label": "Past participle",
         "text": "uitgedaan"
@@ -32860,6 +32970,14 @@
     "kind": "verb",
     "en": "to take off (clothes)",
     "forms": [
+      {
+        "label": "Present",
+        "text": "ik trek uit"
+      },
+      {
+        "label": "Past",
+        "text": "trok uit"
+      },
       {
         "label": "Past participle",
         "text": "uitgetrokken"
@@ -34210,15 +34328,10 @@
     }
   },
   {
-    "nl": "de Vlaamse",
-    "kind": "noun",
-    "en": "a Flemish woman",
-    "forms": [
-      {
-        "label": "Plural",
-        "text": "de Vlaamsen"
-      }
-    ],
+    "nl": "Vlaamse",
+    "kind": "adjective",
+    "en": "Flemish (attributive form)",
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Vlaamse",
@@ -38175,5 +38288,1593 @@
     "forms": [],
     "groups": [],
     "imported": true
+  },
+  {
+    "id": "lesson-ac16cdbdb764e154",
+    "nl": "hoe laat is het?",
+    "en": "what time is it?",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 6"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-2d6f4e126c79e643",
+    "nl": "kwart over vier",
+    "en": "quarter past four",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 6"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-62cdb50ec4d16767",
+    "nl": "over tien minuten",
+    "en": "in ten minutes",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 7"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-0befefb05b58004e",
+    "nl": "over drie kwartier",
+    "en": "in forty-five minutes",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 8"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-9e9b6c51e4dec836",
+    "nl": "kwart over negen",
+    "en": "quarter past nine",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 9"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-83477a2c374e8e30",
+    "nl": "tot twaalf uur",
+    "en": "until twelve o’clock",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 10"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-1086c01f73cfefba",
+    "nl": "anderhalf uur",
+    "en": "an hour and a half",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 13"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-7dffc65113802a6c",
+    "nl": "anderhalve dag",
+    "en": "a day and a half",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 13"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-e946f12ed04d7cef",
+    "nl": "een douche nemen",
+    "en": "to take a shower",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 16"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-e3049a706c2e2c3a",
+    "nl": "hoe ver",
+    "en": "how far",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 20"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-3390cd5adaa302c5",
+    "nl": "hoe oud",
+    "en": "how old",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 21"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-95e74b5ffb235857",
+    "nl": "hoe laat",
+    "en": "what time",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 21"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-939d2d5517b40437",
+    "nl": "hoe vaak",
+    "en": "how often",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 21"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-be169cb71c05bbd0",
+    "nl": "tot wanneer",
+    "en": "until when",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 21"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-489b59bb9eb29f33",
+    "nl": "tot hoe laat",
+    "en": "until what time",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 21"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-0c9e60f5dfdab8ad",
+    "nl": "twee keer per dag",
+    "en": "twice a day",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 27"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-1a95d7454c910a65",
+    "nl": "tien minuten stappen",
+    "en": "a ten-minute walk",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 29"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-d3d93bad8f72ba97",
+    "nl": "wakker worden",
+    "en": "to wake up",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 32"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-51873aa7e1a82094",
+    "nl": "honger hebben",
+    "en": "to be hungry",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 32"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-b4dea523459b301a",
+    "nl": "vast en zeker",
+    "en": "for sure",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 32"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-5d9a1c0f970137a4",
+    "nl": "spek met eieren",
+    "en": "bacon and eggs",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 50"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-1a46ef3e7223bf9b",
+    "nl": "je tanden poetsen",
+    "en": "to brush your teeth",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 56"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-912c14f1b0ca4f6e",
+    "nl": "het scheidbaar werkwoord",
+    "en": "separable verb",
+    "kind": "noun",
+    "topic": "Course vocabulary",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 62"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de scheidbare werkwoorden"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-547fade450994701",
+    "nl": "klaarstaan",
+    "en": "to be ready",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 78"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik sta klaar"
+      },
+      {
+        "label": "Past",
+        "text": "stond klaar"
+      },
+      {
+        "label": "Past participle",
+        "text": "klaargestaan"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-d8dbef8bb42de290",
+    "nl": "binnenkomen",
+    "en": "to come in",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 79"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik kom binnen"
+      },
+      {
+        "label": "Past",
+        "text": "kwam binnen"
+      },
+      {
+        "label": "Past participle",
+        "text": "binnengekomen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-057eebd847c9d31e",
+    "nl": "op tijd",
+    "en": "on time",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 80"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-ddba9ed2446da71b",
+    "nl": "voorbereiden",
+    "en": "to prepare",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
+      "location": "p. 81"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik bereid voor"
+      },
+      {
+        "label": "Past",
+        "text": "bereidde voor"
+      },
+      {
+        "label": "Past participle",
+        "text": "voorbereid"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-8861698cdd980157",
+    "nl": "verplaatsen",
+    "en": "to move something",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 7"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik verplaats"
+      },
+      {
+        "label": "Past",
+        "text": "verplaatste"
+      },
+      {
+        "label": "Past participle",
+        "text": "verplaatst"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-cdf91f3d8bba6d71",
+    "nl": "het appelsap",
+    "en": "apple juice",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 13"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-33983329c41084cf",
+    "nl": "te huur",
+    "en": "for rent",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 14"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-1bd15c4d4420135c",
+    "nl": "de hulp",
+    "en": "help, assistance",
+    "kind": "noun",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-73fadff85bc952b1",
+    "nl": "om hulp vragen",
+    "en": "to ask for help",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-bd0682098dd9d4b8",
+    "nl": "mag ik iets vragen?",
+    "en": "may I ask a question?",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-e707a8c71b0b8fd4",
+    "nl": "kunt u mij helpen?",
+    "en": "can you help me? (formal)",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-a5001df221e58c27",
+    "nl": "kun je mij helpen?",
+    "en": "can you help me? (informal)",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-59857f87b492e4ef",
+    "nl": "vraagt u maar",
+    "en": "go ahead and ask (formal)",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-28ad81dec1273fe5",
+    "nl": "vraag maar",
+    "en": "go ahead and ask (informal)",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-5824ab38ef4c506f",
+    "nl": "pardon",
+    "en": "excuse me, pardon me",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 42"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-710ca91fc316ff8f",
+    "nl": "de weg vragen",
+    "en": "to ask for directions",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 43"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-843670b881f8e09e",
+    "nl": "waar is het station?",
+    "en": "where is the station?",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 43"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-4b4b896ff3648f37",
+    "nl": "ik zoek het station",
+    "en": "I’m looking for the station",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 43"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-f4a7f69d9d363cb7",
+    "nl": "dank u wel",
+    "en": "thank you (formal)",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 44"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-029e49f0182ef25c",
+    "nl": "geen dank",
+    "en": "you’re welcome, don’t mention it",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 44"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-55ae7836f693440d",
+    "nl": "graag gedaan",
+    "en": "you’re welcome, don’t mention it",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 44"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-2690d931f187a97b",
+    "nl": "bedanken",
+    "en": "to thank",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 44"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik bedank"
+      },
+      {
+        "label": "Past",
+        "text": "bedankte"
+      },
+      {
+        "label": "Past participle",
+        "text": "bedankt"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-9424fc4cb2ccf0bb",
+    "nl": "de rotonde",
+    "en": "roundabout",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 45"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de rotondes"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-536fd9fd396536b6",
+    "nl": "het rondpunt",
+    "en": "roundabout (Belgian Dutch)",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 45"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de rondpunten"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-d719d598b1b690e9",
+    "nl": "het zebrapad",
+    "en": "zebra crossing, crosswalk",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 45"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de zebrapaden"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-8b0cfe074449d58d",
+    "nl": "de zebra",
+    "en": "zebra crossing (short for zebrapad)",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 45"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de zebra’s"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-039a3ad499b3d0b4",
+    "nl": "de hoek",
+    "en": "corner",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 46"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de hoeken"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-d0eedee802e92add",
+    "nl": "het verkeerslicht",
+    "en": "traffic light",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 46"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de verkeerslichten"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-111f789610223c32",
+    "nl": "je gaat rechtdoor",
+    "en": "go straight ahead",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 46"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-bd6b31a8da5595dc",
+    "nl": "ik steek de straat over",
+    "en": "I cross the street",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 46"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-546c1433e56b63fd",
+    "nl": "eerste straat links",
+    "en": "first street on the left",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 47"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-b98757ad59469255",
+    "nl": "tweede straat links",
+    "en": "second street on the left",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 47"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-405748e3e2d77ad8",
+    "nl": "eerste straat rechts",
+    "en": "first street on the right",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 48"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-5a506c8e1c2f5e73",
+    "nl": "tweede straat rechts",
+    "en": "second street on the right",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 48"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-92094a3f2b441a10",
+    "nl": "linksaf",
+    "en": "to the left when turning",
+    "kind": "word",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 50"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-5bc74f2880716198",
+    "nl": "rechtsaf",
+    "en": "to the right when turning",
+    "kind": "word",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 50"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-09b8c61fac327dfb",
+    "nl": "schuin",
+    "en": "diagonally, at an angle",
+    "kind": "word",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 50"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-813eb7d7acbce781",
+    "nl": "de linkerkant",
+    "en": "left-hand side",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 50"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de linkerkanten"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-b9af10179c70b38e",
+    "nl": "de rechterkant",
+    "en": "right-hand side",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 50"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de rechterkanten"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-8f39c089e8e08999",
+    "nl": "tot aan",
+    "en": "as far as, up to",
+    "kind": "preposition",
+    "topic": "Prepositions",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 50"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-6a856cfb6296489e",
+    "nl": "op het einde van de straat",
+    "en": "at the end of the street",
+    "kind": "phrase",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 52"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-27ec56af399a7e62",
+    "nl": "het verkeersbord",
+    "en": "road sign",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 54"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de verkeersborden"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-02cb431196fd4665",
+    "nl": "tanken",
+    "en": "to refuel",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 61"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik tank"
+      },
+      {
+        "label": "Past",
+        "text": "tankte"
+      },
+      {
+        "label": "Past participle",
+        "text": "getankt"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-c64f66074592667a",
+    "nl": "parkeren",
+    "en": "to park",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 63"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik parkeer"
+      },
+      {
+        "label": "Past",
+        "text": "parkeerde"
+      },
+      {
+        "label": "Past participle",
+        "text": "geparkeerd"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-51def0ac97b09e4b",
+    "nl": "dichtbij",
+    "en": "nearby, close by",
+    "kind": "word",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 65"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-d889c501c6d974a7",
+    "nl": "het postkantoor",
+    "en": "post office",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 65"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de postkantoren"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-f8e1a3ce30d8e4d3",
+    "nl": "de winkelstraat",
+    "en": "shopping street",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 65"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de winkelstraten"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-ec62ae48e7078543",
+    "nl": "inrijden",
+    "en": "to drive into",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 68"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik rijd in"
+      },
+      {
+        "label": "Past",
+        "text": "reed in"
+      },
+      {
+        "label": "Past participle",
+        "text": "ingereden"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-0fcf10974709ec67",
+    "nl": "geloven",
+    "en": "to believe",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 68"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik geloof"
+      },
+      {
+        "label": "Past",
+        "text": "geloofde"
+      },
+      {
+        "label": "Past participle",
+        "text": "geloofd"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-cf699d661b15a445",
+    "nl": "jammer",
+    "en": "what a pity, too bad",
+    "kind": "phrase",
+    "topic": "Essentials",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 68"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-2ca4009104319f10",
+    "nl": "krijgen",
+    "en": "to get, receive",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 68"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik krijg"
+      },
+      {
+        "label": "Past",
+        "text": "kreeg"
+      },
+      {
+        "label": "Past participle",
+        "text": "gekregen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-87cdaf5010f7600d",
+    "nl": "verhuizen",
+    "en": "to move house",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 70"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik verhuis"
+      },
+      {
+        "label": "Past",
+        "text": "verhuisde"
+      },
+      {
+        "label": "Past participle",
+        "text": "verhuisd"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-c2f01ee6e4c2f11f",
+    "nl": "kiezen",
+    "en": "to choose",
+    "kind": "verb",
+    "topic": "Verbs",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 70"
+    },
+    "forms": [
+      {
+        "label": "Present",
+        "text": "ik kies"
+      },
+      {
+        "label": "Past",
+        "text": "koos"
+      },
+      {
+        "label": "Past participle",
+        "text": "gekozen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-618be3624eb9baa7",
+    "nl": "het dorp",
+    "en": "village",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 71"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de dorpen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-f1931c4793d1e312",
+    "nl": "het balkon",
+    "en": "balcony",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 73"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de balkons"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-875ddb59283b64af",
+    "nl": "de studio",
+    "en": "studio apartment",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 75"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de studio’s"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-66b9869dda95360a",
+    "nl": "het kasteel",
+    "en": "castle",
+    "kind": "noun",
+    "topic": "Places",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 75"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de kastelen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-d550be42ee439642",
+    "nl": "de zolder",
+    "en": "attic",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 76"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de zolders"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-e149fd5aae6acd88",
+    "nl": "de eerste verdieping",
+    "en": "the first floor above ground level",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 76"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-2f1737acf10fe008",
+    "nl": "het gelijkvloers",
+    "en": "ground floor (Belgian Dutch)",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 76"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-ece1e51439040b73",
+    "nl": "de kelder",
+    "en": "basement, cellar",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 76"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de kelders"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-23222329e9a6a05e",
+    "nl": "de woonkamer",
+    "en": "living room",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 77"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de woonkamers"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-c163650a733d90f0",
+    "nl": "de hal",
+    "en": "entrance hall",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 78"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de hallen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-b6704462dc66f5d4",
+    "nl": "de eetkamer",
+    "en": "dining room",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 79"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de eetkamers"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-74ba4e7e02cadb88",
+    "nl": "het terras",
+    "en": "terrace, patio",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 79"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de terrassen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-8f2c962a27f31067",
+    "nl": "de garage",
+    "en": "garage",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 79"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de garages"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-135f48f961025887",
+    "nl": "de vaatwasmachine",
+    "en": "dishwasher",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 80"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de vaatwasmachines"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-2af06ea4f50503de",
+    "nl": "de afwasmachine",
+    "en": "dishwasher",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 80"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de afwasmachines"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-7750670244256df5",
+    "nl": "de kleerkast",
+    "en": "wardrobe (Belgian Dutch)",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 81"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de kleerkasten"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-f1ae777299a0f54c",
+    "nl": "de trap",
+    "en": "stairs, staircase",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 83"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de trappen"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-baa8dbcac45dac43",
+    "nl": "de lift",
+    "en": "elevator, lift",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 83"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de liften"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-eaf711a5bb57bd1f",
+    "nl": "ik neem de trap",
+    "en": "I take the stairs",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 83"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-cd1d297777bcd41d",
+    "nl": "ik neem de lift",
+    "en": "I take the elevator",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 83"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-d33b3228dd5f1008",
+    "nl": "de studentenkamer",
+    "en": "student room",
+    "kind": "noun",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 84"
+    },
+    "forms": [
+      {
+        "label": "Plural",
+        "text": "de studentenkamers"
+      }
+    ],
+    "groups": []
+  },
+  {
+    "id": "lesson-88e1a60a1ac9119a",
+    "nl": "rustige buurt",
+    "en": "quiet neighborhood",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 84"
+    },
+    "forms": [],
+    "groups": []
+  },
+  {
+    "id": "lesson-98dc63b1809969a0",
+    "nl": "drukke buurt",
+    "en": "busy neighborhood",
+    "kind": "phrase",
+    "topic": "Daily life",
+    "source": {
+      "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
+      "location": "p. 84"
+    },
+    "forms": [],
+    "groups": []
   }
 ]

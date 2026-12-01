@@ -1,4 +1,5 @@
 import vocabulary from '../content/words.json';
+import lessons from '../content/lessons.json';
 import review from '../content/review.json';
 import quizAlternatives from '../content/quiz-alternatives.json';
 import { createQuiz, normalize } from './quiz';
@@ -8,16 +9,19 @@ export { normalize } from './quiz';
 export type Word = (typeof vocabulary)[number];
 export const words = vocabulary;
 const quiz = createQuiz(words, quizAlternatives);
-const quizRevision = 2;
+const quizRevision = 3;
 const groups: Record<string, { title: string; rows: string[][]; members?: string[] }> = review;
+const lessonWords = new Map(Object.entries(lessons).map(([lesson, ids]) => [lesson, new Set(ids)]));
 export const allTopics = 'All topics';
 const legacyWithoutNumbers = 'All except numbers';
 const wordKinds = { Nouns: 'noun', Verbs: 'verb', Adjectives: 'adjective' };
 export const topics = [allTopics, ...Object.keys(wordKinds),
-  ...[...new Set(words.map(word => word.topic))].filter(topic => !(topic in wordKinds))];
+  ...lessonWords.keys(), ...[...new Set(words.map(word => word.topic))].filter(topic => !(topic in wordKinds))];
 
 function matchesTopic(word: Word, topic: string): boolean {
   if (topic === allTopics) return true;
+  const lesson = lessonWords.get(topic);
+  if (lesson) return lesson.has(word.id);
   if (word.topic === 'Numbers') return topic === 'Numbers';
   const kind = wordKinds[topic as keyof typeof wordKinds];
   return kind ? word.kind === kind : word.topic === topic;
@@ -31,7 +35,9 @@ export function availableWords(selection: string[]) {
   return selection.length === 0 ? words : words.filter(word => selection.some(topic => matchesTopic(word, topic)));
 }
 
-export type Mode = 'choice' | 'listen' | 'typing' | 'flashcards';
+const questionModes = ['choice', 'listen', 'typing', 'flashcards'] as const;
+type QuestionMode = (typeof questionModes)[number];
+export type Mode = QuestionMode | 'mixed';
 export type Rating = 'correct' | 'wrong' | 'reveal';
 export type Review = { due: string; streak: number; missed: boolean; updatedAt?: number };
 export type Session = {
@@ -72,8 +78,9 @@ export const getWord = (id: string | undefined) => id ? byId.get(id) : undefined
 
 export function relatedGroups(word: Word) {
   const base = word.forms.find(form => form.label === 'Base form')?.text;
+  const groupIds: readonly string[] = word.groups;
   return Object.entries(groups).filter(([key, group]) =>
-    word.groups.includes(key) || group.members?.some(member => member === word.nl || member === base));
+    groupIds.includes(key) || group.members?.some(member => member === word.nl || member === base));
 }
 
 export function localDay(offset = 0) {
@@ -83,24 +90,33 @@ export function localDay(offset = 0) {
     .map(part => String(part).padStart(2, '0')).join('-');
 }
 
-export function prompt(word: Word, mode: Mode) {
+export function questionMode({ mode, question }: Pick<Session, 'mode' | 'question'>): QuestionMode {
+  return mode === 'mixed' ? questionModes[(Math.max(1, question ?? 1) - 1) % questionModes.length] : mode;
+}
+
+export function prompt(word: Word, mode: QuestionMode) {
   if (mode === 'listen') return 'Listen and choose the meaning';
   if (mode === 'typing' || (word.kind === 'ordinal' && mode === 'choice')) return word.en;
   return word.nl;
 }
 
-export function expected(word: Word, mode: Mode) {
+export function expected(word: Word, mode: QuestionMode) {
   return mode === 'typing' || (word.kind === 'ordinal' && mode === 'choice') ? word.nl : word.en;
 }
 
-export function isCorrectAnswer(word: Word, mode: Mode, value: string) {
-  const reply = normalize(value);
-  if (normalize(expected(word, mode)) === reply) return true;
-  return mode === 'typing' && words.some(card =>
-    normalize(card.nl) === reply && normalize(card.en) === normalize(word.en));
+export function normalizeDutchAnswer(text: string) {
+  return normalize(text).replace(/[.?!]+$/, '').trimEnd();
 }
 
-function optionsFor(id: string | undefined, mode: Mode): string[] {
+export function isCorrectAnswer(word: Word, mode: QuestionMode, value: string) {
+  if (mode !== 'typing') return normalize(expected(word, mode)) === normalize(value);
+  const reply = normalizeDutchAnswer(value);
+  if (normalizeDutchAnswer(word.nl) === reply) return true;
+  const meaning = normalize(word.en);
+  return words.some(card => normalizeDutchAnswer(card.nl) === reply && normalize(card.en) === meaning);
+}
+
+function optionsFor(id: string | undefined, mode: QuestionMode): string[] {
   const word = getWord(id);
   if (!word || mode === 'flashcards' || mode === 'typing') return [];
   return quiz.choices(word, word.kind === 'ordinal' && mode === 'choice', mode === 'listen');
@@ -154,7 +170,7 @@ export function createSession(
   return {
     date, queue, first: queue[0], question: 1, size: queue.length, target: study.goal, completed: [], missedWords: [],
     topics: selection, topic: selection.length === 1 ? selection[0] : allTopics, mode,
-    options: optionsFor(queue[0], mode), quizRevision, retries: {},
+    options: optionsFor(queue[0], questionMode({ mode, question: 1 })), quizRevision, retries: {},
   };
 }
 
@@ -172,7 +188,8 @@ export function changeTopics(study: Study, session: Session, selection: string[]
 
 export function changeMode(session: Session, mode: Mode, defer: boolean): Session {
   if (defer) return { ...session, pendingMode: mode === session.mode ? undefined : mode };
-  return { ...session, mode, pendingMode: undefined, options: optionsFor(session.queue[0], mode) };
+  const updated = { ...session, mode, pendingMode: undefined };
+  return { ...updated, options: optionsFor(session.queue[0], questionMode(updated)) };
 }
 
 export function answer(study: Study, session: Session, grade: Rating, selected?: string): Study {
@@ -210,9 +227,10 @@ export function answer(study: Study, session: Session, grade: Rating, selected?:
 export function next(session: Session): Session {
   const queue = session.queue.slice(1);
   const mode = session.pendingMode ?? session.mode;
-  return { ...session, queue, mode, pendingMode: undefined, question: session.question === undefined ? undefined : session.question + 1,
+  const question = session.question === undefined && mode !== 'mixed' ? undefined : (session.question ?? 0) + 1;
+  return { ...session, queue, mode, pendingMode: undefined, question,
     isRetry: session.completed?.includes(queue[0]),
-    options: optionsFor(queue[0], mode), quizRevision, result: undefined, selected: undefined };
+    options: optionsFor(queue[0], questionMode({ mode, question })), quizRevision, result: undefined, selected: undefined };
 }
 
 export function roundMistakes(ids: string[]) {
@@ -256,7 +274,7 @@ function refreshQueue(session: Session): Session {
     : session.size;
   const updated = { ...session, queue, size };
   if (!refreshOptions) return updated;
-  return { ...updated, options: optionsFor(queue[0], session.mode), quizRevision,
+  return { ...updated, options: optionsFor(queue[0], questionMode(updated)), quizRevision,
     isRetry: session.completed?.includes(queue[0]),
     selected: undefined, result: undefined };
 }
@@ -274,7 +292,7 @@ function isCounter(value: unknown): value is number {
 }
 
 function isMode(value: unknown): value is Mode {
-  return value === 'choice' || value === 'listen' || value === 'typing' || value === 'flashcards';
+  return value === 'mixed' || questionModes.some(mode => mode === value);
 }
 
 function isSession(value: unknown): value is Session {

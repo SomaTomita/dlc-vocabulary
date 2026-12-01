@@ -5,11 +5,26 @@ import coverage from '../content/coverage.json';
 import { playDutch, stopAudio } from './audio';
 import {
   allTopics, answer, availableWords, changeMode, changeTopics, createSession, expected, getWord, isCorrectAnswer, localDay, mergeStudy, next,
-  normalize, prompt, relatedGroups, restore, restoreTab, roundMistakes, selectedTopics, storageKey, tabKey, topicCounts, topics, words,
+  normalize, normalizeDutchAnswer, prompt, questionMode, relatedGroups, restore, restoreTab, roundMistakes, selectedTopics, storageKey, tabKey, topicCounts, topics, words,
 } from './study';
 import type { Mode, Rating, Word } from './study';
 
-const modes: Record<Mode, string> = { choice: 'Four choices', listen: 'Listening', typing: 'Type in Dutch', flashcards: 'Flashcards' };
+const modes: Record<Mode, string> = {
+  choice: 'Four choices', listen: 'Listening', typing: 'Type in Dutch', flashcards: 'Flashcards', mixed: 'Mixed practice',
+};
+
+function ModePicker({ value, onChange, deferred = false }: {
+  value: Mode;
+  onChange: (mode: Mode) => void;
+  deferred?: boolean;
+}) {
+  return <label className="mode-picker">Mode
+    <select value={value} aria-describedby={deferred ? 'mode-help' : undefined}
+      onChange={event => onChange(event.target.value as Mode)}>
+      {Object.entries(modes).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+    </select>
+  </label>;
+}
 
 function Icon({ name }: { name: 'audio' | 'arrow' | 'check' | 'chevron' | 'cross' | 'reveal' }) {
   const path = {
@@ -155,6 +170,8 @@ export default function App() {
   const [storageError, setStorageError] = useState(!storageOk);
   const playing = useRef(false);
   const session = study.session;
+  const activeMode = questionMode(session);
+  const selectedMode = session.pendingMode ?? session.mode;
   const word = getWord(session.queue[0]);
   const seen = new Set(session.completed ?? []);
   if (word) seen.add(word.id);
@@ -276,6 +293,10 @@ export default function App() {
     }));
   }
 
+  function updateMode(mode: Mode) {
+    setStudy(current => ({ ...current, session: changeMode(current.session, mode, started && current.session.queue.length > 0) }));
+  }
+
   function clearActivity() {
     if (!window.confirm('Clear the activity calendar and daily counts? Word progress will be kept.')) return;
     setStudy(current => ({
@@ -298,7 +319,7 @@ export default function App() {
 
   function submit(value: string) {
     if (!word || playing.current) return;
-    const correct = isCorrectAnswer(word, session.mode, value);
+    const correct = isCorrectAnswer(word, activeMode, value);
     setStudy(current => ({ ...current, ...answer(current, current.session, correct ? 'correct' : 'wrong', value) }));
   }
 
@@ -325,11 +346,7 @@ export default function App() {
   else if (view === 'activity') content = <Activity history={study.history} onClear={clearActivity} />;
   else if (view === 'settings') content = <section className="surface settings">
     <h1>Settings</h1>
-    <label>Mode<select value={session.pendingMode ?? session.mode} aria-describedby={started && word ? 'mode-help' : undefined} onChange={event => {
-      const mode = event.target.value as Mode;
-      setStudy(current => ({ ...current, session: changeMode(current.session, mode, started && current.session.queue.length > 0) }));
-    }}>
-      {Object.entries(modes).map(([value,label]) => <option key={value} value={value}>{label}</option>)}</select></label>
+    <ModePicker value={selectedMode} onChange={updateMode} deferred={started && !!word} />
     {started && word && <p id="mode-help" className="small">Applies from the next question.</p>}
     <label>Daily goal<select value={study.goal} onChange={event => {
       const goal = Number(event.target.value);
@@ -344,6 +361,7 @@ export default function App() {
     </details>
   </section>;
   else if (!started) content = <section className="surface start-screen">
+    <ModePicker value={selectedMode} onChange={updateMode} />
     <button className="primary" disabled={!nextSize} onClick={() => {
       newSession();
       setStarted(true);
@@ -355,20 +373,21 @@ export default function App() {
     {session.completed && <p>{seen.size} {seen.size === 1 ? 'word' : 'words'} seen this round</p>}
     {session.missedWords && <RoundReview missedWords={session.missedWords} />}
     {shortRoundHint}
+    <ModePicker value={selectedMode} onChange={updateMode} />
     {nextSize > 0 && <button className="primary" onClick={() => newSession()}>Start next {nextSize} <Icon name="arrow" /></button>}
   </section>;
   else {
-    const dutchPrompt = session.mode !== 'listen' && session.mode !== 'typing' && !(word.kind === 'ordinal' && session.mode === 'choice');
-    const typedAlternative = session.mode === 'typing' && session.result === 'correct' && session.selected
-      && normalize(session.selected) !== normalize(word.nl);
+    const dutchPrompt = activeMode !== 'listen' && activeMode !== 'typing' && !(word.kind === 'ordinal' && activeMode === 'choice');
+    const typedAlternative = activeMode === 'typing' && session.result === 'correct' && session.selected
+      && normalizeDutchAnswer(session.selected) !== normalizeDutchAnswer(word.nl);
     content = <section className="surface practice" aria-label="Vocabulary question">
-      <div className="question-top"><span>{session.isRetry ? 'Review · ' : session.question ? 'Question ' + session.question + ' · ' : ''}{word.topic}{word.kind === 'ordinal' && session.mode === 'choice' ? ' · Ordinal' : ''}</span>
+      <div className="question-top"><span>{session.isRetry ? 'Review · ' : session.question ? 'Question ' + session.question + ' · ' : ''}{word.topic}{word.kind === 'ordinal' && activeMode === 'choice' ? ' · Ordinal' : ''}{session.mode === 'mixed' && ` · ${modes[activeMode]}`}</span>
         <AudioButton text={word.nl} onPlay={play} />
       </div>
-      <h1 key={word.id} lang={dutchPrompt ? 'nl-BE' : 'en'}>{prompt(word, session.mode)}</h1>
+      <h1 key={word.id} lang={dutchPrompt ? 'nl-BE' : 'en'}>{prompt(word, activeMode)}</h1>
       {session.options.length > 0 && <ol className="choices">
         {session.options.map((option,index) => {
-          const right = !!session.result && option === expected(word, session.mode);
+          const right = !!session.result && option === expected(word, activeMode);
           const wrong = session.result === 'wrong' && option === session.selected;
           return <li key={option}><button disabled={!!session.result} onClick={() => submit(option)}
             className={right ? 'right' : wrong ? 'wrong' : ''}>
@@ -377,17 +396,17 @@ export default function App() {
           </button></li>;
         })}
       </ol>}
-      {session.mode === 'typing' && !session.result && <form className="answer-form" onSubmit={(event: FormEvent) => { event.preventDefault(); submit(input); }}>
+      {activeMode === 'typing' && !session.result && <form className="answer-form" onSubmit={(event: FormEvent) => { event.preventDefault(); submit(input); }}>
         <input aria-label="Your Dutch answer" autoComplete="off" value={input} onChange={event => setInput(event.target.value)} placeholder="Type the Dutch answer" />
         <button className="primary" disabled={!input.trim()}>Check</button>
       </form>}
-      {!session.result && session.mode === 'flashcards' && flipped && <div className="flashcard-answer">
+      {!session.result && activeMode === 'flashcards' && flipped && <div className="flashcard-answer">
         <p>{word.en}</p>
         <div className="answer-form"><button className="primary" onClick={() => rate('wrong')}>Review again</button>
           <button className="primary" onClick={() => rate('correct')}>I knew it</button></div>
       </div>}
       {!session.result && !flipped && <button className="text-button" onClick={() => {
-        if (session.mode === 'flashcards') flip(true);
+        if (activeMode === 'flashcards') flip(true);
         else rate('reveal');
       }}>Show answer</button>}
       {session.result && <div className="result">

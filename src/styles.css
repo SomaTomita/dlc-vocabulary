@@ -78,6 +78,8 @@ input:not([type="checkbox"]), select { min-height: 44px; border: 1px solid var(-
 .word-list article { border-top: 1px solid var(--line); padding-block: 12px 4px; }
 .word-row p { margin: 3px 0; font-size: .92rem; color: var(--muted); }
 .settings label { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 16px; }
+.mode-picker { display: flex; align-items: center; gap: 8px; }
+.round-complete .mode-picker { margin-bottom: 12px; }
 .calendar { display: grid; gap: 4px; grid-template-rows: repeat(7, minmax(0, 1fr)); grid-template-columns: repeat(12, minmax(0, 1fr)); grid-auto-flow: column; max-width: 380px; }
 .day { aspect-ratio: 1; border-radius: 4px; border: 1px solid #c9d0c7; padding: 0; background: #eceee8; }
 .day[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }

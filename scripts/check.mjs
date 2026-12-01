@@ -4,6 +4,7 @@ import ts from 'typescript';
 
 const read = name => JSON.parse(readFileSync(new URL('../content/' + name + '.json', import.meta.url), 'utf8'));
 const words = read('words');
+const lessons = read('lessons');
 const groups = read('review');
 const numbers = read('numbers');
 const audio = read('audio');
@@ -15,6 +16,10 @@ assert.equal(new Set(words.map(word => word.id)).size, words.length, 'Card IDs m
 const ids = new Set(words.map(word => word.id));
 const cardsById = new Map(words.map(word => [word.id, word]));
 const spellings = new Set(words.map(word => word.nl));
+for (const [lesson, members] of Object.entries(lessons)) {
+  assert.ok(members.length > 0 && new Set(members).size === members.length, 'Invalid membership for ' + lesson);
+  for (const id of members) assert.ok(ids.has(id), 'Unknown card in ' + lesson + ': ' + id);
+}
 for (const word of words) {
   assert.match(word.id, /^[a-z0-9-]+$/);
   assert.ok(word.nl && word.en && word.topic && word.kind && word.source.file && word.source.location);
