@@ -65,6 +65,9 @@ h1 { margin: 0 0 20px; font-size: 1.65rem; letter-spacing: -.035em; overflow-wra
 .forms dt { color: var(--muted); }
 .forms dd { margin: 0; display: flex; align-items: center; gap: 8px; text-align: end; }
 .forms .icon { background: transparent; }
+.verb-form-question p { margin: 0 0 8px; }
+.verb-form-choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.verb-form-choices button { min-height: 44px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fffefa; color: var(--accent); }
 details { margin: 3px 0; }
 summary { padding: 10px 0; min-height: 38px; color: var(--accent); font-size: .9rem; }
 table { border-collapse: collapse; width: 100%; font-size: .83rem; }

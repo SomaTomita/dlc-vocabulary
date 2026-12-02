@@ -478,18 +478,6 @@
     ],
     "dictionary": "zullen"
   },
-  "course-b63b99f6383ba713": {
-    "en": "was (singular past of zijn)",
-    "nl": "was",
-    "kind": "verb",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "zijn"
-      }
-    ],
-    "dictionary": "zijn"
-  },
   "course-b68823eded0bc9c7": {
     "en": "November",
     "nl": "november",
@@ -772,14 +760,6 @@
       {
         "label": "Present",
         "text": "ik doe uit"
-      },
-      {
-        "label": "Past",
-        "text": "deed uit"
-      },
-      {
-        "label": "Past participle",
-        "text": "uitgedaan"
       }
     ],
     "en": "to turn off (e.g. a light)"
@@ -789,14 +769,6 @@
       {
         "label": "Present",
         "text": "ik doe aan"
-      },
-      {
-        "label": "Past",
-        "text": "deed aan"
-      },
-      {
-        "label": "Past participle",
-        "text": "aangedaan"
       }
     ]
   },
@@ -805,14 +777,6 @@
       {
         "label": "Present",
         "text": "ik trek aan"
-      },
-      {
-        "label": "Past",
-        "text": "trok aan"
-      },
-      {
-        "label": "Past participle",
-        "text": "aangetrokken"
       }
     ]
   },
@@ -821,14 +785,6 @@
       {
         "label": "Present",
         "text": "ik trek uit"
-      },
-      {
-        "label": "Past",
-        "text": "trok uit"
-      },
-      {
-        "label": "Past participle",
-        "text": "uitgetrokken"
       }
     ]
   },
@@ -837,14 +793,6 @@
       {
         "label": "Present",
         "text": "ik rijd mee"
-      },
-      {
-        "label": "Past",
-        "text": "reed mee"
-      },
-      {
-        "label": "Past participle",
-        "text": "meegereden"
       }
     ]
   },
@@ -853,14 +801,6 @@
       {
         "label": "Present",
         "text": "ik blijf thuis"
-      },
-      {
-        "label": "Past",
-        "text": "bleef thuis"
-      },
-      {
-        "label": "Past participle",
-        "text": "thuisgebleven"
       }
     ]
   },
@@ -869,14 +809,6 @@
       {
         "label": "Present",
         "text": "ik kom thuis"
-      },
-      {
-        "label": "Past",
-        "text": "kwam thuis"
-      },
-      {
-        "label": "Past participle",
-        "text": "thuisgekomen"
       }
     ]
   },
@@ -885,14 +817,6 @@
       {
         "label": "Present",
         "text": "ik spreek af"
-      },
-      {
-        "label": "Past",
-        "text": "sprak af"
-      },
-      {
-        "label": "Past participle",
-        "text": "afgesproken"
       }
     ]
   },
@@ -901,14 +825,6 @@
       {
         "label": "Present",
         "text": "ik bel op"
-      },
-      {
-        "label": "Past",
-        "text": "belde op"
-      },
-      {
-        "label": "Past participle",
-        "text": "opgebeld"
       }
     ]
   },
@@ -917,14 +833,6 @@
       {
         "label": "Present",
         "text": "ik schrijf op"
-      },
-      {
-        "label": "Past",
-        "text": "schreef op"
-      },
-      {
-        "label": "Past participle",
-        "text": "opgeschreven"
       }
     ]
   },
@@ -986,16 +894,11 @@
       {
         "label": "Present",
         "text": "ik steek over"
-      },
-      {
-        "label": "Past",
-        "text": "stak over"
-      },
-      {
-        "label": "Past participle",
-        "text": "overgestoken"
       }
     ],
     "en": "to cross (e.g. a street)"
+  },
+  "course-e6d32332bcc2aca8": {
+    "en": "most, the majority of"
   }
 }

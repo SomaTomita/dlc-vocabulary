@@ -18,6 +18,7 @@ KINDS = {
     "postp": "preposition", "particle": "word", "circumpos": "preposition",
 }
 RARE = {"obsolete", "archaic", "dated", "nonstandard", "rare", "misspelling", "eye-dialect"}
+OUTSIDE_COURSE_FORMS = {"past", "participle", "comparative", "superlative", "subordinate-clause"}
 LAYERS = {"text", "visual", "pdf-text", "pdf-raw"}
 PREFERRED = {"visually-verified", "dutch-candidate", "expression", "dutch-context-review"}
 DUTCH_HINTS = set("aan als bij dat de deze die dit door een en geen heeft het hier hij hoe hun ik is je jij kan maar met mijn moet naar niet ook op te uit van veel voor waar wat welk zijn zonder".split())
@@ -75,7 +76,7 @@ def dictionary(path, forms):
             if spelling != word and spelling in forms and tags.intersection({
                 "plural", "comparative", "superlative", "past", "present", "participle",
                 "diminutive", "attributive",
-            }) and not tags.intersection(RARE):
+            }) and not tags.intersection(RARE | OUTSIDE_COURSE_FORMS):
                 inflected[spelling].append((entry, tags))
     base = defaultdict(list)
     for entry in lines(path):
@@ -120,7 +121,7 @@ def lexical_match(form, direct, inflected, base):
             choices.append((entry["word"], entry["pos"], meanings[0], entry, None))
         for sense in entry.get("senses", []):
             tags = set(sense.get("tags", []))
-            if tags & RARE:
+            if tags & (RARE | OUTSIDE_COURSE_FORMS):
                 continue
             for relation in sense.get("form_of", []):
                 for origin in base.get(norm(relation["word"]), []):
@@ -195,29 +196,15 @@ def forms_for(nl, pos, entry, form_tags):
                    if "plural" in item.get("tags", []) and not RARE.intersection(item.get("tags", []))
                    and item["form"] != entry["word"] and TOKEN.fullmatch(item["form"])]
         return [{"label": "Plural", "text": "de " + plurals[0]}] if plurals else []
-    if pos == "adj":
-        result = []
-        for label, tag in (("Comparative", "comparative"), ("Superlative", "superlative")):
-            item = next((item for item in entry.get("forms", [])
-                         if tag in item.get("tags", []) and not RARE.intersection(item.get("tags", []))
-                         and item["form"] != nl and TOKEN.search(item["form"])), None)
-            if item:
-                result.append({"label": label, "text": item["form"]})
-        return result
     if pos != "verb":
         return []
-    result = []
-    for label, tags in (
-        ("Present", {"first-person", "singular", "present", "indicative"}),
-        ("Past", {"singular", "past", "indicative"}),
-        ("Past participle", {"participle", "past"}),
-    ):
-        for item in entry.get("forms", []):
-            flags = set(item.get("tags", []))
-            if tags <= flags and not (flags & (RARE | {"negative", "subordinate"})) and item["form"] != nl and TOKEN.search(item["form"]):
-                result.append({"label": label, "text": item["form"]})
-                break
-    return result
+    for item in entry.get("forms", []):
+        flags = set(item.get("tags", []))
+        if ({"first-person", "singular", "present"} <= flags
+                and not (flags & (RARE | OUTSIDE_COURSE_FORMS | {"negative", "subordinate"}))
+                and item["form"] != nl and TOKEN.search(item["form"])):
+            return [{"label": "Present", "text": item["form"]}]
+    return []
 
 
 def with_article(nl, pos, entry, tags):

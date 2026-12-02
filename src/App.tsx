@@ -3,6 +3,8 @@ import type { FormEvent, MouseEvent, ReactNode } from 'react';
 import numbers from '../content/numbers.json';
 import coverage from '../content/coverage.json';
 import { playDutch, stopAudio } from './audio';
+import { completedExercise, exerciseChoices, normalizeAnswer, verbExercise, verbReview } from './verb-review';
+import type { Exercise } from './verb-review';
 import {
   allTopics, answer, availableWords, changeMode, changeTopics, createSession, expected, getWord, isCorrectAnswer, localDay, mergeStudy, next,
   normalize, normalizeDutchAnswer, prompt, questionMode, relatedGroups, restore, restoreTab, roundMistakes, selectedTopics, storageKey, tabKey, topicCounts, topics, words,
@@ -43,12 +45,53 @@ function AudioButton({ text, onPlay, compact = false }: { text: string; onPlay: 
   return <button className={compact ? 'icon compact' : 'icon'} onClick={() => onPlay(text)} aria-label="Play pronunciation" title="Play pronunciation"><Icon name="audio" /></button>;
 }
 
-function Feedback({ word, onPlay, expanded = false }: { word: Word; onPlay: (text: string) => void; expanded?: boolean }) {
+function VerbFormQuestion({ exercise }: { exercise: Exercise }) {
+  const [choices] = useState(() => exerciseChoices(exercise));
+  const [input, setInput] = useState('');
+  const [answer, setAnswer] = useState<string>();
+  const correct = exercise.answers.some(value => normalizeAnswer(value) === normalizeAnswer(answer ?? ''));
+  return <div className="verb-form-question">
+    <p className="small">{exercise.title}</p>
+    <p lang="nl-BE">{exercise.prompt.replaceAll('…', '___')}</p>
+    {exercise.cue && <p className="small">{exercise.cue}</p>}
+    {answer !== undefined ? <p role="status" className="small">
+      {correct ? 'Correct' : 'Answer'} · <span lang="nl-BE">{completedExercise(exercise)}</span>
+    </p> : choices.length ? <div className="verb-form-choices">
+      {choices.map(option => <button key={option} type="button" lang="nl-BE" onClick={() => setAnswer(option)}>{option}</button>)}
+    </div> : <form className="answer-form" onSubmit={event => {
+      event.preventDefault();
+      if (input.trim()) setAnswer(input);
+    }}>
+      <input aria-label="Present tense answer" value={input} onChange={event => setInput(event.target.value)} autoComplete="off" />
+      <button className="primary" disabled={!input.trim()}>Check form</button>
+    </form>}
+  </div>;
+}
+
+function Feedback({ word, onPlay, expanded = false, verbQuestion }: {
+  word: Word;
+  onPlay: (text: string) => void;
+  expanded?: boolean;
+  verbQuestion?: { index: number; withChoices: boolean };
+}) {
+  const present = verbReview(word.id);
+  const forms = word.forms.filter(form => form.label !== 'Present' || !present.length);
+  const exercise = verbQuestion && verbExercise(word.id, word.nl, verbQuestion.index, verbQuestion.withChoices);
+  const table = present.length > 0 && <dl className="forms">{present.map(([subject, values]) => <div key={subject}>
+    <dt>{subject}</dt><dd lang="nl-BE">{values.join(' / ')}</dd>
+  </div>)}</dl>;
   return <div className="feedback-detail">
-    {!!word.forms.length && <dl className="forms">
-      {word.kind === 'noun' && word.forms.some(form => form.label === 'Plural') && <div><dt>Singular</dt><dd><span lang="nl-BE">{word.nl}</span><AudioButton text={word.nl} onPlay={onPlay} compact /></dd></div>}
-      {word.forms.map(form => <div key={form.label}><dt>{form.label}</dt><dd><span lang="nl-BE">{form.text}</span><AudioButton text={form.text} onPlay={onPlay} compact /></dd></div>)}
+    {!!forms.length && <dl className="forms">
+      {word.kind === 'noun' && forms.some(form => form.label === 'Plural') && <div><dt>Singular</dt><dd><span lang="nl-BE">{word.nl}</span><AudioButton text={word.nl} onPlay={onPlay} compact /></dd></div>}
+      {forms.map(form => <div key={form.label}><dt>{form.label}</dt><dd><span lang="nl-BE">{form.text}</span><AudioButton text={form.text} onPlay={onPlay} compact /></dd></div>)}
     </dl>}
+    {table && <details>
+      <summary>Present forms</summary>
+      {exercise ? <>
+        <VerbFormQuestion key={verbQuestion.index} exercise={exercise} />
+        <details><summary>Show all forms</summary>{table}</details>
+      </> : table}
+    </details>}
     {relatedGroups(word).map(([key, group]) => <details key={key} open={expanded || undefined}>
       <summary>{group.title}</summary>
       <table><tbody>{group.rows.map(([use, dutch, english]) => <tr key={dutch}>
@@ -419,7 +462,8 @@ export default function App() {
             {typedAlternative && <><span lang="nl-BE">{session.selected}</span> · Also accepted · </>}
             <span lang="nl-BE">{word.nl}</span> · {word.en}</span>
         </div>
-        <Feedback word={word} onPlay={play} expanded={session.result === 'correct'} />
+        <Feedback key={word.id + ':' + session.question} word={word} onPlay={play} expanded={session.result === 'correct'}
+          verbQuestion={{ index: Math.max(0, (session.question ?? 1) - 1), withChoices: activeMode !== 'typing' && activeMode !== 'flashcards' }} />
         <button className="primary next" onClick={advance}>Next <Icon name="arrow" /></button>
       </div>}
     </section>;

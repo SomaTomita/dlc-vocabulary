@@ -24,6 +24,11 @@
     "verb",
     "to look at someone"
   ],
+  "aantrek": [
+    "aantrek",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "aantrekken": [
     "aantrekken",
     "verb",
@@ -103,6 +108,11 @@
     "act",
     "exclude",
     "Visible typesetting or OCR fragment"
+  ],
+  "actiefst": [
+    "actiefst",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "actieverbum": [
     "actieverbum",
@@ -326,8 +336,8 @@
   ],
   "aten": [
     "aten",
-    "verb",
-    "ate (plural past of eten)"
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "attachments": [
     "attachments",
@@ -559,6 +569,11 @@
     "noun",
     "Dutch fried ragout balls"
   ],
+  "bleef": [
+    "bleef",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "blockbusters": [
     "blockbusters",
     "exclude",
@@ -578,6 +593,11 @@
     "Bondgenotenlaan",
     "word",
     "Bondgenotenlaan, a street in Leuven"
+  ],
+  "bood": [
+    "bood",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "boontjes": [
     "boontjes",
@@ -1743,6 +1763,16 @@
     "exclude",
     "OCR-only reading without corroboration in the source review"
   ],
+  "gedronken": [
+    "gedronken",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
+  "gemixt": [
+    "gemixt",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "gen": [
     "gen",
     "exclude",
@@ -1867,6 +1897,11 @@
     "adjective",
     "Greek (attributive form)"
   ],
+  "grootste": [
+    "grootste",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "guide": [
     "guide",
     "exclude",
@@ -1881,6 +1916,11 @@
     "habsburg",
     "exclude",
     "Personal or fictional example name"
+  ],
+  "had": [
+    "had",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "haddy": [
     "haddy",
@@ -2396,6 +2436,16 @@
     "exclude",
     "Personal or fictional example name"
   ],
+  "jonger": [
+    "jonger",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
+  "jongste": [
+    "jongste",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "josé": [
     "josé",
     "exclude",
@@ -2653,6 +2703,11 @@
     "label",
     "exclude",
     "English or another language in the source passage"
+  ],
+  "lachte": [
+    "lachte",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "ladeuzeplein": [
     "Ladeuzeplein",
@@ -3264,6 +3319,11 @@
     "exclude",
     "Organisation, product, title or brand"
   ],
+  "namen": [
+    "namen",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "nan": [
     "nan",
     "exclude",
@@ -3558,6 +3618,11 @@
     "onderlijnde",
     "adjective",
     "underlined"
+  ],
+  "onderstreepte": [
+    "onderstreepte",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "ontbijtje": [
     "ontbijtje",
@@ -3893,6 +3958,11 @@
     "postal",
     "exclude",
     "English or another language in the source passage"
+  ],
+  "potte": [
+    "potte",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "preposi": [
     "preposi",
@@ -4393,6 +4463,11 @@
     "exclude",
     "English or another language in the source passage"
   ],
+  "simpelste": [
+    "simpelste",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "sinaasappelsap": [
     "sinaasappelsap",
     "noun",
@@ -4878,6 +4953,16 @@
     "exclude",
     "Visible typesetting or OCR fragment"
   ],
+  "uitsprekend": [
+    "uitsprekend",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
+  "uittrek": [
+    "uittrek",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "uk": [
     "uk",
     "exclude",
@@ -5098,6 +5183,11 @@
     "noun",
     "vol-au-vent, a puff pastry dish"
   ],
+  "vonden": [
+    "vonden",
+    "exclude",
+    "Inflection outside the course grammar scope"
+  ],
   "voorber": [
     "voorber",
     "exclude",
@@ -5180,8 +5270,8 @@
   ],
   "waren": [
     "waren",
-    "verb",
-    "were (plural past of zijn)"
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "warme": [
     "warme",
@@ -5192,6 +5282,11 @@
     "wars",
     "exclude",
     "English in the source passage"
+  ],
+  "was": [
+    "was",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "watis": [
     "watis",
@@ -5412,6 +5507,11 @@
     "your",
     "exclude",
     "English or another language in the source passage"
+  ],
+  "zei": [
+    "zei",
+    "exclude",
+    "Inflection outside the course grammar scope"
   ],
   "zesentwintigste": [
     "zesentwintigste",

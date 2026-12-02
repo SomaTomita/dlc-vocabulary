@@ -1,0 +1,3439 @@
+{
+  "aankomen-cc1e41": {
+    "ik": [
+      "kom aan"
+    ],
+    "jij": [
+      "komt aan"
+    ],
+    "hij": [
+      "komt aan"
+    ],
+    "plural": [
+      "komen aan"
+    ],
+    "u": [
+      "komt aan"
+    ],
+    "question": [
+      "kom aan"
+    ]
+  },
+  "antwoorden-681f4a": {
+    "ik": [
+      "antwoord"
+    ],
+    "jij": [
+      "antwoordt"
+    ],
+    "hij": [
+      "antwoordt"
+    ],
+    "plural": [
+      "antwoorden"
+    ],
+    "u": [
+      "antwoordt"
+    ],
+    "question": [
+      "antwoord"
+    ]
+  },
+  "begrijpen-439e6f": {
+    "ik": [
+      "begrijp"
+    ],
+    "jij": [
+      "begrijpt"
+    ],
+    "hij": [
+      "begrijpt"
+    ],
+    "plural": [
+      "begrijpen"
+    ],
+    "u": [
+      "begrijpt"
+    ],
+    "question": [
+      "begrijp"
+    ]
+  },
+  "course-040c748b7f4d1764": {
+    "ik": [
+      "trouw"
+    ],
+    "jij": [
+      "trouwt"
+    ],
+    "hij": [
+      "trouwt"
+    ],
+    "plural": [
+      "trouwen"
+    ],
+    "u": [
+      "trouwt"
+    ],
+    "question": [
+      "trouw"
+    ]
+  },
+  "course-056b693309a9524d": {
+    "ik": [
+      "zing"
+    ],
+    "jij": [
+      "zingt"
+    ],
+    "hij": [
+      "zingt"
+    ],
+    "plural": [
+      "zingen"
+    ],
+    "u": [
+      "zingt"
+    ],
+    "question": [
+      "zing"
+    ]
+  },
+  "course-06c30e86adc7d5c3": {
+    "ik": [
+      "geld"
+    ],
+    "jij": [
+      "geldt"
+    ],
+    "hij": [
+      "geldt"
+    ],
+    "plural": [
+      "gelden"
+    ],
+    "u": [
+      "geldt"
+    ],
+    "question": [
+      "geld"
+    ]
+  },
+  "course-074f08fb33c3b655": {
+    "ik": [
+      "bel"
+    ],
+    "jij": [
+      "belt"
+    ],
+    "hij": [
+      "belt"
+    ],
+    "plural": [
+      "bellen"
+    ],
+    "u": [
+      "belt"
+    ],
+    "question": [
+      "bel"
+    ]
+  },
+  "course-08e018769afa8980": {
+    "ik": [
+      "denk"
+    ],
+    "jij": [
+      "denkt"
+    ],
+    "hij": [
+      "denkt"
+    ],
+    "plural": [
+      "denken"
+    ],
+    "u": [
+      "denkt"
+    ],
+    "question": [
+      "denk"
+    ]
+  },
+  "course-0a6eaa8508345255": {
+    "ik": [
+      "bak"
+    ],
+    "jij": [
+      "bakt"
+    ],
+    "hij": [
+      "bakt"
+    ],
+    "plural": [
+      "bakken"
+    ],
+    "u": [
+      "bakt"
+    ],
+    "question": [
+      "bak"
+    ]
+  },
+  "course-0c0d982f36f56fa6": {
+    "ik": [
+      "zit"
+    ],
+    "jij": [
+      "zit"
+    ],
+    "hij": [
+      "zit"
+    ],
+    "plural": [
+      "zitten"
+    ],
+    "u": [
+      "zit"
+    ],
+    "question": [
+      "zit"
+    ]
+  },
+  "course-0ddf7ecd20a4571c": {
+    "ik": [
+      "laat"
+    ],
+    "jij": [
+      "laat"
+    ],
+    "hij": [
+      "laat"
+    ],
+    "plural": [
+      "laten"
+    ],
+    "u": [
+      "laat"
+    ],
+    "question": [
+      "laat"
+    ]
+  },
+  "course-0f84967b84bebaea": {
+    "ik": [
+      "schijn"
+    ],
+    "jij": [
+      "schijnt"
+    ],
+    "hij": [
+      "schijnt"
+    ],
+    "plural": [
+      "schijnen"
+    ],
+    "u": [
+      "schijnt"
+    ],
+    "question": [
+      "schijn"
+    ]
+  },
+  "course-0fb5bcc3a7514f56": {
+    "ik": [
+      "dans"
+    ],
+    "jij": [
+      "danst"
+    ],
+    "hij": [
+      "danst"
+    ],
+    "plural": [
+      "dansen"
+    ],
+    "u": [
+      "danst"
+    ],
+    "question": [
+      "dans"
+    ]
+  },
+  "course-12562987bff7bf2f": {
+    "ik": [
+      "huur"
+    ],
+    "jij": [
+      "huurt"
+    ],
+    "hij": [
+      "huurt"
+    ],
+    "plural": [
+      "huren"
+    ],
+    "u": [
+      "huurt"
+    ],
+    "question": [
+      "huur"
+    ]
+  },
+  "course-1311f41d44eae548": {
+    "ik": [
+      "verf"
+    ],
+    "jij": [
+      "verft"
+    ],
+    "hij": [
+      "verft"
+    ],
+    "plural": [
+      "verven"
+    ],
+    "u": [
+      "verft"
+    ],
+    "question": [
+      "verf"
+    ]
+  },
+  "course-1b3949e532caf17f": {
+    "ik": [
+      "kus"
+    ],
+    "jij": [
+      "kust"
+    ],
+    "hij": [
+      "kust"
+    ],
+    "plural": [
+      "kussen"
+    ],
+    "u": [
+      "kust"
+    ],
+    "question": [
+      "kus"
+    ]
+  },
+  "course-205ec135183e1c92": {
+    "ik": [
+      "recht"
+    ],
+    "jij": [
+      "recht"
+    ],
+    "hij": [
+      "recht"
+    ],
+    "plural": [
+      "rechten"
+    ],
+    "u": [
+      "recht"
+    ],
+    "question": [
+      "recht"
+    ]
+  },
+  "course-24e5162610855276": {
+    "ik": [
+      "blijf"
+    ],
+    "jij": [
+      "blijft"
+    ],
+    "hij": [
+      "blijft"
+    ],
+    "plural": [
+      "blijven"
+    ],
+    "u": [
+      "blijft"
+    ],
+    "question": [
+      "blijf"
+    ]
+  },
+  "course-27058a28dec43d0a": {
+    "ik": [
+      "ontmoet"
+    ],
+    "jij": [
+      "ontmoet"
+    ],
+    "hij": [
+      "ontmoet"
+    ],
+    "plural": [
+      "ontmoeten"
+    ],
+    "u": [
+      "ontmoet"
+    ],
+    "question": [
+      "ontmoet"
+    ]
+  },
+  "course-27227a6d826e3cdb": {
+    "ik": [
+      "daag"
+    ],
+    "jij": [
+      "daagt"
+    ],
+    "hij": [
+      "daagt"
+    ],
+    "plural": [
+      "dagen"
+    ],
+    "u": [
+      "daagt"
+    ],
+    "question": [
+      "daag"
+    ]
+  },
+  "course-297ef5acd6675e74": {
+    "ik": [
+      "logeer"
+    ],
+    "jij": [
+      "logeert"
+    ],
+    "hij": [
+      "logeert"
+    ],
+    "plural": [
+      "logeren"
+    ],
+    "u": [
+      "logeert"
+    ],
+    "question": [
+      "logeer"
+    ]
+  },
+  "course-2ac849eb33c048e6": {
+    "ik": [
+      "telefoneer"
+    ],
+    "jij": [
+      "telefoneert"
+    ],
+    "hij": [
+      "telefoneert"
+    ],
+    "plural": [
+      "telefoneren"
+    ],
+    "u": [
+      "telefoneert"
+    ],
+    "question": [
+      "telefoneer"
+    ]
+  },
+  "course-2c6ce33e214319a2": {
+    "ik": [
+      "rij mee",
+      "rijd mee"
+    ],
+    "jij": [
+      "rijdt mee"
+    ],
+    "hij": [
+      "rijdt mee"
+    ],
+    "plural": [
+      "rijden mee"
+    ],
+    "u": [
+      "rijdt mee"
+    ],
+    "question": [
+      "rij mee",
+      "rijd mee"
+    ]
+  },
+  "course-305636ba03ff3173": {
+    "ik": [
+      "hang"
+    ],
+    "jij": [
+      "hangt"
+    ],
+    "hij": [
+      "hangt"
+    ],
+    "plural": [
+      "hangen"
+    ],
+    "u": [
+      "hangt"
+    ],
+    "question": [
+      "hang"
+    ]
+  },
+  "course-30e3d1e2053d54e7": {
+    "ik": [
+      "berg"
+    ],
+    "jij": [
+      "bergt"
+    ],
+    "hij": [
+      "bergt"
+    ],
+    "plural": [
+      "bergen"
+    ],
+    "u": [
+      "bergt"
+    ],
+    "question": [
+      "berg"
+    ]
+  },
+  "course-319200dbc4c5a616": {
+    "ik": [
+      "kop"
+    ],
+    "jij": [
+      "kopt"
+    ],
+    "hij": [
+      "kopt"
+    ],
+    "plural": [
+      "koppen"
+    ],
+    "u": [
+      "kopt"
+    ],
+    "question": [
+      "kop"
+    ]
+  },
+  "course-33ff349c1b24dc7d": {
+    "ik": [
+      "maan"
+    ],
+    "jij": [
+      "maant"
+    ],
+    "hij": [
+      "maant"
+    ],
+    "plural": [
+      "manen"
+    ],
+    "u": [
+      "maant"
+    ],
+    "question": [
+      "maan"
+    ]
+  },
+  "course-3500f1679d0bd0e1": {
+    "ik": [
+      "noteer"
+    ],
+    "jij": [
+      "noteert"
+    ],
+    "hij": [
+      "noteert"
+    ],
+    "plural": [
+      "noteren"
+    ],
+    "u": [
+      "noteert"
+    ],
+    "question": [
+      "noteer"
+    ]
+  },
+  "course-3568735c14bc4c65": {
+    "ik": [
+      "voer"
+    ],
+    "jij": [
+      "voert"
+    ],
+    "hij": [
+      "voert"
+    ],
+    "plural": [
+      "voeren"
+    ],
+    "u": [
+      "voert"
+    ],
+    "question": [
+      "voer"
+    ]
+  },
+  "course-3625ca8fe6d90b72": {
+    "ik": [
+      "schrijf op"
+    ],
+    "jij": [
+      "schrijft op"
+    ],
+    "hij": [
+      "schrijft op"
+    ],
+    "plural": [
+      "schrijven op"
+    ],
+    "u": [
+      "schrijft op"
+    ],
+    "question": [
+      "schrijf op"
+    ]
+  },
+  "course-3dc063f80f8b72f0": {
+    "ik": [
+      "land"
+    ],
+    "jij": [
+      "landt"
+    ],
+    "hij": [
+      "landt"
+    ],
+    "plural": [
+      "landen"
+    ],
+    "u": [
+      "landt"
+    ],
+    "question": [
+      "land"
+    ]
+  },
+  "course-3e65c24008b4482c": {
+    "ik": [
+      "hoef"
+    ],
+    "jij": [
+      "hoeft"
+    ],
+    "hij": [
+      "hoeft"
+    ],
+    "plural": [
+      "hoeven"
+    ],
+    "u": [
+      "hoeft"
+    ],
+    "question": [
+      "hoef"
+    ]
+  },
+  "course-3e6fcb4ecd330f36": {
+    "ik": [
+      "zon"
+    ],
+    "jij": [
+      "zont"
+    ],
+    "hij": [
+      "zont"
+    ],
+    "plural": [
+      "zonnen"
+    ],
+    "u": [
+      "zont"
+    ],
+    "question": [
+      "zon"
+    ]
+  },
+  "course-408c2ba4ac46806d": {
+    "ik": [
+      "blijf thuis"
+    ],
+    "jij": [
+      "blijft thuis"
+    ],
+    "hij": [
+      "blijft thuis"
+    ],
+    "plural": [
+      "blijven thuis"
+    ],
+    "u": [
+      "blijft thuis"
+    ],
+    "question": [
+      "blijf thuis"
+    ]
+  },
+  "course-4118592012211913": {
+    "ik": [
+      "beteken"
+    ],
+    "jij": [
+      "betekent"
+    ],
+    "hij": [
+      "betekent"
+    ],
+    "plural": [
+      "betekenen"
+    ],
+    "u": [
+      "betekent"
+    ],
+    "question": [
+      "beteken"
+    ]
+  },
+  "course-414ba33df9f4a36a": {
+    "ik": [
+      "ga weg"
+    ],
+    "jij": [
+      "gaat weg"
+    ],
+    "hij": [
+      "gaat weg"
+    ],
+    "plural": [
+      "gaan weg"
+    ],
+    "u": [
+      "gaat weg"
+    ],
+    "question": [
+      "ga weg"
+    ]
+  },
+  "course-4154992d38a32e53": {
+    "ik": [
+      "hou",
+      "houd"
+    ],
+    "jij": [
+      "houdt"
+    ],
+    "hij": [
+      "houdt"
+    ],
+    "plural": [
+      "houden"
+    ],
+    "u": [
+      "houdt"
+    ],
+    "question": [
+      "hou",
+      "houd"
+    ]
+  },
+  "course-43af2a0302d322b8": {
+    "ik": [
+      "rij",
+      "rijd"
+    ],
+    "jij": [
+      "rijdt"
+    ],
+    "hij": [
+      "rijdt"
+    ],
+    "plural": [
+      "rijden"
+    ],
+    "u": [
+      "rijdt"
+    ],
+    "question": [
+      "rij",
+      "rijd"
+    ]
+  },
+  "course-44a95924ac5e5c03": {
+    "ik": [
+      "zwem"
+    ],
+    "jij": [
+      "zwemt"
+    ],
+    "hij": [
+      "zwemt"
+    ],
+    "plural": [
+      "zwemmen"
+    ],
+    "u": [
+      "zwemt"
+    ],
+    "question": [
+      "zwem"
+    ]
+  },
+  "course-468da85c69ace6ed": {
+    "ik": [
+      "oefen"
+    ],
+    "jij": [
+      "oefent"
+    ],
+    "hij": [
+      "oefent"
+    ],
+    "plural": [
+      "oefenen"
+    ],
+    "u": [
+      "oefent"
+    ],
+    "question": [
+      "oefen"
+    ]
+  },
+  "course-4cfb29fced494327": {
+    "ik": [
+      "help"
+    ],
+    "jij": [
+      "helpt"
+    ],
+    "hij": [
+      "helpt"
+    ],
+    "plural": [
+      "helpen"
+    ],
+    "u": [
+      "helpt"
+    ],
+    "question": [
+      "help"
+    ]
+  },
+  "course-4f075ac5d5aca74f": {
+    "ik": [
+      "open"
+    ],
+    "jij": [
+      "opent"
+    ],
+    "hij": [
+      "opent"
+    ],
+    "plural": [
+      "openen"
+    ],
+    "u": [
+      "opent"
+    ],
+    "question": [
+      "open"
+    ]
+  },
+  "course-4f9a779e8a5002be": {
+    "ik": [
+      "spel"
+    ],
+    "jij": [
+      "spelt"
+    ],
+    "hij": [
+      "spelt"
+    ],
+    "plural": [
+      "spellen"
+    ],
+    "u": [
+      "spelt"
+    ],
+    "question": [
+      "spel"
+    ]
+  },
+  "course-50331244344dac68": {
+    "ik": [
+      "durf"
+    ],
+    "jij": [
+      "durft"
+    ],
+    "hij": [
+      "durft"
+    ],
+    "plural": [
+      "durven"
+    ],
+    "u": [
+      "durft"
+    ],
+    "question": [
+      "durf"
+    ]
+  },
+  "course-5306fd79cde35b36": {
+    "ik": [
+      "verjaar"
+    ],
+    "jij": [
+      "verjaart"
+    ],
+    "hij": [
+      "verjaart"
+    ],
+    "plural": [
+      "verjaren"
+    ],
+    "u": [
+      "verjaart"
+    ],
+    "question": [
+      "verjaar"
+    ]
+  },
+  "course-542500079b091fb7": {
+    "ik": [
+      "les"
+    ],
+    "jij": [
+      "lest"
+    ],
+    "hij": [
+      "lest"
+    ],
+    "plural": [
+      "lessen"
+    ],
+    "u": [
+      "lest"
+    ],
+    "question": [
+      "les"
+    ]
+  },
+  "course-547224a77b128d3b": {
+    "ik": [
+      "impliceer"
+    ],
+    "jij": [
+      "impliceert"
+    ],
+    "hij": [
+      "impliceert"
+    ],
+    "plural": [
+      "impliceren"
+    ],
+    "u": [
+      "impliceert"
+    ],
+    "question": [
+      "impliceer"
+    ]
+  },
+  "course-550d940b71738a1d": {
+    "ik": [
+      "bezoek"
+    ],
+    "jij": [
+      "bezoekt"
+    ],
+    "hij": [
+      "bezoekt"
+    ],
+    "plural": [
+      "bezoeken"
+    ],
+    "u": [
+      "bezoekt"
+    ],
+    "question": [
+      "bezoek"
+    ]
+  },
+  "course-592211f72949f100": {
+    "ik": [
+      "refereer"
+    ],
+    "jij": [
+      "refereert"
+    ],
+    "hij": [
+      "refereert"
+    ],
+    "plural": [
+      "refereren"
+    ],
+    "u": [
+      "refereert"
+    ],
+    "question": [
+      "refereer"
+    ]
+  },
+  "course-5977f4208c663f7c": {
+    "ik": [
+      "doe uit"
+    ],
+    "jij": [
+      "doet uit"
+    ],
+    "hij": [
+      "doet uit"
+    ],
+    "plural": [
+      "doen uit"
+    ],
+    "u": [
+      "doet uit"
+    ],
+    "question": [
+      "doe uit"
+    ]
+  },
+  "course-5b955f9e971bf304": {
+    "ik": [
+      "memoriseer"
+    ],
+    "jij": [
+      "memoriseert"
+    ],
+    "hij": [
+      "memoriseert"
+    ],
+    "plural": [
+      "memoriseren"
+    ],
+    "u": [
+      "memoriseert"
+    ],
+    "question": [
+      "memoriseer"
+    ]
+  },
+  "course-5dcbdf210f7ab493": {
+    "ik": [
+      "taal"
+    ],
+    "jij": [
+      "taalt"
+    ],
+    "hij": [
+      "taalt"
+    ],
+    "plural": [
+      "talen"
+    ],
+    "u": [
+      "taalt"
+    ],
+    "question": [
+      "taal"
+    ]
+  },
+  "course-5f4bbfcfb240d268": {
+    "ik": [
+      "herhaal"
+    ],
+    "jij": [
+      "herhaalt"
+    ],
+    "hij": [
+      "herhaalt"
+    ],
+    "plural": [
+      "herhalen"
+    ],
+    "u": [
+      "herhaalt"
+    ],
+    "question": [
+      "herhaal"
+    ]
+  },
+  "course-6351faeeaafb04b9": {
+    "ik": [
+      "tel"
+    ],
+    "jij": [
+      "telt"
+    ],
+    "hij": [
+      "telt"
+    ],
+    "plural": [
+      "tellen"
+    ],
+    "u": [
+      "telt"
+    ],
+    "question": [
+      "tel"
+    ]
+  },
+  "course-63efb9da4bc140f3": {
+    "ik": [
+      "deel"
+    ],
+    "jij": [
+      "deelt"
+    ],
+    "hij": [
+      "deelt"
+    ],
+    "plural": [
+      "delen"
+    ],
+    "u": [
+      "deelt"
+    ],
+    "question": [
+      "deel"
+    ]
+  },
+  "course-6479aa985b867c0b": {
+    "ik": [
+      "doe"
+    ],
+    "jij": [
+      "doet"
+    ],
+    "hij": [
+      "doet"
+    ],
+    "plural": [
+      "doen"
+    ],
+    "u": [
+      "doet"
+    ],
+    "question": [
+      "doe"
+    ]
+  },
+  "course-651875051a62f4bd": {
+    "ik": [
+      "beeld"
+    ],
+    "jij": [
+      "beeldt"
+    ],
+    "hij": [
+      "beeldt"
+    ],
+    "plural": [
+      "beelden"
+    ],
+    "u": [
+      "beeldt"
+    ],
+    "question": [
+      "beeld"
+    ]
+  },
+  "course-6b11a99a6c1d2997": {
+    "ik": [
+      "kom thuis"
+    ],
+    "jij": [
+      "komt thuis"
+    ],
+    "hij": [
+      "komt thuis"
+    ],
+    "plural": [
+      "komen thuis"
+    ],
+    "u": [
+      "komt thuis"
+    ],
+    "question": [
+      "kom thuis"
+    ]
+  },
+  "course-6db9b785a839d4b6": {
+    "ik": [
+      "weet"
+    ],
+    "jij": [
+      "weet"
+    ],
+    "hij": [
+      "weet"
+    ],
+    "plural": [
+      "weten"
+    ],
+    "u": [
+      "weet"
+    ],
+    "question": [
+      "weet"
+    ]
+  },
+  "course-70328f26947c4975": {
+    "ik": [
+      "temperatuur"
+    ],
+    "jij": [
+      "temperatuurt"
+    ],
+    "hij": [
+      "temperatuurt"
+    ],
+    "plural": [
+      "temperaturen"
+    ],
+    "u": [
+      "temperatuurt"
+    ],
+    "question": [
+      "temperatuur"
+    ]
+  },
+  "course-71651d41f45cf49f": {
+    "ik": [
+      "leer"
+    ],
+    "jij": [
+      "leert"
+    ],
+    "hij": [
+      "leert"
+    ],
+    "plural": [
+      "leren"
+    ],
+    "u": [
+      "leert"
+    ],
+    "question": [
+      "leer"
+    ]
+  },
+  "course-749b221c64ba54db": {
+    "ik": [
+      "teken"
+    ],
+    "jij": [
+      "tekent"
+    ],
+    "hij": [
+      "tekent"
+    ],
+    "plural": [
+      "tekenen"
+    ],
+    "u": [
+      "tekent"
+    ],
+    "question": [
+      "teken"
+    ]
+  },
+  "course-78b743bab199b342": {
+    "ik": [
+      "huis"
+    ],
+    "jij": [
+      "huist"
+    ],
+    "hij": [
+      "huist"
+    ],
+    "plural": [
+      "huizen"
+    ],
+    "u": [
+      "huist"
+    ],
+    "question": [
+      "huis"
+    ]
+  },
+  "course-78d4aa1b8423d4c9": {
+    "ik": [
+      "waai"
+    ],
+    "jij": [
+      "waait"
+    ],
+    "hij": [
+      "waait"
+    ],
+    "plural": [
+      "waaien"
+    ],
+    "u": [
+      "waait"
+    ],
+    "question": [
+      "waai"
+    ]
+  },
+  "course-7bbbf03453e34d63": {
+    "ik": [
+      "trek"
+    ],
+    "jij": [
+      "trekt"
+    ],
+    "hij": [
+      "trekt"
+    ],
+    "plural": [
+      "trekken"
+    ],
+    "u": [
+      "trekt"
+    ],
+    "question": [
+      "trek"
+    ]
+  },
+  "course-7bf4ce804a0b3a96": {
+    "ik": [
+      "speel"
+    ],
+    "jij": [
+      "speelt"
+    ],
+    "hij": [
+      "speelt"
+    ],
+    "plural": [
+      "spelen"
+    ],
+    "u": [
+      "speelt"
+    ],
+    "question": [
+      "speel"
+    ]
+  },
+  "course-7e5f179576fa12d3": {
+    "ik": [
+      "identificeer"
+    ],
+    "jij": [
+      "identificeert"
+    ],
+    "hij": [
+      "identificeert"
+    ],
+    "plural": [
+      "identificeren"
+    ],
+    "u": [
+      "identificeert"
+    ],
+    "question": [
+      "identificeer"
+    ]
+  },
+  "course-7f373ccd5c4d75fe": {
+    "ik": [
+      "spreek af"
+    ],
+    "jij": [
+      "spreekt af"
+    ],
+    "hij": [
+      "spreekt af"
+    ],
+    "plural": [
+      "spreken af"
+    ],
+    "u": [
+      "spreekt af"
+    ],
+    "question": [
+      "spreek af"
+    ]
+  },
+  "course-855823d771f183e3": {
+    "ik": [
+      "zin"
+    ],
+    "jij": [
+      "zint"
+    ],
+    "hij": [
+      "zint"
+    ],
+    "plural": [
+      "zinnen"
+    ],
+    "u": [
+      "zint"
+    ],
+    "question": [
+      "zin"
+    ]
+  },
+  "course-85d9786cfdade67e": {
+    "ik": [
+      "roep"
+    ],
+    "jij": [
+      "roept"
+    ],
+    "hij": [
+      "roept"
+    ],
+    "plural": [
+      "roepen"
+    ],
+    "u": [
+      "roept"
+    ],
+    "question": [
+      "roep"
+    ]
+  },
+  "course-8604a39d215845d6": {
+    "ik": [
+      "rook"
+    ],
+    "jij": [
+      "rookt"
+    ],
+    "hij": [
+      "rookt"
+    ],
+    "plural": [
+      "roken"
+    ],
+    "u": [
+      "rookt"
+    ],
+    "question": [
+      "rook"
+    ]
+  },
+  "course-865d952a7591e98e": {
+    "ik": [
+      "serveer"
+    ],
+    "jij": [
+      "serveert"
+    ],
+    "hij": [
+      "serveert"
+    ],
+    "plural": [
+      "serveren"
+    ],
+    "u": [
+      "serveert"
+    ],
+    "question": [
+      "serveer"
+    ]
+  },
+  "course-870545a68247b0ae": {
+    "ik": [
+      "hoop"
+    ],
+    "jij": [
+      "hoopt"
+    ],
+    "hij": [
+      "hoopt"
+    ],
+    "plural": [
+      "hopen"
+    ],
+    "u": [
+      "hoopt"
+    ],
+    "question": [
+      "hoop"
+    ]
+  },
+  "course-8957b8d4dec553a6": {
+    "ik": [
+      "schaam"
+    ],
+    "jij": [
+      "schaamt"
+    ],
+    "hij": [
+      "schaamt"
+    ],
+    "plural": [
+      "schamen"
+    ],
+    "u": [
+      "schaamt"
+    ],
+    "question": [
+      "schaam"
+    ]
+  },
+  "course-8d268b99227e0764": {
+    "ik": [
+      "versta"
+    ],
+    "jij": [
+      "verstaat"
+    ],
+    "hij": [
+      "verstaat"
+    ],
+    "plural": [
+      "verstaan"
+    ],
+    "u": [
+      "verstaat"
+    ],
+    "question": [
+      "versta"
+    ]
+  },
+  "course-925cf4c82856eb81": {
+    "ik": [
+      "stap"
+    ],
+    "jij": [
+      "stapt"
+    ],
+    "hij": [
+      "stapt"
+    ],
+    "plural": [
+      "stappen"
+    ],
+    "u": [
+      "stapt"
+    ],
+    "question": [
+      "stap"
+    ]
+  },
+  "course-9374ca4cb8941b2e": {
+    "ik": [
+      "merk"
+    ],
+    "jij": [
+      "merkt"
+    ],
+    "hij": [
+      "merkt"
+    ],
+    "plural": [
+      "merken"
+    ],
+    "u": [
+      "merkt"
+    ],
+    "question": [
+      "merk"
+    ]
+  },
+  "course-961bc9e20bf29351": {
+    "ik": [
+      "bus"
+    ],
+    "jij": [
+      "bust"
+    ],
+    "hij": [
+      "bust"
+    ],
+    "plural": [
+      "bussen"
+    ],
+    "u": [
+      "bust"
+    ],
+    "question": [
+      "bus"
+    ]
+  },
+  "course-97fe308c57adc963": {
+    "ik": [
+      "formuleer"
+    ],
+    "jij": [
+      "formuleert"
+    ],
+    "hij": [
+      "formuleert"
+    ],
+    "plural": [
+      "formuleren"
+    ],
+    "u": [
+      "formuleert"
+    ],
+    "question": [
+      "formuleer"
+    ]
+  },
+  "course-9a5af26b5dd6ec2e": {
+    "ik": [
+      "ontbijt"
+    ],
+    "jij": [
+      "ontbijt"
+    ],
+    "hij": [
+      "ontbijt"
+    ],
+    "plural": [
+      "ontbijten"
+    ],
+    "u": [
+      "ontbijt"
+    ],
+    "question": [
+      "ontbijt"
+    ]
+  },
+  "course-9f424c9a882607c9": {
+    "ik": [
+      "gebruik"
+    ],
+    "jij": [
+      "gebruikt"
+    ],
+    "hij": [
+      "gebruikt"
+    ],
+    "plural": [
+      "gebruiken"
+    ],
+    "u": [
+      "gebruikt"
+    ],
+    "question": [
+      "gebruik"
+    ]
+  },
+  "course-a03adcf0ac8910d1": {
+    "ik": [
+      "verlang"
+    ],
+    "jij": [
+      "verlangt"
+    ],
+    "hij": [
+      "verlangt"
+    ],
+    "plural": [
+      "verlangen"
+    ],
+    "u": [
+      "verlangt"
+    ],
+    "question": [
+      "verlang"
+    ]
+  },
+  "course-a05e5d21d9527704": {
+    "ik": [
+      "combineer"
+    ],
+    "jij": [
+      "combineert"
+    ],
+    "hij": [
+      "combineert"
+    ],
+    "plural": [
+      "combineren"
+    ],
+    "u": [
+      "combineert"
+    ],
+    "question": [
+      "combineer"
+    ]
+  },
+  "course-a1831692053f1625": {
+    "ik": [
+      "lig"
+    ],
+    "jij": [
+      "ligt"
+    ],
+    "hij": [
+      "ligt"
+    ],
+    "plural": [
+      "liggen"
+    ],
+    "u": [
+      "ligt"
+    ],
+    "question": [
+      "lig"
+    ]
+  },
+  "course-a2be51e89e09104d": {
+    "ik": [
+      "vorm"
+    ],
+    "jij": [
+      "vormt"
+    ],
+    "hij": [
+      "vormt"
+    ],
+    "plural": [
+      "vormen"
+    ],
+    "u": [
+      "vormt"
+    ],
+    "question": [
+      "vorm"
+    ]
+  },
+  "course-a344d9a6110bdc78": {
+    "ik": [
+      "doe aan"
+    ],
+    "jij": [
+      "doet aan"
+    ],
+    "hij": [
+      "doet aan"
+    ],
+    "plural": [
+      "doen aan"
+    ],
+    "u": [
+      "doet aan"
+    ],
+    "question": [
+      "doe aan"
+    ]
+  },
+  "course-a53ae93dace5f10d": {
+    "ik": [
+      "ken"
+    ],
+    "jij": [
+      "kent"
+    ],
+    "hij": [
+      "kent"
+    ],
+    "plural": [
+      "kennen"
+    ],
+    "u": [
+      "kent"
+    ],
+    "question": [
+      "ken"
+    ]
+  },
+  "course-a90a2bcf4f2a1793": {
+    "ik": [
+      "poets"
+    ],
+    "jij": [
+      "poetst"
+    ],
+    "hij": [
+      "poetst"
+    ],
+    "plural": [
+      "poetsen"
+    ],
+    "u": [
+      "poetst"
+    ],
+    "question": [
+      "poets"
+    ]
+  },
+  "course-b0ab4e53bc94ae76": {
+    "ik": [
+      "sta"
+    ],
+    "jij": [
+      "staat"
+    ],
+    "hij": [
+      "staat"
+    ],
+    "plural": [
+      "staan"
+    ],
+    "u": [
+      "staat"
+    ],
+    "question": [
+      "sta"
+    ]
+  },
+  "course-b184048d4893820a": {
+    "ik": [
+      "kost"
+    ],
+    "jij": [
+      "kost"
+    ],
+    "hij": [
+      "kost"
+    ],
+    "plural": [
+      "kosten"
+    ],
+    "u": [
+      "kost"
+    ],
+    "question": [
+      "kost"
+    ]
+  },
+  "course-b9e16c3eee5a495c": {
+    "ik": [
+      "zal"
+    ],
+    "jij": [
+      "zult",
+      "zal"
+    ],
+    "hij": [
+      "zal"
+    ],
+    "plural": [
+      "zullen"
+    ],
+    "u": [
+      "zult",
+      "zal"
+    ],
+    "question": [
+      "zul",
+      "zal"
+    ]
+  },
+  "course-ba80305b07478ead": {
+    "ik": [
+      "word"
+    ],
+    "jij": [
+      "wordt"
+    ],
+    "hij": [
+      "wordt"
+    ],
+    "plural": [
+      "worden"
+    ],
+    "u": [
+      "wordt"
+    ],
+    "question": [
+      "word"
+    ]
+  },
+  "course-bb797e109926261f": {
+    "ik": [
+      "leef"
+    ],
+    "jij": [
+      "leeft"
+    ],
+    "hij": [
+      "leeft"
+    ],
+    "plural": [
+      "leven"
+    ],
+    "u": [
+      "leeft"
+    ],
+    "question": [
+      "leef"
+    ]
+  },
+  "course-bc00acbadd2d1cbc": {
+    "ik": [
+      "kan"
+    ],
+    "jij": [
+      "kunt",
+      "kan"
+    ],
+    "hij": [
+      "kan"
+    ],
+    "plural": [
+      "kunnen"
+    ],
+    "u": [
+      "kunt",
+      "kan"
+    ],
+    "question": [
+      "kun",
+      "kan"
+    ]
+  },
+  "course-bf0bdca561fab5dd": {
+    "ik": [
+      "maak"
+    ],
+    "jij": [
+      "maakt"
+    ],
+    "hij": [
+      "maakt"
+    ],
+    "plural": [
+      "maken"
+    ],
+    "u": [
+      "maakt"
+    ],
+    "question": [
+      "maak"
+    ]
+  },
+  "course-bf501c6cc82530d5": {
+    "ik": [
+      "moet"
+    ],
+    "jij": [
+      "moet"
+    ],
+    "hij": [
+      "moet"
+    ],
+    "plural": [
+      "moeten"
+    ],
+    "u": [
+      "moet"
+    ],
+    "question": [
+      "moet"
+    ]
+  },
+  "course-bfc52ba74896172c": {
+    "ik": [
+      "heet"
+    ],
+    "jij": [
+      "heet"
+    ],
+    "hij": [
+      "heet"
+    ],
+    "plural": [
+      "heten"
+    ],
+    "u": [
+      "heet"
+    ],
+    "question": [
+      "heet"
+    ]
+  },
+  "course-c7d1c537c5809e8f": {
+    "ik": [
+      "mag"
+    ],
+    "jij": [
+      "mag"
+    ],
+    "hij": [
+      "mag"
+    ],
+    "plural": [
+      "mogen"
+    ],
+    "u": [
+      "mag"
+    ],
+    "question": [
+      "mag"
+    ]
+  },
+  "course-ca01141381b89b0e": {
+    "ik": [
+      "zoek op"
+    ],
+    "jij": [
+      "zoekt op"
+    ],
+    "hij": [
+      "zoekt op"
+    ],
+    "plural": [
+      "zoeken op"
+    ],
+    "u": [
+      "zoekt op"
+    ],
+    "question": [
+      "zoek op"
+    ]
+  },
+  "course-cb36565b470beb95": {
+    "ik": [
+      "introduceer"
+    ],
+    "jij": [
+      "introduceert"
+    ],
+    "hij": [
+      "introduceert"
+    ],
+    "plural": [
+      "introduceren"
+    ],
+    "u": [
+      "introduceert"
+    ],
+    "question": [
+      "introduceer"
+    ]
+  },
+  "course-cc9fe95f1e379c2c": {
+    "ik": [
+      "wandel"
+    ],
+    "jij": [
+      "wandelt"
+    ],
+    "hij": [
+      "wandelt"
+    ],
+    "plural": [
+      "wandelen"
+    ],
+    "u": [
+      "wandelt"
+    ],
+    "question": [
+      "wandel"
+    ]
+  },
+  "course-ccf4aaf9a11cdf63": {
+    "ik": [
+      "haal"
+    ],
+    "jij": [
+      "haalt"
+    ],
+    "hij": [
+      "haalt"
+    ],
+    "plural": [
+      "halen"
+    ],
+    "u": [
+      "haalt"
+    ],
+    "question": [
+      "haal"
+    ]
+  },
+  "course-cd1f3b2852368947": {
+    "ik": [
+      "boek"
+    ],
+    "jij": [
+      "boekt"
+    ],
+    "hij": [
+      "boekt"
+    ],
+    "plural": [
+      "boeken"
+    ],
+    "u": [
+      "boekt"
+    ],
+    "question": [
+      "boek"
+    ]
+  },
+  "course-cdf9862d1f97b7d8": {
+    "ik": [
+      "zie"
+    ],
+    "jij": [
+      "ziet"
+    ],
+    "hij": [
+      "ziet"
+    ],
+    "plural": [
+      "zien"
+    ],
+    "u": [
+      "ziet"
+    ],
+    "question": [
+      "zie"
+    ]
+  },
+  "course-cfbdb40cb7e48ae6": {
+    "ik": [
+      "lach"
+    ],
+    "jij": [
+      "lacht"
+    ],
+    "hij": [
+      "lacht"
+    ],
+    "plural": [
+      "lachen"
+    ],
+    "u": [
+      "lacht"
+    ],
+    "question": [
+      "lach"
+    ]
+  },
+  "course-d058932161269d62": {
+    "ik": [
+      "start"
+    ],
+    "jij": [
+      "start"
+    ],
+    "hij": [
+      "start"
+    ],
+    "plural": [
+      "starten"
+    ],
+    "u": [
+      "start"
+    ],
+    "question": [
+      "start"
+    ]
+  },
+  "course-d6c65146abed8b78": {
+    "ik": [
+      "sla"
+    ],
+    "jij": [
+      "slaat"
+    ],
+    "hij": [
+      "slaat"
+    ],
+    "plural": [
+      "slaan"
+    ],
+    "u": [
+      "slaat"
+    ],
+    "question": [
+      "sla"
+    ]
+  },
+  "course-d8472e7f4f470b14": {
+    "ik": [
+      "raam"
+    ],
+    "jij": [
+      "raamt"
+    ],
+    "hij": [
+      "raamt"
+    ],
+    "plural": [
+      "ramen"
+    ],
+    "u": [
+      "raamt"
+    ],
+    "question": [
+      "raam"
+    ]
+  },
+  "course-d8a77779149a1a53": {
+    "ik": [
+      "trek aan"
+    ],
+    "jij": [
+      "trekt aan"
+    ],
+    "hij": [
+      "trekt aan"
+    ],
+    "plural": [
+      "trekken aan"
+    ],
+    "u": [
+      "trekt aan"
+    ],
+    "question": [
+      "trek aan"
+    ]
+  },
+  "course-dd1055a896438b9d": {
+    "ik": [
+      "beroep"
+    ],
+    "jij": [
+      "beroept"
+    ],
+    "hij": [
+      "beroept"
+    ],
+    "plural": [
+      "beroepen"
+    ],
+    "u": [
+      "beroept"
+    ],
+    "question": [
+      "beroep"
+    ]
+  },
+  "course-dd8aafb639004e18": {
+    "ik": [
+      "bel op"
+    ],
+    "jij": [
+      "belt op"
+    ],
+    "hij": [
+      "belt op"
+    ],
+    "plural": [
+      "bellen op"
+    ],
+    "u": [
+      "belt op"
+    ],
+    "question": [
+      "bel op"
+    ]
+  },
+  "course-df827d852570ecad": {
+    "ik": [
+      "kat"
+    ],
+    "jij": [
+      "kat"
+    ],
+    "hij": [
+      "kat"
+    ],
+    "plural": [
+      "katten"
+    ],
+    "u": [
+      "kat"
+    ],
+    "question": [
+      "kat"
+    ]
+  },
+  "course-e091368c241f0120": {
+    "ik": [
+      "stel voor"
+    ],
+    "jij": [
+      "stelt voor"
+    ],
+    "hij": [
+      "stelt voor"
+    ],
+    "plural": [
+      "stellen voor"
+    ],
+    "u": [
+      "stelt voor"
+    ],
+    "question": [
+      "stel voor"
+    ]
+  },
+  "course-e412ea7817612db6": {
+    "ik": [
+      "praat"
+    ],
+    "jij": [
+      "praat"
+    ],
+    "hij": [
+      "praat"
+    ],
+    "plural": [
+      "praten"
+    ],
+    "u": [
+      "praat"
+    ],
+    "question": [
+      "praat"
+    ]
+  },
+  "course-e44dbc601c94780b": {
+    "ik": [
+      "trek uit"
+    ],
+    "jij": [
+      "trekt uit"
+    ],
+    "hij": [
+      "trekt uit"
+    ],
+    "plural": [
+      "trekken uit"
+    ],
+    "u": [
+      "trekt uit"
+    ],
+    "question": [
+      "trek uit"
+    ]
+  },
+  "course-e4fed31aab4956cb": {
+    "ik": [
+      "controleer"
+    ],
+    "jij": [
+      "controleert"
+    ],
+    "hij": [
+      "controleert"
+    ],
+    "plural": [
+      "controleren"
+    ],
+    "u": [
+      "controleert"
+    ],
+    "question": [
+      "controleer"
+    ]
+  },
+  "course-e68dc2a41f8676a7": {
+    "ik": [
+      "plaats"
+    ],
+    "jij": [
+      "plaatst"
+    ],
+    "hij": [
+      "plaatst"
+    ],
+    "plural": [
+      "plaatsen"
+    ],
+    "u": [
+      "plaatst"
+    ],
+    "question": [
+      "plaats"
+    ]
+  },
+  "course-e879e52d4c9863e5": {
+    "ik": [
+      "oog"
+    ],
+    "jij": [
+      "oogt"
+    ],
+    "hij": [
+      "oogt"
+    ],
+    "plural": [
+      "ogen"
+    ],
+    "u": [
+      "oogt"
+    ],
+    "question": [
+      "oog"
+    ]
+  },
+  "course-e923890b4289f3e2": {
+    "ik": [
+      "groet"
+    ],
+    "jij": [
+      "groet"
+    ],
+    "hij": [
+      "groet"
+    ],
+    "plural": [
+      "groeten"
+    ],
+    "u": [
+      "groet"
+    ],
+    "question": [
+      "groet"
+    ]
+  },
+  "course-e9e28874f0838e41": {
+    "ik": [
+      "boot"
+    ],
+    "jij": [
+      "boot"
+    ],
+    "hij": [
+      "boot"
+    ],
+    "plural": [
+      "boten"
+    ],
+    "u": [
+      "boot"
+    ],
+    "question": [
+      "boot"
+    ]
+  },
+  "course-ea0a3561ce571243": {
+    "ik": [
+      "wacht"
+    ],
+    "jij": [
+      "wacht"
+    ],
+    "hij": [
+      "wacht"
+    ],
+    "plural": [
+      "wachten"
+    ],
+    "u": [
+      "wacht"
+    ],
+    "question": [
+      "wacht"
+    ]
+  },
+  "course-eb6cefc899574725": {
+    "ik": [
+      "wil"
+    ],
+    "jij": [
+      "wilt",
+      "wil"
+    ],
+    "hij": [
+      "wil"
+    ],
+    "plural": [
+      "willen"
+    ],
+    "u": [
+      "wilt",
+      "wil"
+    ],
+    "question": [
+      "wil"
+    ]
+  },
+  "course-eda5a835fd21f514": {
+    "ik": [
+      "stel"
+    ],
+    "jij": [
+      "stelt"
+    ],
+    "hij": [
+      "stelt"
+    ],
+    "plural": [
+      "stellen"
+    ],
+    "u": [
+      "stelt"
+    ],
+    "question": [
+      "stel"
+    ]
+  },
+  "course-efba59d78462a559": {
+    "ik": [
+      "bom"
+    ],
+    "jij": [
+      "bomt"
+    ],
+    "hij": [
+      "bomt"
+    ],
+    "plural": [
+      "bommen"
+    ],
+    "u": [
+      "bomt"
+    ],
+    "question": [
+      "bom"
+    ]
+  },
+  "course-f33444a746c2451f": {
+    "ik": [
+      "reis"
+    ],
+    "jij": [
+      "reist"
+    ],
+    "hij": [
+      "reist"
+    ],
+    "plural": [
+      "reizen"
+    ],
+    "u": [
+      "reist"
+    ],
+    "question": [
+      "reis"
+    ]
+  },
+  "course-f52ff6c83683aaff": {
+    "ik": [
+      "boer"
+    ],
+    "jij": [
+      "boert"
+    ],
+    "hij": [
+      "boert"
+    ],
+    "plural": [
+      "boeren"
+    ],
+    "u": [
+      "boert"
+    ],
+    "question": [
+      "boer"
+    ]
+  },
+  "course-f655427ea405d9c5": {
+    "ik": [
+      "steek over"
+    ],
+    "jij": [
+      "steekt over"
+    ],
+    "hij": [
+      "steekt over"
+    ],
+    "plural": [
+      "steken over"
+    ],
+    "u": [
+      "steekt over"
+    ],
+    "question": [
+      "steek over"
+    ]
+  },
+  "course-f6764c62b72d8a06": {
+    "ik": [
+      "plant"
+    ],
+    "jij": [
+      "plant"
+    ],
+    "hij": [
+      "plant"
+    ],
+    "plural": [
+      "planten"
+    ],
+    "u": [
+      "plant"
+    ],
+    "question": [
+      "plant"
+    ]
+  },
+  "course-f9c1aa3fc037608e": {
+    "ik": [
+      "eer"
+    ],
+    "jij": [
+      "eert"
+    ],
+    "hij": [
+      "eert"
+    ],
+    "plural": [
+      "eren"
+    ],
+    "u": [
+      "eert"
+    ],
+    "question": [
+      "eer"
+    ]
+  },
+  "course-fa5fd55668cd52da": {
+    "ik": [
+      "kaart"
+    ],
+    "jij": [
+      "kaart"
+    ],
+    "hij": [
+      "kaart"
+    ],
+    "plural": [
+      "kaarten"
+    ],
+    "u": [
+      "kaart"
+    ],
+    "question": [
+      "kaart"
+    ]
+  },
+  "course-fa9d0038f28c99cf": {
+    "ik": [
+      "stop"
+    ],
+    "jij": [
+      "stopt"
+    ],
+    "hij": [
+      "stopt"
+    ],
+    "plural": [
+      "stoppen"
+    ],
+    "u": [
+      "stopt"
+    ],
+    "question": [
+      "stop"
+    ]
+  },
+  "course-fd4652760f9c57ed": {
+    "ik": [
+      "week"
+    ],
+    "jij": [
+      "weekt"
+    ],
+    "hij": [
+      "weekt"
+    ],
+    "plural": [
+      "weken"
+    ],
+    "u": [
+      "weekt"
+    ],
+    "question": [
+      "week"
+    ]
+  },
+  "drinken-051edd": {
+    "ik": [
+      "drink"
+    ],
+    "jij": [
+      "drinkt"
+    ],
+    "hij": [
+      "drinkt"
+    ],
+    "plural": [
+      "drinken"
+    ],
+    "u": [
+      "drinkt"
+    ],
+    "question": [
+      "drink"
+    ]
+  },
+  "eten-1f9d63": {
+    "ik": [
+      "eet"
+    ],
+    "jij": [
+      "eet"
+    ],
+    "hij": [
+      "eet"
+    ],
+    "plural": [
+      "eten"
+    ],
+    "u": [
+      "eet"
+    ],
+    "question": [
+      "eet"
+    ]
+  },
+  "fietsen-da56f3": {
+    "ik": [
+      "fiets"
+    ],
+    "jij": [
+      "fietst"
+    ],
+    "hij": [
+      "fietst"
+    ],
+    "plural": [
+      "fietsen"
+    ],
+    "u": [
+      "fietst"
+    ],
+    "question": [
+      "fiets"
+    ]
+  },
+  "gaan-c62d45": {
+    "ik": [
+      "ga"
+    ],
+    "jij": [
+      "gaat"
+    ],
+    "hij": [
+      "gaat"
+    ],
+    "plural": [
+      "gaan"
+    ],
+    "u": [
+      "gaat"
+    ],
+    "question": [
+      "ga"
+    ]
+  },
+  "geven-5f7d19": {
+    "ik": [
+      "geef"
+    ],
+    "jij": [
+      "geeft"
+    ],
+    "hij": [
+      "geeft"
+    ],
+    "plural": [
+      "geven"
+    ],
+    "u": [
+      "geeft"
+    ],
+    "question": [
+      "geef"
+    ]
+  },
+  "hebben-6a346c": {
+    "ik": [
+      "heb"
+    ],
+    "jij": [
+      "hebt"
+    ],
+    "hij": [
+      "heeft"
+    ],
+    "plural": [
+      "hebben"
+    ],
+    "u": [
+      "hebt",
+      "heeft"
+    ],
+    "question": [
+      "heb"
+    ]
+  },
+  "kijken-bf49be": {
+    "ik": [
+      "kijk"
+    ],
+    "jij": [
+      "kijkt"
+    ],
+    "hij": [
+      "kijkt"
+    ],
+    "plural": [
+      "kijken"
+    ],
+    "u": [
+      "kijkt"
+    ],
+    "question": [
+      "kijk"
+    ]
+  },
+  "koken-1cf4bf": {
+    "ik": [
+      "kook"
+    ],
+    "jij": [
+      "kookt"
+    ],
+    "hij": [
+      "kookt"
+    ],
+    "plural": [
+      "koken"
+    ],
+    "u": [
+      "kookt"
+    ],
+    "question": [
+      "kook"
+    ]
+  },
+  "komen-d865e1": {
+    "ik": [
+      "kom"
+    ],
+    "jij": [
+      "komt"
+    ],
+    "hij": [
+      "komt"
+    ],
+    "plural": [
+      "komen"
+    ],
+    "u": [
+      "komt"
+    ],
+    "question": [
+      "kom"
+    ]
+  },
+  "kopen-255b97": {
+    "ik": [
+      "koop"
+    ],
+    "jij": [
+      "koopt"
+    ],
+    "hij": [
+      "koopt"
+    ],
+    "plural": [
+      "kopen"
+    ],
+    "u": [
+      "koopt"
+    ],
+    "question": [
+      "koop"
+    ]
+  },
+  "lesson-02cb431196fd4665": {
+    "ik": [
+      "tank"
+    ],
+    "jij": [
+      "tankt"
+    ],
+    "hij": [
+      "tankt"
+    ],
+    "plural": [
+      "tanken"
+    ],
+    "u": [
+      "tankt"
+    ],
+    "question": [
+      "tank"
+    ]
+  },
+  "lesson-0fcf10974709ec67": {
+    "ik": [
+      "geloof"
+    ],
+    "jij": [
+      "gelooft"
+    ],
+    "hij": [
+      "gelooft"
+    ],
+    "plural": [
+      "geloven"
+    ],
+    "u": [
+      "gelooft"
+    ],
+    "question": [
+      "geloof"
+    ]
+  },
+  "lesson-2690d931f187a97b": {
+    "ik": [
+      "bedank"
+    ],
+    "jij": [
+      "bedankt"
+    ],
+    "hij": [
+      "bedankt"
+    ],
+    "plural": [
+      "bedanken"
+    ],
+    "u": [
+      "bedankt"
+    ],
+    "question": [
+      "bedank"
+    ]
+  },
+  "lesson-2ca4009104319f10": {
+    "ik": [
+      "krijg"
+    ],
+    "jij": [
+      "krijgt"
+    ],
+    "hij": [
+      "krijgt"
+    ],
+    "plural": [
+      "krijgen"
+    ],
+    "u": [
+      "krijgt"
+    ],
+    "question": [
+      "krijg"
+    ]
+  },
+  "lesson-547fade450994701": {
+    "ik": [
+      "sta klaar"
+    ],
+    "jij": [
+      "staat klaar"
+    ],
+    "hij": [
+      "staat klaar"
+    ],
+    "plural": [
+      "staan klaar"
+    ],
+    "u": [
+      "staat klaar"
+    ],
+    "question": [
+      "sta klaar"
+    ]
+  },
+  "lesson-87cdaf5010f7600d": {
+    "ik": [
+      "verhuis"
+    ],
+    "jij": [
+      "verhuist"
+    ],
+    "hij": [
+      "verhuist"
+    ],
+    "plural": [
+      "verhuizen"
+    ],
+    "u": [
+      "verhuist"
+    ],
+    "question": [
+      "verhuis"
+    ]
+  },
+  "lesson-8861698cdd980157": {
+    "ik": [
+      "verplaats"
+    ],
+    "jij": [
+      "verplaatst"
+    ],
+    "hij": [
+      "verplaatst"
+    ],
+    "plural": [
+      "verplaatsen"
+    ],
+    "u": [
+      "verplaatst"
+    ],
+    "question": [
+      "verplaats"
+    ]
+  },
+  "lesson-c2f01ee6e4c2f11f": {
+    "ik": [
+      "kies"
+    ],
+    "jij": [
+      "kiest"
+    ],
+    "hij": [
+      "kiest"
+    ],
+    "plural": [
+      "kiezen"
+    ],
+    "u": [
+      "kiest"
+    ],
+    "question": [
+      "kies"
+    ]
+  },
+  "lesson-c64f66074592667a": {
+    "ik": [
+      "parkeer"
+    ],
+    "jij": [
+      "parkeert"
+    ],
+    "hij": [
+      "parkeert"
+    ],
+    "plural": [
+      "parkeren"
+    ],
+    "u": [
+      "parkeert"
+    ],
+    "question": [
+      "parkeer"
+    ]
+  },
+  "lesson-d8dbef8bb42de290": {
+    "ik": [
+      "kom binnen"
+    ],
+    "jij": [
+      "komt binnen"
+    ],
+    "hij": [
+      "komt binnen"
+    ],
+    "plural": [
+      "komen binnen"
+    ],
+    "u": [
+      "komt binnen"
+    ],
+    "question": [
+      "kom binnen"
+    ]
+  },
+  "lesson-ddba9ed2446da71b": {
+    "ik": [
+      "bereid voor"
+    ],
+    "jij": [
+      "bereidt voor"
+    ],
+    "hij": [
+      "bereidt voor"
+    ],
+    "plural": [
+      "bereiden voor"
+    ],
+    "u": [
+      "bereidt voor"
+    ],
+    "question": [
+      "bereid voor"
+    ]
+  },
+  "lesson-ec62ae48e7078543": {
+    "ik": [
+      "rij in",
+      "rijd in"
+    ],
+    "jij": [
+      "rijdt in"
+    ],
+    "hij": [
+      "rijdt in"
+    ],
+    "plural": [
+      "rijden in"
+    ],
+    "u": [
+      "rijdt in"
+    ],
+    "question": [
+      "rij in",
+      "rijd in"
+    ]
+  },
+  "lezen-ba5076": {
+    "ik": [
+      "lees"
+    ],
+    "jij": [
+      "leest"
+    ],
+    "hij": [
+      "leest"
+    ],
+    "plural": [
+      "lezen"
+    ],
+    "u": [
+      "leest"
+    ],
+    "question": [
+      "lees"
+    ]
+  },
+  "lopen-4396b7": {
+    "ik": [
+      "loop"
+    ],
+    "jij": [
+      "loopt"
+    ],
+    "hij": [
+      "loopt"
+    ],
+    "plural": [
+      "lopen"
+    ],
+    "u": [
+      "loopt"
+    ],
+    "question": [
+      "loop"
+    ]
+  },
+  "luisteren-3bddf5": {
+    "ik": [
+      "luister"
+    ],
+    "jij": [
+      "luistert"
+    ],
+    "hij": [
+      "luistert"
+    ],
+    "plural": [
+      "luisteren"
+    ],
+    "u": [
+      "luistert"
+    ],
+    "question": [
+      "luister"
+    ]
+  },
+  "nemen-95a572": {
+    "ik": [
+      "neem"
+    ],
+    "jij": [
+      "neemt"
+    ],
+    "hij": [
+      "neemt"
+    ],
+    "plural": [
+      "nemen"
+    ],
+    "u": [
+      "neemt"
+    ],
+    "question": [
+      "neem"
+    ]
+  },
+  "opstaan-5efcce": {
+    "ik": [
+      "sta op"
+    ],
+    "jij": [
+      "staat op"
+    ],
+    "hij": [
+      "staat op"
+    ],
+    "plural": [
+      "staan op"
+    ],
+    "u": [
+      "staat op"
+    ],
+    "question": [
+      "sta op"
+    ]
+  },
+  "schrijven-44e56f": {
+    "ik": [
+      "schrijf"
+    ],
+    "jij": [
+      "schrijft"
+    ],
+    "hij": [
+      "schrijft"
+    ],
+    "plural": [
+      "schrijven"
+    ],
+    "u": [
+      "schrijft"
+    ],
+    "question": [
+      "schrijf"
+    ]
+  },
+  "slapen-942e1a": {
+    "ik": [
+      "slaap"
+    ],
+    "jij": [
+      "slaapt"
+    ],
+    "hij": [
+      "slaapt"
+    ],
+    "plural": [
+      "slapen"
+    ],
+    "u": [
+      "slaapt"
+    ],
+    "question": [
+      "slaap"
+    ]
+  },
+  "spreken-a39611": {
+    "ik": [
+      "spreek"
+    ],
+    "jij": [
+      "spreekt"
+    ],
+    "hij": [
+      "spreekt"
+    ],
+    "plural": [
+      "spreken"
+    ],
+    "u": [
+      "spreekt"
+    ],
+    "question": [
+      "spreek"
+    ]
+  },
+  "studeren-056e08": {
+    "ik": [
+      "studeer"
+    ],
+    "jij": [
+      "studeert"
+    ],
+    "hij": [
+      "studeert"
+    ],
+    "plural": [
+      "studeren"
+    ],
+    "u": [
+      "studeert"
+    ],
+    "question": [
+      "studeer"
+    ]
+  },
+  "vertrekken-bb8f30": {
+    "ik": [
+      "vertrek"
+    ],
+    "jij": [
+      "vertrekt"
+    ],
+    "hij": [
+      "vertrekt"
+    ],
+    "plural": [
+      "vertrekken"
+    ],
+    "u": [
+      "vertrekt"
+    ],
+    "question": [
+      "vertrek"
+    ]
+  },
+  "vinden-5124fa": {
+    "ik": [
+      "vind"
+    ],
+    "jij": [
+      "vindt"
+    ],
+    "hij": [
+      "vindt"
+    ],
+    "plural": [
+      "vinden"
+    ],
+    "u": [
+      "vindt"
+    ],
+    "question": [
+      "vind"
+    ]
+  },
+  "vragen-c5757c": {
+    "ik": [
+      "vraag"
+    ],
+    "jij": [
+      "vraagt"
+    ],
+    "hij": [
+      "vraagt"
+    ],
+    "plural": [
+      "vragen"
+    ],
+    "u": [
+      "vraagt"
+    ],
+    "question": [
+      "vraag"
+    ]
+  },
+  "werken-904b35": {
+    "ik": [
+      "werk"
+    ],
+    "jij": [
+      "werkt"
+    ],
+    "hij": [
+      "werkt"
+    ],
+    "plural": [
+      "werken"
+    ],
+    "u": [
+      "werkt"
+    ],
+    "question": [
+      "werk"
+    ]
+  },
+  "wonen-b3a41f": {
+    "ik": [
+      "woon"
+    ],
+    "jij": [
+      "woont"
+    ],
+    "hij": [
+      "woont"
+    ],
+    "plural": [
+      "wonen"
+    ],
+    "u": [
+      "woont"
+    ],
+    "question": [
+      "woon"
+    ]
+  },
+  "zeggen-eb6446": {
+    "ik": [
+      "zeg"
+    ],
+    "jij": [
+      "zegt"
+    ],
+    "hij": [
+      "zegt"
+    ],
+    "plural": [
+      "zeggen"
+    ],
+    "u": [
+      "zegt"
+    ],
+    "question": [
+      "zeg"
+    ]
+  },
+  "zijn-bb07d1": {
+    "ik": [
+      "ben"
+    ],
+    "jij": [
+      "bent"
+    ],
+    "hij": [
+      "is"
+    ],
+    "plural": [
+      "zijn"
+    ],
+    "u": [
+      "bent"
+    ],
+    "question": [
+      "ben"
+    ]
+  },
+  "zoeken-b35b1d": {
+    "ik": [
+      "zoek"
+    ],
+    "jij": [
+      "zoekt"
+    ],
+    "hij": [
+      "zoekt"
+    ],
+    "plural": [
+      "zoeken"
+    ],
+    "u": [
+      "zoekt"
+    ],
+    "question": [
+      "zoek"
+    ]
+  }
+}

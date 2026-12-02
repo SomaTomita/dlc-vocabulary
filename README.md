@@ -2,9 +2,9 @@
 
 [Open practice](https://somatomita.github.io/dlc-vocabulary/)
 
-Choose Lesson 14 or Lesson 15 under Topics to practise vocabulary from those slides. Mixed practice cycles through four choices, listening, typing and flashcards in a single round. Word details include pronunciation, forms and related examples.
+Mixed practice cycles through four choices, listening, typing and flashcards in a single round. After a vocabulary answer, you can optionally practise a present-tense verb form. Word details include pronunciation, forms and related examples.
 
-The deck has 2,243 study entries. The source index records 2,272 Dutch candidates and expressions across 1,152 PDF pages. An earlier review of 807 flagged readings confirmed 35 for the deck and ruled out 633. Another 139 OCR-only readings lacked source confirmation and were left out.
+The source index records 2,272 Dutch candidates and expressions across 1,152 PDF pages. An earlier review of 807 flagged readings confirmed 35 for the deck and ruled out 633. Another 139 OCR-only readings lacked source confirmation and were left out.
 
 ## Development
 
@@ -12,7 +12,7 @@ Run `npm ci` and `npm run dev`. Run `npm run build` to validate the content and 
 
 ## Add cards
 
-Add a reviewed entry to `content/words.json`, with a stable ID and a source locator. Define reusable review groups in `content/review.json` and add card IDs to the lesson filters in `content/lessons.json`. Keep IDs unchanged when correcting an existing card. Generate any missing audio, then run the build.
+Add a reviewed entry to `content/words.json`, with a stable ID, an existing topic and a source locator. Define reusable review groups in `content/review.json`. Keep IDs unchanged when correcting an existing card. Generate any missing audio, then run the build.
 
 Audio is generated with the Belgian Flemish [Piper rdh medium voice](https://huggingface.co/rhasspy/piper-voices/tree/main/nl/nl_BE/rdh/medium). The [Piper voice licensing notes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) identify the underlying rdh dataset as CC0. With Piper and ffmpeg installed, download the voice with `python -m piper.download_voices nl_BE-rdh-medium` and run `python scripts/generate-audio.py /path/to/nl_BE-rdh-medium.onnx`.
 
@@ -48,6 +48,7 @@ python3 scripts/audit_extraction.py \
 python3 scripts/import-course.py "$work/data-work" "$kaikki" \
   --cache "$work/cache" --audit "$work/course-audit.tsv" "${ocr[@]}" --write
 python3 scripts/build-quiz-alternatives.py "$kaikki"
+python3 scripts/build-verb-forms.py "$kaikki"
 ```
 
 The import preserves manually authored cards and stable IDs, matches observed word forms to dictionary entries, and records an outcome for every observation. Put extraction corrections in `content/course-glossary.json` and source-checked card meanings in `content/course-meanings.json`. Generate missing clips and run `npm run build` before publishing.

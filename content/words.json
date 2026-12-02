@@ -1559,14 +1559,6 @@
       {
         "label": "Present",
         "text": "ik ben; jij bent; hij is"
-      },
-      {
-        "label": "Past",
-        "text": "was; waren"
-      },
-      {
-        "label": "Past participle",
-        "text": "geweest"
       }
     ],
     "groups": []
@@ -1585,14 +1577,6 @@
       {
         "label": "Present",
         "text": "ik heb; jij hebt"
-      },
-      {
-        "label": "Past",
-        "text": "had; hadden"
-      },
-      {
-        "label": "Past participle",
-        "text": "gehad"
       }
     ],
     "groups": []
@@ -1611,14 +1595,6 @@
       {
         "label": "Present",
         "text": "ik ga; jij gaat"
-      },
-      {
-        "label": "Past",
-        "text": "ging; gingen"
-      },
-      {
-        "label": "Past participle",
-        "text": "gegaan"
       }
     ],
     "groups": []
@@ -1637,14 +1613,6 @@
       {
         "label": "Present",
         "text": "ik kom; jij komt"
-      },
-      {
-        "label": "Past",
-        "text": "kwam; kwamen"
-      },
-      {
-        "label": "Past participle",
-        "text": "gekomen"
       }
     ],
     "groups": []
@@ -1717,14 +1685,6 @@
       {
         "label": "Present",
         "text": "ik spreek; jij spreekt"
-      },
-      {
-        "label": "Past",
-        "text": "sprak; spraken"
-      },
-      {
-        "label": "Past participle",
-        "text": "gesproken"
       }
     ],
     "groups": []
@@ -1743,14 +1703,6 @@
       {
         "label": "Present",
         "text": "ik zeg; jij zegt"
-      },
-      {
-        "label": "Past",
-        "text": "zei; zeiden"
-      },
-      {
-        "label": "Past participle",
-        "text": "gezegd"
       }
     ],
     "groups": []
@@ -1769,14 +1721,6 @@
       {
         "label": "Present",
         "text": "ik eet; jij eet"
-      },
-      {
-        "label": "Past",
-        "text": "at; aten"
-      },
-      {
-        "label": "Past participle",
-        "text": "gegeten"
       }
     ],
     "groups": []
@@ -1795,14 +1739,6 @@
       {
         "label": "Present",
         "text": "ik drink; jij drinkt"
-      },
-      {
-        "label": "Past",
-        "text": "dronk; dronken"
-      },
-      {
-        "label": "Past participle",
-        "text": "gedronken"
       }
     ],
     "groups": []
@@ -1821,14 +1757,6 @@
       {
         "label": "Present",
         "text": "ik slaap; jij slaapt"
-      },
-      {
-        "label": "Past",
-        "text": "sliep; sliepen"
-      },
-      {
-        "label": "Past participle",
-        "text": "geslapen"
       }
     ],
     "groups": []
@@ -1847,14 +1775,6 @@
       {
         "label": "Present",
         "text": "ik lees; jij leest"
-      },
-      {
-        "label": "Past",
-        "text": "las; lazen"
-      },
-      {
-        "label": "Past participle",
-        "text": "gelezen"
       }
     ],
     "groups": []
@@ -1873,14 +1793,6 @@
       {
         "label": "Present",
         "text": "ik kijk; jij kijkt"
-      },
-      {
-        "label": "Past",
-        "text": "keek; keken"
-      },
-      {
-        "label": "Past participle",
-        "text": "gekeken"
       }
     ],
     "groups": []
@@ -1935,14 +1847,6 @@
       {
         "label": "Present",
         "text": "ik loop; jij loopt"
-      },
-      {
-        "label": "Past",
-        "text": "liep; liepen"
-      },
-      {
-        "label": "Past participle",
-        "text": "gelopen"
       }
     ],
     "groups": []
@@ -1979,14 +1883,6 @@
       {
         "label": "Present",
         "text": "ik koop; jij koopt"
-      },
-      {
-        "label": "Past",
-        "text": "kocht; kochten"
-      },
-      {
-        "label": "Past participle",
-        "text": "gekocht"
       }
     ],
     "groups": []
@@ -2005,14 +1901,6 @@
       {
         "label": "Present",
         "text": "ik zoek; jij zoekt"
-      },
-      {
-        "label": "Past",
-        "text": "zocht; zochten"
-      },
-      {
-        "label": "Past participle",
-        "text": "gezocht"
       }
     ],
     "groups": []
@@ -2031,14 +1919,6 @@
       {
         "label": "Present",
         "text": "ik vind; jij vindt"
-      },
-      {
-        "label": "Past",
-        "text": "vond; vonden"
-      },
-      {
-        "label": "Past participle",
-        "text": "gevonden"
       }
     ],
     "groups": []
@@ -2057,14 +1937,6 @@
       {
         "label": "Present",
         "text": "ik geef; jij geeft"
-      },
-      {
-        "label": "Past",
-        "text": "gaf; gaven"
-      },
-      {
-        "label": "Past participle",
-        "text": "gegeven"
       }
     ],
     "groups": []
@@ -2083,14 +1955,6 @@
       {
         "label": "Present",
         "text": "ik neem; jij neemt"
-      },
-      {
-        "label": "Past",
-        "text": "nam; namen"
-      },
-      {
-        "label": "Past participle",
-        "text": "genomen"
       }
     ],
     "groups": []
@@ -2109,14 +1973,6 @@
       {
         "label": "Present",
         "text": "ik vraag; jij vraagt"
-      },
-      {
-        "label": "Past",
-        "text": "vroeg; vroegen"
-      },
-      {
-        "label": "Past participle",
-        "text": "gevraagd"
       }
     ],
     "groups": []
@@ -2153,14 +2009,6 @@
       {
         "label": "Present",
         "text": "ik begrijp; jij begrijpt"
-      },
-      {
-        "label": "Past",
-        "text": "begreep; begrepen"
-      },
-      {
-        "label": "Past participle",
-        "text": "begrepen"
       }
     ],
     "groups": []
@@ -2179,14 +2027,6 @@
       {
         "label": "Present",
         "text": "ik schrijf; jij schrijft"
-      },
-      {
-        "label": "Past",
-        "text": "schreef; schreven"
-      },
-      {
-        "label": "Past participle",
-        "text": "geschreven"
       }
     ],
     "groups": []
@@ -2205,14 +2045,6 @@
       {
         "label": "Present",
         "text": "ik sta op; jij staat op"
-      },
-      {
-        "label": "Past",
-        "text": "stond op; stonden op"
-      },
-      {
-        "label": "Past participle",
-        "text": "opgestaan"
       }
     ],
     "groups": []
@@ -2231,14 +2063,6 @@
       {
         "label": "Present",
         "text": "ik vertrek; jij vertrekt"
-      },
-      {
-        "label": "Past",
-        "text": "vertrok; vertrokken"
-      },
-      {
-        "label": "Past participle",
-        "text": "vertrokken"
       }
     ],
     "groups": []
@@ -2257,14 +2081,6 @@
       {
         "label": "Present",
         "text": "ik kom aan; jij komt aan"
-      },
-      {
-        "label": "Past",
-        "text": "kwam aan; kwamen aan"
-      },
-      {
-        "label": "Past participle",
-        "text": "aangekomen"
       }
     ],
     "groups": []
@@ -4299,14 +4115,6 @@
       {
         "label": "Present",
         "text": "ik doe aan"
-      },
-      {
-        "label": "Past",
-        "text": "deed aan"
-      },
-      {
-        "label": "Past participle",
-        "text": "aangedaan"
       }
     ],
     "groups": [],
@@ -4338,20 +4146,6 @@
     }
   },
   {
-    "nl": "aantrek",
-    "kind": "verb",
-    "en": "first-person singular dependent-clause present indicative of aantrekken",
-    "forms": [],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "aantrek",
-    "id": "course-1909c1519fbc5789",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
-      "location": "p. 64"
-    }
-  },
-  {
     "nl": "aantrekken",
     "kind": "verb",
     "en": "to put on (clothes)",
@@ -4359,14 +4153,6 @@
       {
         "label": "Present",
         "text": "ik trek aan"
-      },
-      {
-        "label": "Past",
-        "text": "trok aan"
-      },
-      {
-        "label": "Past participle",
-        "text": "aangetrokken"
       }
     ],
     "groups": [],
@@ -4420,16 +4206,7 @@
     "nl": "academisch",
     "kind": "adjective",
     "en": "academic",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "academischer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest academisch"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "academisch",
@@ -4651,25 +4428,6 @@
     }
   },
   {
-    "nl": "actiefst",
-    "kind": "adjective",
-    "en": "active (superlative)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "actief"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "actief",
-    "id": "course-253b52450f8be0aa",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 11_17-11-26.pdf",
-      "location": "p. 19"
-    }
-  },
-  {
     "nl": "acties",
     "kind": "noun",
     "en": "action, activity, movement; especially (without article) a fast-paced activity (plural)",
@@ -4847,14 +4605,6 @@
       {
         "label": "Present",
         "text": "ik spreek af"
-      },
-      {
-        "label": "Past",
-        "text": "sprak af"
-      },
-      {
-        "label": "Past participle",
-        "text": "afgesproken"
       }
     ],
     "groups": [],
@@ -4960,16 +4710,7 @@
     "nl": "algemeen",
     "kind": "adjective",
     "en": "general",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "algemener"
-      },
-      {
-        "label": "Superlative",
-        "text": "algemeenst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "algemeen",
@@ -5307,16 +5048,7 @@
     "nl": "apart",
     "kind": "adjective",
     "en": "separate",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "aparter"
-      },
-      {
-        "label": "Superlative",
-        "text": "apartst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "apart",
@@ -5420,16 +5152,7 @@
     "nl": "Arabisch",
     "kind": "adjective",
     "en": "Arabian; Arab; Arabic",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Arabischer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Arabisch"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Arabisch",
@@ -5561,20 +5284,6 @@
       "file": "Dutch Language and Cultures_Les 5_13-10-26.pdf",
       "location": "p. 46"
     }
-  },
-  {
-    "nl": "aten",
-    "kind": "verb",
-    "en": "ate (plural past of eten)",
-    "forms": [],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "id": "course-7efcff28ed57e884",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 4_08-10-26.pdf",
-      "location": "p. 67"
-    },
-    "imported": true
   },
   {
     "nl": "de atlas",
@@ -5968,12 +5677,7 @@
     "nl": "bakken",
     "kind": "verb",
     "en": "to bake",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gebakken"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bakken",
@@ -6105,12 +5809,7 @@
     "nl": "beelden",
     "kind": "verb",
     "en": "to give an impression of something",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gebeeld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "beelden",
@@ -6242,16 +5941,7 @@
     "nl": "bekend",
     "kind": "adjective",
     "en": "known",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "bekender"
-      },
-      {
-        "label": "Superlative",
-        "text": "bekendst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bekend",
@@ -6317,16 +6007,7 @@
     "nl": "belangrijk",
     "kind": "adjective",
     "en": "important",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "belangrijker"
-      },
-      {
-        "label": "Superlative",
-        "text": "belangrijkst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "belangrijk",
@@ -6397,16 +6078,7 @@
     "nl": "Belgisch",
     "kind": "adjective",
     "en": "Belgian (of or pertaining to Belgium or its people)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Belgischer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Belgisch"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Belgisch",
@@ -6453,12 +6125,7 @@
     "nl": "bellen",
     "kind": "verb",
     "en": "to call (by phone); to ring",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gebeld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bellen",
@@ -6543,16 +6210,7 @@
     "nl": "bepaald",
     "kind": "adjective",
     "en": "certain",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "bepaalder"
-      },
-      {
-        "label": "Superlative",
-        "text": "bepaaldst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bepaald",
@@ -6618,12 +6276,7 @@
     "nl": "bergen",
     "kind": "verb",
     "en": "to store, to stash away",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geborgen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bergen",
@@ -6802,12 +6455,7 @@
     "nl": "betekenen",
     "kind": "verb",
     "en": "to mean, to signify",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "betekend"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "betekenen",
@@ -6897,16 +6545,7 @@
     "nl": "bewolkt",
     "kind": "adjective",
     "en": "cloudy",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "bewolkter"
-      },
-      {
-        "label": "Superlative",
-        "text": "bewolktst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bewolkt",
@@ -6953,12 +6592,7 @@
     "nl": "bezoeken",
     "kind": "verb",
     "en": "to visit",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "bezocht"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bezoeken",
@@ -7188,16 +6822,7 @@
     "nl": "biomedisch",
     "kind": "adjective",
     "en": "biomedical",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "biomedischer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest biomedisch"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "biomedisch",
@@ -7244,16 +6869,7 @@
     "nl": "blauw",
     "kind": "adjective",
     "en": "blue",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "blauwer"
-      },
-      {
-        "label": "Superlative",
-        "text": "blauwst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "blauw",
@@ -7283,38 +6899,10 @@
     }
   },
   {
-    "nl": "bleef",
-    "kind": "verb",
-    "en": "to stay, to remain (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "blijven"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "blijven",
-    "id": "course-08dde3286573338b",
-    "source": {
-      "file": "Deel 1_Les 4_Lied Clouseau_Pronomen_Omcircel het correcte woord.pdf",
-      "location": "p. 1"
-    }
-  },
-  {
     "nl": "blij",
     "kind": "adjective",
     "en": "happy; momentarily. For generally in life, see gelukkig",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "blijer"
-      },
-      {
-        "label": "Superlative",
-        "text": "blijst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "blij",
@@ -7366,12 +6954,7 @@
     "nl": "blijven",
     "kind": "verb",
     "en": "to stay, to remain",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gebleven"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "blijven",
@@ -7423,16 +7006,7 @@
     "nl": "blond",
     "kind": "adjective",
     "en": "blond, fair; of light color (usually said about light hair color, but it can also refer to beer)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "blonder"
-      },
-      {
-        "label": "Superlative",
-        "text": "blondst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "blond",
@@ -7498,12 +7072,7 @@
     "nl": "boeken",
     "kind": "verb",
     "en": "to book, to reserve",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geboekt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "boeken",
@@ -7555,12 +7124,7 @@
     "nl": "boeren",
     "kind": "verb",
     "en": "to farm, practice agriculture",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geboerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "boeren",
@@ -7612,12 +7176,7 @@
     "nl": "bommen",
     "kind": "verb",
     "en": "to interest someone, matter to someone",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gebomd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bommen",
@@ -7678,25 +7237,6 @@
       "location": "p. 18"
     },
     "imported": true
-  },
-  {
-    "nl": "bood",
-    "kind": "verb",
-    "en": "to offer (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "bieden"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "bieden",
-    "id": "course-165de17b81826d2e",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 8_27-10-26.pdf",
-      "location": "p. 92"
-    }
   },
   {
     "nl": "de boom",
@@ -7768,16 +7308,7 @@
     "nl": "boos",
     "kind": "adjective",
     "en": "mad, angry",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "bozer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest boos"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "boos",
@@ -7843,12 +7374,7 @@
     "nl": "boten",
     "kind": "verb",
     "en": "to hit",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geboot"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "boten",
@@ -7972,16 +7498,7 @@
     "nl": "breed",
     "kind": "adjective",
     "en": "broad, wide",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "breder"
-      },
-      {
-        "label": "Superlative",
-        "text": "breedst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "breed",
@@ -8199,16 +7716,7 @@
     "nl": "bruin",
     "kind": "adjective",
     "en": "brown",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "bruiner"
-      },
-      {
-        "label": "Superlative",
-        "text": "bruinst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bruin",
@@ -8361,12 +7869,7 @@
     "nl": "bussen",
     "kind": "verb",
     "en": "to put into a mailbox",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gebust"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "bussen",
@@ -8674,16 +8177,7 @@
     "nl": "charmant",
     "kind": "adjective",
     "en": "charming, agreeable, nice",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "charmanter"
-      },
-      {
-        "label": "Superlative",
-        "text": "charmantst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "charmant",
@@ -8772,16 +8266,7 @@
     "nl": "Chinees",
     "kind": "adjective",
     "en": "Chinese",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Chineser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Chinees"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Chinees",
@@ -9032,12 +8517,7 @@
     "nl": "combineren",
     "kind": "verb",
     "en": "to combine",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gecombineerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "combineren",
@@ -9122,16 +8602,7 @@
     "nl": "complex",
     "kind": "adjective",
     "en": "complex (composite)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "complexer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest complex"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "complex",
@@ -9523,12 +8994,7 @@
     "nl": "controleren",
     "kind": "verb",
     "en": "to check",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gecontroleerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "controleren",
@@ -9580,16 +9046,7 @@
     "nl": "correct",
     "kind": "adjective",
     "en": "correct",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "correcter"
-      },
-      {
-        "label": "Superlative",
-        "text": "correctst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "correct",
@@ -9882,12 +9339,7 @@
     "nl": "dagen",
     "kind": "verb",
     "en": "to dawn",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gedaagd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "dagen",
@@ -9962,12 +9414,7 @@
     "nl": "dansen",
     "kind": "verb",
     "en": "to dance",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gedanst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "dansen",
@@ -10122,12 +9569,7 @@
     "nl": "delen",
     "kind": "verb",
     "en": "to divide, to split up",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gedeeld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "delen",
@@ -10141,16 +9583,7 @@
     "nl": "demonstratief",
     "kind": "adjective",
     "en": "demonstrative, expressive",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "demonstratiever"
-      },
-      {
-        "label": "Superlative",
-        "text": "demonstratiefst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "demonstratief",
@@ -10202,12 +9635,7 @@
     "nl": "denken",
     "kind": "verb",
     "en": "to think",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gedacht"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "denken",
@@ -10334,16 +9762,7 @@
     "nl": "dicht",
     "kind": "adjective",
     "en": "closed, shut",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "dichter"
-      },
-      {
-        "label": "Superlative",
-        "text": "dichtst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-opening"
     ],
@@ -10458,16 +9877,7 @@
     "nl": "dik",
     "kind": "adjective",
     "en": "thick",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "dikker"
-      },
-      {
-        "label": "Superlative",
-        "text": "dikst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "dik",
@@ -10775,12 +10185,7 @@
     "nl": "doen",
     "kind": "verb",
     "en": "to do",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gedaan"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "doen",
@@ -10865,16 +10270,7 @@
     "nl": "donker",
     "kind": "adjective",
     "en": "dark",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "donkerder"
-      },
-      {
-        "label": "Superlative",
-        "text": "donkerst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "donker",
@@ -10888,16 +10284,7 @@
     "nl": "dood",
     "kind": "adjective",
     "en": "dead",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "doder"
-      },
-      {
-        "label": "Superlative",
-        "text": "doodst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "dood",
@@ -10925,16 +10312,7 @@
     "nl": "dor",
     "kind": "adjective",
     "en": "dry, wilted (having a relatively low or no liquid content)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "dorder"
-      },
-      {
-        "label": "Superlative",
-        "text": "dorst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "dor",
@@ -11109,16 +10487,7 @@
     "nl": "droog",
     "kind": "adjective",
     "en": "dry (not wet)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "droger"
-      },
-      {
-        "label": "Superlative",
-        "text": "droogst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "droog",
@@ -11170,16 +10539,7 @@
     "nl": "Duits",
     "kind": "adjective",
     "en": "German",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Duitser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Duits"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Duits",
@@ -11207,16 +10567,7 @@
     "nl": "dun",
     "kind": "adjective",
     "en": "thin, slender",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "dunner"
-      },
-      {
-        "label": "Superlative",
-        "text": "dunst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "dun",
@@ -11282,12 +10633,7 @@
     "nl": "durven",
     "kind": "verb",
     "en": "to dare (do), to not be afraid (to do)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gedurfd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "durven",
@@ -11372,16 +10718,7 @@
     "nl": "echt",
     "kind": "adjective",
     "en": "authentic, true, genuine, real",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "echter"
-      },
-      {
-        "label": "Superlative",
-        "text": "echtst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "echt",
@@ -11917,16 +11254,7 @@
     "nl": "Engels",
     "kind": "adjective",
     "en": "English",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Engelser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Engels"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Engels",
@@ -11992,16 +11320,7 @@
     "nl": "enthousiast",
     "kind": "adjective",
     "en": "enthusiastic",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "enthousiaster"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest enthousiast"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "enthousiast",
@@ -12048,12 +11367,7 @@
     "nl": "eren",
     "kind": "verb",
     "en": "to honor/honour, to pay homage/respects",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geëerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "eren",
@@ -12161,16 +11475,7 @@
     "nl": "exact",
     "kind": "adjective",
     "en": "exact, precise",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "exacter"
-      },
-      {
-        "label": "Superlative",
-        "text": "exactst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "exact",
@@ -12283,16 +11588,7 @@
     "nl": "extreem",
     "kind": "adjective",
     "en": "extreme",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "extremer"
-      },
-      {
-        "label": "Superlative",
-        "text": "extreemst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "extreem",
@@ -12372,16 +11668,7 @@
     "nl": "fantastisch",
     "kind": "adjective",
     "en": "fantastic, great",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "fantastischer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest fantastisch"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "fantastisch",
@@ -12627,16 +11914,7 @@
     "nl": "Fins",
     "kind": "adjective",
     "en": "Finnish",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Finser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Fins"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Fins",
@@ -12721,16 +11999,7 @@
     "nl": "formeel",
     "kind": "adjective",
     "en": "formal",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "formeler"
-      },
-      {
-        "label": "Superlative",
-        "text": "formeelst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "formeel",
@@ -12744,12 +12013,7 @@
     "nl": "formuleren",
     "kind": "verb",
     "en": "to formulate",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geformuleerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "formuleren",
@@ -12858,16 +12122,7 @@
     "nl": "frank",
     "kind": "adjective",
     "en": "frank, candid, blunt, open-hearted",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "franker"
-      },
-      {
-        "label": "Superlative",
-        "text": "frankst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "frank",
@@ -12895,16 +12150,7 @@
     "nl": "Frans",
     "kind": "adjective",
     "en": "French",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Franser"
-      },
-      {
-        "label": "Superlative",
-        "text": "het Franst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Frans",
@@ -12965,16 +12211,7 @@
     "nl": "fris",
     "kind": "adjective",
     "en": "fresh, refreshing",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "frisser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest fris"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "fris",
@@ -13282,12 +12519,7 @@
     "nl": "gebruiken",
     "kind": "verb",
     "en": "to use",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gebruikt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "gebruiken",
@@ -13295,25 +12527,6 @@
     "source": {
       "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
       "location": "p. 18"
-    }
-  },
-  {
-    "nl": "gedronken",
-    "kind": "verb",
-    "en": "to drink, consume a liquid (participle)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "drinken"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "drinken",
-    "id": "course-d191c2eb91c8dae9",
-    "source": {
-      "file": "Deel 1_Les 4_Lied Clouseau_Pronomen_Omcircel het correcte woord.pdf",
-      "location": "p. 1"
     }
   },
   {
@@ -13358,16 +12571,7 @@
     "nl": "geel",
     "kind": "adjective",
     "en": "yellow",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "geler"
-      },
-      {
-        "label": "Superlative",
-        "text": "geelst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "geel",
@@ -13381,16 +12585,7 @@
     "nl": "gek",
     "kind": "adjective",
     "en": "crazy, mad",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "gekker"
-      },
-      {
-        "label": "Superlative",
-        "text": "gekst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "gek",
@@ -13423,12 +12618,7 @@
     "nl": "gelden",
     "kind": "verb",
     "en": "to apply, to be applicable, to be in effect",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gegolden"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "gelden",
@@ -13456,16 +12646,7 @@
     "nl": "gelijk",
     "kind": "adjective",
     "en": "equal, like, alike",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "gelijker"
-      },
-      {
-        "label": "Superlative",
-        "text": "gelijkst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "gelijk",
@@ -13492,25 +12673,6 @@
     "source": {
       "file": "Deel 1_Les 4_Lied Clouseau_Pronomen_Omcircel het correcte woord.pdf",
       "location": "p. 1"
-    }
-  },
-  {
-    "nl": "gemixt",
-    "kind": "verb",
-    "en": "to mix (participle)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "mixen"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "mixen",
-    "id": "course-ba5d5c1f99c56e5e",
-    "source": {
-      "file": "DLC_Oefenbundel_Deel 1.pdf",
-      "location": "p. 4"
     }
   },
   {
@@ -13715,16 +12877,7 @@
     "nl": "gezellig",
     "kind": "adjective",
     "en": "having an inviting and friendly ambiance; cosy, nice, pleasant, sociable, convivial",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "gezelliger"
-      },
-      {
-        "label": "Superlative",
-        "text": "gezelligst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "gezellig",
@@ -13818,16 +12971,7 @@
     "nl": "goe",
     "kind": "adjective",
     "en": "good",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "beter"
-      },
-      {
-        "label": "Superlative",
-        "text": "best"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "goe",
@@ -13841,16 +12985,7 @@
     "nl": "goed",
     "kind": "adjective",
     "en": "good (not bad)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "beter"
-      },
-      {
-        "label": "Superlative",
-        "text": "best"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-quality"
     ],
@@ -14153,16 +13288,7 @@
     "nl": "grijs",
     "kind": "adjective",
     "en": "grey, grey-colored",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "grijzer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest grijs"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "grijs",
@@ -14176,16 +13302,7 @@
     "nl": "groen",
     "kind": "adjective",
     "en": "green",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "groener"
-      },
-      {
-        "label": "Superlative",
-        "text": "groenst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "groen",
@@ -14218,12 +13335,7 @@
     "nl": "groeten",
     "kind": "verb",
     "en": "to greet",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gegroet"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "groeten",
@@ -14269,25 +13381,6 @@
     "source": {
       "file": "Dutch Language and Cultures_Les 5_13-10-26.pdf",
       "location": "p. 29"
-    }
-  },
-  {
-    "nl": "grootste",
-    "kind": "adjective",
-    "en": "big, large, great (superlative)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "groot"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "groot",
-    "id": "course-80cf4a5ed7d15a87",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 4_08-10-26.pdf",
-      "location": "p. 63"
     }
   },
   {
@@ -14433,34 +13526,10 @@
     }
   },
   {
-    "nl": "had",
-    "kind": "verb",
-    "en": "to have, to possess, own, hold (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "hebben"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "hebben",
-    "id": "course-e02a753f0c060173",
-    "source": {
-      "file": "Deel 1_Les 4_Lied Clouseau_Pronomen_Omcircel het correcte woord.pdf",
-      "location": "p. 1"
-    }
-  },
-  {
     "nl": "halen",
     "kind": "verb",
     "en": "to fetch, to get",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gehaald"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "halen",
@@ -14643,12 +13712,7 @@
     "nl": "hangen",
     "kind": "verb",
     "en": "to hang",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gehangen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "hangen",
@@ -14681,16 +13745,7 @@
     "nl": "hard",
     "kind": "adjective",
     "en": "hard, strong",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "harder"
-      },
-      {
-        "label": "Superlative",
-        "text": "hardst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "hard",
@@ -14850,16 +13905,7 @@
     "nl": "heet",
     "kind": "adjective",
     "en": "hot (very warm)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "heter"
-      },
-      {
-        "label": "Superlative",
-        "text": "heetst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "heet",
@@ -14911,12 +13957,7 @@
     "nl": "helpen",
     "kind": "verb",
     "en": "to help",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geholpen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "helpen",
@@ -15029,12 +14070,7 @@
     "nl": "herhalen",
     "kind": "verb",
     "en": "to repeat",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "herhaald"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "herhalen",
@@ -15128,12 +14164,7 @@
     "nl": "heten",
     "kind": "verb",
     "en": "to be named; to have as name; to be called",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geheten"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "heten",
@@ -15372,12 +14403,7 @@
     "nl": "hoeven",
     "kind": "verb",
     "en": "to be necessary",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gehoeven"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "hoeven",
@@ -15594,12 +14620,7 @@
     "nl": "hopen",
     "kind": "verb",
     "en": "to hope for, to wish for",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gehoopt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "hopen",
@@ -15670,12 +14691,7 @@
     "nl": "houden",
     "kind": "verb",
     "en": "to keep, preserve",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gehouden"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "houden",
@@ -15774,12 +14790,7 @@
     "nl": "huizen",
     "kind": "verb",
     "en": "to live (have permanent residence)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gehuisd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "huizen",
@@ -15864,12 +14875,7 @@
     "nl": "huren",
     "kind": "verb",
     "en": "to rent, hire",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gehuurd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "huren",
@@ -15935,16 +14941,7 @@
     "nl": "identiek",
     "kind": "adjective",
     "en": "identical (exactly equal to)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "identieker"
-      },
-      {
-        "label": "Superlative",
-        "text": "identiekst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "identiek",
@@ -15977,12 +14974,7 @@
     "nl": "identificeren",
     "kind": "verb",
     "en": "to identify",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geïdentificeerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "identificeren",
@@ -16226,12 +15218,7 @@
     "nl": "impliceren",
     "kind": "verb",
     "en": "to imply",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geïmpliceerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "impliceren",
@@ -16444,16 +15431,7 @@
     "nl": "informeel",
     "kind": "adjective",
     "en": "informal, unofficial, unceremonious",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "informeler"
-      },
-      {
-        "label": "Superlative",
-        "text": "informeelst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "informeel",
@@ -16557,16 +15535,7 @@
     "nl": "intelligent",
     "kind": "adjective",
     "en": "intelligent, bright, smart",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "intelligenter"
-      },
-      {
-        "label": "Superlative",
-        "text": "intelligentst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "intelligent",
@@ -16580,16 +15549,7 @@
     "nl": "interactief",
     "kind": "adjective",
     "en": "interactive",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "interactiever"
-      },
-      {
-        "label": "Superlative",
-        "text": "interactiefst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "interactief",
@@ -16603,16 +15563,7 @@
     "nl": "interessant",
     "kind": "adjective",
     "en": "interesting, arousing or holding the attention of; fascinating",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "interessanter"
-      },
-      {
-        "label": "Superlative",
-        "text": "interessantst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "interessant",
@@ -16730,12 +15681,7 @@
     "nl": "introduceren",
     "kind": "verb",
     "en": "to introduce",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geïntroduceerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "introduceren",
@@ -16900,16 +15846,7 @@
     "nl": "Italiaans",
     "kind": "adjective",
     "en": "Italian",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Italiaanser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Italiaans"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Italiaans",
@@ -17031,16 +15968,7 @@
     "nl": "Japans",
     "kind": "adjective",
     "en": "Japanese",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Japanser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Japans"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Japans",
@@ -17073,16 +16001,7 @@
     "nl": "jarig",
     "kind": "adjective",
     "en": "having one's birthday",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "jariger"
-      },
-      {
-        "label": "Superlative",
-        "text": "jarigst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "jarig",
@@ -17217,44 +16136,6 @@
     "source": {
       "file": "Dutch Language and Cultures_Les 12_19-11-26.pdf",
       "location": "p. 54"
-    }
-  },
-  {
-    "nl": "jonger",
-    "kind": "adjective",
-    "en": "young (comparative)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "jong"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "jong",
-    "id": "course-b4aec915fa679b8f",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 5_13-10-26.pdf",
-      "location": "p. 44"
-    }
-  },
-  {
-    "nl": "jongste",
-    "kind": "adjective",
-    "en": "young (superlative)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "jong"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "jong",
-    "id": "course-7ff650beb7cffdeb",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 5_13-10-26.pdf",
-      "location": "p. 44"
     }
   },
   {
@@ -17426,12 +16307,7 @@
     "nl": "kaarten",
     "kind": "verb",
     "en": "to play card games",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gekaart"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "kaarten",
@@ -17478,16 +16354,7 @@
     "nl": "kalm",
     "kind": "adjective",
     "en": "calm, tranquil, free of noise and disturbance",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "kalmer"
-      },
-      {
-        "label": "Superlative",
-        "text": "kalmst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "kalm",
@@ -17710,12 +16577,7 @@
     "nl": "katten",
     "kind": "verb",
     "en": "to slate, to criticise heavily, in a snide manner",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gekat"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "katten",
@@ -17767,12 +16629,7 @@
     "nl": "kennen",
     "kind": "verb",
     "en": "to know",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gekend"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "kennen",
@@ -18103,16 +16960,7 @@
     "nl": "klaar",
     "kind": "adjective",
     "en": "ready",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "klaarder"
-      },
-      {
-        "label": "Superlative",
-        "text": "klaarst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "klaar",
@@ -18401,16 +17249,7 @@
     "nl": "koen",
     "kind": "adjective",
     "en": "courageous",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "koener"
-      },
-      {
-        "label": "Superlative",
-        "text": "koenst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "koen",
@@ -18761,12 +17600,7 @@
     "nl": "koppen",
     "kind": "verb",
     "en": "to strike with the head; as in soccer, to head (the ball)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gekopt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "koppen",
@@ -18780,16 +17614,7 @@
     "nl": "kort",
     "kind": "adjective",
     "en": "short",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "korter"
-      },
-      {
-        "label": "Superlative",
-        "text": "kortst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-length"
     ],
@@ -18843,12 +17668,7 @@
     "nl": "kosten",
     "kind": "verb",
     "en": "to cost",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gekost"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "kosten",
@@ -19099,12 +17919,7 @@
     "nl": "kunnen",
     "kind": "verb",
     "en": "can, to be able to",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gekund"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "kunnen",
@@ -19156,12 +17971,7 @@
     "nl": "kussen",
     "kind": "verb",
     "en": "to kiss, to give a kiss to",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gekust"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "kussen",
@@ -19246,16 +18056,7 @@
     "nl": "laag",
     "kind": "adjective",
     "en": "low",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "lager"
-      },
-      {
-        "label": "Superlative",
-        "text": "laagst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "laag",
@@ -19288,16 +18089,7 @@
     "nl": "laat",
     "kind": "adjective",
     "en": "late (not early)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "later"
-      },
-      {
-        "label": "Superlative",
-        "text": "laatst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-time"
     ],
@@ -19346,12 +18138,7 @@
     "nl": "lachen",
     "kind": "verb",
     "en": "to laugh",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gelachen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lachen",
@@ -19359,25 +18146,6 @@
     "source": {
       "file": "Dutch Language and Cultures_Les 2_01-10-26.pdf",
       "location": "p. 49"
-    }
-  },
-  {
-    "nl": "lachte",
-    "kind": "verb",
-    "en": "to laugh (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "lachen"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "lachen",
-    "id": "course-6d955cf63793ac9f",
-    "source": {
-      "file": "Deel 1_Les 4_Lied Clouseau_Pronomen_Omcircel het correcte woord.pdf",
-      "location": "p. 1"
     }
   },
   {
@@ -19417,12 +18185,7 @@
     "nl": "landen",
     "kind": "verb",
     "en": "to (arrive on) land from the air (for birds, airplanes)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geland"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "landen",
@@ -19436,16 +18199,7 @@
     "nl": "lang",
     "kind": "adjective",
     "en": "long",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "langer"
-      },
-      {
-        "label": "Superlative",
-        "text": "langst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-length"
     ],
@@ -19508,12 +18262,7 @@
     "nl": "laten",
     "kind": "verb",
     "en": "to leave, to cause to remain in the same position or state",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gelaten"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "laten",
@@ -19527,16 +18276,7 @@
     "nl": "lauw",
     "kind": "adjective",
     "en": "lukewarm (temperature)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "lauwer"
-      },
-      {
-        "label": "Superlative",
-        "text": "lauwst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lauw",
@@ -19583,16 +18323,7 @@
     "nl": "leeg",
     "kind": "adjective",
     "en": "empty, hollow",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "leger"
-      },
-      {
-        "label": "Superlative",
-        "text": "leegst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "leeg",
@@ -19715,16 +18446,7 @@
     "nl": "lek",
     "kind": "adjective",
     "en": "leaky",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "lekker"
-      },
-      {
-        "label": "Superlative",
-        "text": "lekst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lek",
@@ -19738,16 +18460,7 @@
     "nl": "lekker",
     "kind": "adjective",
     "en": "having a nice taste, tasty, delectable",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "lekkerder"
-      },
-      {
-        "label": "Superlative",
-        "text": "lekkerst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lekker",
@@ -19780,16 +18493,7 @@
     "nl": "lelijk",
     "kind": "adjective",
     "en": "ugly",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "lelijker"
-      },
-      {
-        "label": "Superlative",
-        "text": "lelijkst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-appearance"
     ],
@@ -19881,12 +18585,7 @@
     "nl": "leren",
     "kind": "verb",
     "en": "to learn, to study",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geleerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "leren",
@@ -19919,12 +18618,7 @@
     "nl": "lessen",
     "kind": "verb",
     "en": "to quench (thirst)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gelest"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lessen",
@@ -19995,16 +18689,7 @@
     "nl": "leuk",
     "kind": "adjective",
     "en": "nice, pleasant, enjoyable",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "leuker"
-      },
-      {
-        "label": "Superlative",
-        "text": "leukst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "leuk",
@@ -20084,12 +18769,7 @@
     "nl": "leven",
     "kind": "verb",
     "en": "to live",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geleefd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "leven",
@@ -20150,16 +18830,7 @@
     "nl": "licht",
     "kind": "adjective",
     "en": "light, of little weight",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "lichter"
-      },
-      {
-        "label": "Superlative",
-        "text": "lichtst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-weight"
     ],
@@ -20213,16 +18884,7 @@
     "nl": "lief",
     "kind": "adjective",
     "en": "nice, sweet, lovely",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "liever"
-      },
-      {
-        "label": "Superlative",
-        "text": "liefst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lief",
@@ -20307,12 +18969,7 @@
     "nl": "liggen",
     "kind": "verb",
     "en": "to lie; to be lying down",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gelegen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "liggen",
@@ -20402,16 +19059,7 @@
     "nl": "link",
     "kind": "adjective",
     "en": "dangerous",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "linker"
-      },
-      {
-        "label": "Superlative",
-        "text": "linkst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "link",
@@ -20569,12 +19217,7 @@
     "nl": "logeren",
     "kind": "verb",
     "en": "to stay (board, lodge)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gelogeerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "logeren",
@@ -20602,16 +19245,7 @@
     "nl": "lokaal",
     "kind": "adjective",
     "en": "local",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "lokaler"
-      },
-      {
-        "label": "Superlative",
-        "text": "lokaalst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lokaal",
@@ -20696,16 +19330,7 @@
     "nl": "los",
     "kind": "adjective",
     "en": "loose",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "losser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest los"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "los",
@@ -20752,16 +19377,7 @@
     "nl": "lui",
     "kind": "adjective",
     "en": "lazy",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "luier"
-      },
-      {
-        "label": "Superlative",
-        "text": "luist"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "lui",
@@ -21168,12 +19784,7 @@
     "nl": "maken",
     "kind": "verb",
     "en": "to make, create, prepare",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gemaakt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "maken",
@@ -21244,12 +19855,7 @@
     "nl": "manen",
     "kind": "verb",
     "en": "to urge, admonish",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gemaand"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "manen",
@@ -21277,16 +19883,7 @@
     "nl": "mannelijk",
     "kind": "adjective",
     "en": "manly",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "mannelijker"
-      },
-      {
-        "label": "Superlative",
-        "text": "mannelijkst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "mannelijk",
@@ -21686,14 +20283,6 @@
       {
         "label": "Present",
         "text": "ik rijd mee"
-      },
-      {
-        "label": "Past",
-        "text": "reed mee"
-      },
-      {
-        "label": "Past participle",
-        "text": "meegereden"
       }
     ],
     "groups": [],
@@ -21727,7 +20316,7 @@
   {
     "nl": "meeste",
     "kind": "word",
-    "en": "many, much, a lot of (superlative)",
+    "en": "most, the majority of",
     "forms": [
       {
         "label": "Base form",
@@ -21813,12 +20402,7 @@
     "nl": "memoriseren",
     "kind": "verb",
     "en": "to memorize (US), memorise (UK)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gememoriseerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "memoriseren",
@@ -21922,12 +20506,7 @@
     "nl": "merken",
     "kind": "verb",
     "en": "to mark",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gemerkt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "merken",
@@ -22357,16 +20936,7 @@
     "nl": "modern",
     "kind": "adjective",
     "en": "modern",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "moderner"
-      },
-      {
-        "label": "Superlative",
-        "text": "modernst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "modern",
@@ -22380,16 +20950,7 @@
     "nl": "moe",
     "kind": "adjective",
     "en": "tired, weary",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "moeër"
-      },
-      {
-        "label": "Superlative",
-        "text": "moest"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "moe",
@@ -22493,12 +21054,7 @@
     "nl": "moeten",
     "kind": "verb",
     "en": "to be necessary, to be required",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gemoeten"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "moeten",
@@ -22531,12 +21087,7 @@
     "nl": "mogen",
     "kind": "verb",
     "en": "to be allowed",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gemogen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "mogen",
@@ -22659,16 +21210,7 @@
     "nl": "mooi",
     "kind": "adjective",
     "en": "beautiful, pretty, handsome",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "mooier"
-      },
-      {
-        "label": "Superlative",
-        "text": "mooist"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-appearance"
     ],
@@ -23023,25 +21565,6 @@
     }
   },
   {
-    "nl": "namen",
-    "kind": "verb",
-    "en": "to take, to take hold of, to grasp or grab (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "nemen"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "nemen",
-    "id": "course-909d05e6fcf0b4d2",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 1_29-09-26.pdf",
-      "location": "p. 71"
-    }
-  },
-  {
     "nl": "nanotechnologie",
     "kind": "noun",
     "en": "nanotechnology",
@@ -23059,16 +21582,7 @@
     "nl": "nat",
     "kind": "adjective",
     "en": "wet",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "natter"
-      },
-      {
-        "label": "Superlative",
-        "text": "natst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "nat",
@@ -23129,16 +21643,7 @@
     "nl": "Nederlands",
     "kind": "adjective",
     "en": "of the Netherlands; Dutch, Netherlandish",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Nederlandser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Nederlands"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Nederlands",
@@ -23298,16 +21803,7 @@
     "nl": "negatief",
     "kind": "adjective",
     "en": "negative",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "negatiever"
-      },
-      {
-        "label": "Superlative",
-        "text": "negatiefst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "negatief",
@@ -23401,16 +21897,7 @@
     "nl": "neutraal",
     "kind": "adjective",
     "en": "neutral, not taking sides in a conflict between opposite parties",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "neutraler"
-      },
-      {
-        "label": "Superlative",
-        "text": "neutraalst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "neutraal",
@@ -23509,16 +21996,7 @@
     "nl": "nieuw",
     "kind": "adjective",
     "en": "new",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "nieuwer"
-      },
-      {
-        "label": "Superlative",
-        "text": "nieuwst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "nieuw",
@@ -23584,16 +22062,7 @@
     "nl": "nodig",
     "kind": "adjective",
     "en": "necessary, needed",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "nodiger"
-      },
-      {
-        "label": "Superlative",
-        "text": "nodigst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "nodig",
@@ -23635,16 +22104,7 @@
     "nl": "non-binair",
     "kind": "adjective",
     "en": "non-binary",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "non-binairder"
-      },
-      {
-        "label": "Superlative",
-        "text": "non-binairst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "non-binair",
@@ -23752,16 +22212,7 @@
     "nl": "Noors",
     "kind": "adjective",
     "en": "Norwegian",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Noorser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Noors"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Noors",
@@ -23775,16 +22226,7 @@
     "nl": "normaal",
     "kind": "adjective",
     "en": "normal, usual, in accordance with what is common",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "normaler"
-      },
-      {
-        "label": "Superlative",
-        "text": "normaalst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "normaal",
@@ -23836,12 +22278,7 @@
     "nl": "noteren",
     "kind": "verb",
     "en": "to write down, note",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "genoteerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "noteren",
@@ -24124,12 +22561,7 @@
     "nl": "oefenen",
     "kind": "verb",
     "en": "to practice, train",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geoefend"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "oefenen",
@@ -24181,16 +22613,7 @@
     "nl": "Oekraïens",
     "kind": "adjective",
     "en": "Ukrainian, relating to Ukraine and/or its Slavic people/culture",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Oekraïenser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Oekraïens"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Oekraïens",
@@ -24251,12 +22674,7 @@
     "nl": "ogen",
     "kind": "verb",
     "en": "to look, to appear",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geoogd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "ogen",
@@ -24298,16 +22716,7 @@
     "nl": "oké",
     "kind": "adjective",
     "en": "okay, correct, acceptable, satisfactory",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "meer oké"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest oké"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "oké",
@@ -24539,25 +22948,6 @@
     }
   },
   {
-    "nl": "onderstreepte",
-    "kind": "verb",
-    "en": "to underline, underscore (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "onderstrepen"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "onderstrepen",
-    "id": "course-188bd5c741262748",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 11_17-11-26.pdf",
-      "location": "p. 62"
-    }
-  },
-  {
     "nl": "online",
     "kind": "word",
     "en": "online (on, via or connected to the Internet or another network)",
@@ -24589,12 +22979,7 @@
     "nl": "ontbijten",
     "kind": "verb",
     "en": "to breakfast, have breakfast",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "ontbeten"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "ontbijten",
@@ -24688,12 +23073,7 @@
     "nl": "ontmoeten",
     "kind": "verb",
     "en": "to meet",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "ontmoet"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "ontmoeten",
@@ -24920,14 +23300,6 @@
       {
         "label": "Present",
         "text": "ik bel op"
-      },
-      {
-        "label": "Past",
-        "text": "belde op"
-      },
-      {
-        "label": "Past participle",
-        "text": "opgebeld"
       }
     ],
     "groups": [],
@@ -24943,16 +23315,7 @@
     "nl": "open",
     "kind": "adjective",
     "en": "open, not closed",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "opener"
-      },
-      {
-        "label": "Superlative",
-        "text": "openst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-opening"
     ],
@@ -24982,12 +23345,7 @@
     "nl": "openen",
     "kind": "verb",
     "en": "to open",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geopend"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "openen",
@@ -25095,14 +23453,6 @@
       {
         "label": "Present",
         "text": "ik schrijf op"
-      },
-      {
-        "label": "Past",
-        "text": "schreef op"
-      },
-      {
-        "label": "Past participle",
-        "text": "opgeschreven"
       }
     ],
     "groups": [],
@@ -25189,12 +23539,7 @@
     "nl": "opzoeken",
     "kind": "verb",
     "en": "to visit",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "opgezocht"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "opzoeken",
@@ -25410,14 +23755,6 @@
       {
         "label": "Present",
         "text": "ik steek over"
-      },
-      {
-        "label": "Past",
-        "text": "stak over"
-      },
-      {
-        "label": "Past participle",
-        "text": "overgestoken"
       }
     ],
     "groups": [],
@@ -25948,16 +24285,7 @@
     "nl": "perfect",
     "kind": "adjective",
     "en": "perfect",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "perfecter"
-      },
-      {
-        "label": "Superlative",
-        "text": "perfectst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "perfect",
@@ -26142,16 +24470,7 @@
     "nl": "Perzisch",
     "kind": "adjective",
     "en": "in or relating to the Persian language(s)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Perzischer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Perzisch"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Perzisch",
@@ -26383,12 +24702,7 @@
     "nl": "plaatsen",
     "kind": "verb",
     "en": "to place",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geplaatst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "plaatsen",
@@ -26478,12 +24792,7 @@
     "nl": "planten",
     "kind": "verb",
     "en": "to plant, place a seed or plant in suitably fertile substrate in order that it may live and grow",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geplant"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "planten",
@@ -26587,12 +24896,7 @@
     "nl": "poetsen",
     "kind": "verb",
     "en": "to clean, shine",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gepoetst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "poetsen",
@@ -26625,16 +24929,7 @@
     "nl": "Pools",
     "kind": "adjective",
     "en": "Polish",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Poolser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Pools"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Pools",
@@ -26820,25 +25115,6 @@
     }
   },
   {
-    "nl": "potte",
-    "kind": "verb",
-    "en": "to pot: i.e. to knock a ball into a pocket (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "potten"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "potten",
-    "id": "course-7245d635b92c8c83",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 4_08-10-26.pdf",
-      "location": "p. 62"
-    }
-  },
-  {
     "nl": "praat",
     "kind": "verb",
     "en": "talk or speak (present form)",
@@ -26861,16 +25137,7 @@
     "nl": "prachtig",
     "kind": "adjective",
     "en": "splendid, marvelous",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "prachtiger"
-      },
-      {
-        "label": "Superlative",
-        "text": "prachtigst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "prachtig",
@@ -26903,12 +25170,7 @@
     "nl": "praten",
     "kind": "verb",
     "en": "to talk",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gepraat"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "praten",
@@ -26941,16 +25203,7 @@
     "nl": "precies",
     "kind": "adjective",
     "en": "exact, precise",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "preciezer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest precies"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "precies",
@@ -27309,16 +25562,7 @@
     "nl": "proper",
     "kind": "adjective",
     "en": "clean",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "properder"
-      },
-      {
-        "label": "Superlative",
-        "text": "properst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "proper",
@@ -27498,12 +25742,7 @@
     "nl": "ramen",
     "kind": "verb",
     "en": "to make an estimate",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geraamd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "ramen",
@@ -27640,12 +25879,7 @@
     "nl": "rechten",
     "kind": "verb",
     "en": "to sue judicially",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gerecht"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "rechten",
@@ -27727,12 +25961,7 @@
     "nl": "refereren",
     "kind": "verb",
     "en": "to refer to",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gerefereerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "refereren",
@@ -27803,12 +26032,7 @@
     "nl": "regenen",
     "kind": "verb",
     "en": "to rain, to precipitate",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geregend"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "regenen",
@@ -27974,12 +26198,7 @@
     "nl": "reizen",
     "kind": "verb",
     "en": "to travel",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gereisd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "reizen",
@@ -28102,12 +26321,7 @@
     "nl": "rijden",
     "kind": "verb",
     "en": "to ride",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gereden"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "rijden",
@@ -28211,12 +26425,7 @@
     "nl": "roepen",
     "kind": "verb",
     "en": "to cry, shout",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geroepen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "roepen",
@@ -28268,12 +26477,7 @@
     "nl": "roken",
     "kind": "verb",
     "en": "to smoke (a tobacco product, another drug, a surrogate, a foodstuff)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gerookt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "roken",
@@ -28320,16 +26524,7 @@
     "nl": "rond",
     "kind": "adjective",
     "en": "round, circular",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "ronder"
-      },
-      {
-        "label": "Superlative",
-        "text": "rondst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "rond",
@@ -28343,16 +26538,7 @@
     "nl": "rood",
     "kind": "adjective",
     "en": "red",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "roder"
-      },
-      {
-        "label": "Superlative",
-        "text": "roodst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "rood",
@@ -28470,16 +26656,7 @@
     "nl": "saai",
     "kind": "adjective",
     "en": "boring, tedious",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "saaier"
-      },
-      {
-        "label": "Superlative",
-        "text": "saaist"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "saai",
@@ -28564,12 +26741,7 @@
     "nl": "schamen",
     "kind": "verb",
     "en": "to be ashamed",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geschaamd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "schamen",
@@ -28583,16 +26755,7 @@
     "nl": "scheidbaar",
     "kind": "adjective",
     "en": "separable",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "scheidbaarder"
-      },
-      {
-        "label": "Superlative",
-        "text": "scheidbaarst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "scheidbaar",
@@ -28620,12 +26783,7 @@
     "nl": "schijnen",
     "kind": "verb",
     "en": "to shine",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geschenen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "schijnen",
@@ -28696,16 +26854,7 @@
     "nl": "schoon",
     "kind": "adjective",
     "en": "beautiful",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "schoner"
-      },
-      {
-        "label": "Superlative",
-        "text": "schoonst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "schoon",
@@ -29008,12 +27157,7 @@
     "nl": "serveren",
     "kind": "verb",
     "en": "to serve",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geserveerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "serveren",
@@ -29046,16 +27190,7 @@
     "nl": "sexy",
     "kind": "adjective",
     "en": "sexy",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "sexyer"
-      },
-      {
-        "label": "Superlative",
-        "text": "sexyst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "sexy",
@@ -29069,16 +27204,7 @@
     "nl": "simpel",
     "kind": "adjective",
     "en": "simple",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "simpeler"
-      },
-      {
-        "label": "Superlative",
-        "text": "simpelst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "simpel",
@@ -29105,25 +27231,6 @@
     "source": {
       "file": "Dutch Language and Cultures_Les 13_24-11-26.pdf",
       "location": "p. 39"
-    }
-  },
-  {
-    "nl": "simpelste",
-    "kind": "adjective",
-    "en": "simple (superlative)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "simpel"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "simpel",
-    "id": "course-3ed577257cbedaf0",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 8_27-10-26.pdf",
-      "location": "p. 55"
     }
   },
   {
@@ -29276,12 +27383,7 @@
     "nl": "slaan",
     "kind": "verb",
     "en": "to hit, to slap",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geslagen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "slaan",
@@ -29380,16 +27482,7 @@
     "nl": "slecht",
     "kind": "adjective",
     "en": "bad",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "slechter"
-      },
-      {
-        "label": "Superlative",
-        "text": "slechtst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-quality"
     ],
@@ -29438,16 +27531,7 @@
     "nl": "smal",
     "kind": "adjective",
     "en": "narrow",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "smaller"
-      },
-      {
-        "label": "Superlative",
-        "text": "smalst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "smal",
@@ -29612,16 +27696,7 @@
     "nl": "Spaans",
     "kind": "adjective",
     "en": "Spanish",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Spaanser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Spaans"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Spaans",
@@ -29682,16 +27757,7 @@
     "nl": "speciaal",
     "kind": "adjective",
     "en": "special",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "specialer"
-      },
-      {
-        "label": "Superlative",
-        "text": "speciaalst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "speciaal",
@@ -29724,16 +27790,7 @@
     "nl": "specifiek",
     "kind": "adjective",
     "en": "specific",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "specifieker"
-      },
-      {
-        "label": "Superlative",
-        "text": "specifiekst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "specifiek",
@@ -29823,12 +27880,7 @@
     "nl": "spelen",
     "kind": "verb",
     "en": "to play",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gespeeld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "spelen",
@@ -29842,12 +27894,7 @@
     "nl": "spellen",
     "kind": "verb",
     "en": "to spell",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gespeld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "spellen",
@@ -30102,12 +28149,7 @@
     "nl": "staan",
     "kind": "verb",
     "en": "to stand, to be upright",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gestaan"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "staan",
@@ -30244,12 +28286,7 @@
     "nl": "stappen",
     "kind": "verb",
     "en": "to walk (Belgian Dutch)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gestapt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "stappen",
@@ -30282,12 +28319,7 @@
     "nl": "starten",
     "kind": "verb",
     "en": "to start, begin",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gestart"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "starten",
@@ -30414,12 +28446,7 @@
     "nl": "stellen",
     "kind": "verb",
     "en": "to ask (a question); to place",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gesteld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "stellen",
@@ -30471,16 +28498,7 @@
     "nl": "stil",
     "kind": "adjective",
     "en": "still, not moving",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "stiller"
-      },
-      {
-        "label": "Superlative",
-        "text": "stilst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "stil",
@@ -30551,12 +28569,7 @@
     "nl": "stoppen",
     "kind": "verb",
     "en": "to stop, to halt",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gestopt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "stoppen",
@@ -31039,16 +29052,7 @@
     "nl": "sympathiek",
     "kind": "adjective",
     "en": "sympathetic, nice, kind, friendly, likeable",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "sympathieker"
-      },
-      {
-        "label": "Superlative",
-        "text": "sympathiekst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "sympathiek",
@@ -31227,12 +29231,7 @@
     "nl": "talen",
     "kind": "verb",
     "en": "to long, to care",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "getaald"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "talen",
@@ -31596,12 +29595,7 @@
     "nl": "telefoneren",
     "kind": "verb",
     "en": "to telephone (to call someone)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "getelefoneerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "telefoneren",
@@ -31653,12 +29647,7 @@
     "nl": "tellen",
     "kind": "verb",
     "en": "to count, to enumerate",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geteld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "tellen",
@@ -31691,12 +29680,7 @@
     "nl": "temperaturen",
     "kind": "verb",
     "en": "to measure the temperature of",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "getemperatuurd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "temperaturen",
@@ -31813,14 +29797,6 @@
       {
         "label": "Present",
         "text": "ik blijf thuis"
-      },
-      {
-        "label": "Past",
-        "text": "bleef thuis"
-      },
-      {
-        "label": "Past participle",
-        "text": "thuisgebleven"
       }
     ],
     "groups": [],
@@ -31840,14 +29816,6 @@
       {
         "label": "Present",
         "text": "ik kom thuis"
-      },
-      {
-        "label": "Past",
-        "text": "kwam thuis"
-      },
-      {
-        "label": "Past participle",
-        "text": "thuisgekomen"
       }
     ],
     "groups": [],
@@ -32373,16 +30341,7 @@
     "nl": "traag",
     "kind": "adjective",
     "en": "slow",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "trager"
-      },
-      {
-        "label": "Superlative",
-        "text": "traagst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "traag",
@@ -32467,12 +30426,7 @@
     "nl": "trekken",
     "kind": "verb",
     "en": "to pull, to draw",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "getrokken"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "trekken",
@@ -32524,12 +30478,7 @@
     "nl": "trouwen",
     "kind": "verb",
     "en": "to marry",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "getrouwd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "trouwen",
@@ -32576,16 +30525,7 @@
     "nl": "Turks",
     "kind": "adjective",
     "en": "Turkish",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "Turkser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest Turks"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "Turks",
@@ -32759,16 +30699,7 @@
     "nl": "typisch",
     "kind": "adjective",
     "en": "typical",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "typischer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest typisch"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "typisch",
@@ -32852,14 +30783,6 @@
       {
         "label": "Present",
         "text": "ik doe uit"
-      },
-      {
-        "label": "Past",
-        "text": "deed uit"
-      },
-      {
-        "label": "Past participle",
-        "text": "uitgedaan"
       }
     ],
     "groups": [],
@@ -32910,38 +30833,10 @@
     }
   },
   {
-    "nl": "uitsprekend",
-    "kind": "verb",
-    "en": "to pronounce: (participle)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "uitspreken"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "uitspreken",
-    "id": "course-0bfcc5cd82272698",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 12_19-11-26.pdf",
-      "location": "p. 57"
-    }
-  },
-  {
     "nl": "uitstekend",
     "kind": "adjective",
     "en": "outstanding, excellent",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "uitstekender"
-      },
-      {
-        "label": "Superlative",
-        "text": "uitstekendst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "uitstekend",
@@ -32952,20 +30847,6 @@
     }
   },
   {
-    "nl": "uittrek",
-    "kind": "verb",
-    "en": "first-person singular dependent-clause present indicative of uittrekken",
-    "forms": [],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "uittrek",
-    "id": "course-27624309814ab5dd",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
-      "location": "p. 64"
-    }
-  },
-  {
     "nl": "uittrekken",
     "kind": "verb",
     "en": "to take off (clothes)",
@@ -32973,14 +30854,6 @@
       {
         "label": "Present",
         "text": "ik trek uit"
-      },
-      {
-        "label": "Past",
-        "text": "trok uit"
-      },
-      {
-        "label": "Past participle",
-        "text": "uitgetrokken"
       }
     ],
     "groups": [],
@@ -33311,16 +31184,7 @@
     "nl": "vanzelfsprekend",
     "kind": "adjective",
     "en": "self-evident, evident, obvious",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vanzelfsprekender"
-      },
-      {
-        "label": "Superlative",
-        "text": "vanzelfsprekendst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vanzelfsprekend",
@@ -33353,16 +31217,7 @@
     "nl": "vast",
     "kind": "adjective",
     "en": "firm, fast, tight",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vaster"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest vast"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vast",
@@ -33522,16 +31377,7 @@
     "nl": "verenigd",
     "kind": "adjective",
     "en": "united",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "verenigder"
-      },
-      {
-        "label": "Superlative",
-        "text": "verenigdst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "verenigd",
@@ -33640,12 +31486,7 @@
     "nl": "verjaren",
     "kind": "verb",
     "en": "to have one's birthday",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "verjaard"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "verjaren",
@@ -33673,12 +31514,7 @@
     "nl": "verlangen",
     "kind": "verb",
     "en": "to long for, desire, yearn",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "verlangd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "verlangen",
@@ -33692,16 +31528,7 @@
     "nl": "verliefd",
     "kind": "adjective",
     "en": "in love",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "verliefder"
-      },
-      {
-        "label": "Superlative",
-        "text": "verliefdst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "verliefd",
@@ -33805,16 +31632,7 @@
     "nl": "vers",
     "kind": "adjective",
     "en": "fresh",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "verser"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest vers"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vers",
@@ -33847,16 +31665,7 @@
     "nl": "verschrikkelijk",
     "kind": "adjective",
     "en": "awful, terrible",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "verschrikkelijker"
-      },
-      {
-        "label": "Superlative",
-        "text": "verschrikkelijkst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "verschrikkelijk",
@@ -33969,12 +31778,7 @@
     "nl": "verven",
     "kind": "verb",
     "en": "to paint",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geverfd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "verven",
@@ -34106,16 +31910,7 @@
     "nl": "vies",
     "kind": "adjective",
     "en": "dirty (not clean)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "viezer"
-      },
-      {
-        "label": "Superlative",
-        "text": "meest vies"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vies",
@@ -34501,12 +32296,7 @@
     "nl": "voeren",
     "kind": "verb",
     "en": "to guide, lead",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gevoerd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "voeren",
@@ -34673,25 +32463,6 @@
     }
   },
   {
-    "nl": "vonden",
-    "kind": "verb",
-    "en": "to find (after searching) (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "vinden"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "vinden",
-    "id": "course-5c9ef67944a8c8a4",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 10_12-11-26.pdf",
-      "location": "p. 2"
-    }
-  },
-  {
     "nl": "voor",
     "kind": "preposition",
     "en": "for",
@@ -34832,12 +32603,7 @@
     "nl": "voorstellen",
     "kind": "verb",
     "en": "to present, to put forth, to introduce",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "voorgesteld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "voorstellen",
@@ -34908,12 +32674,7 @@
     "nl": "vormen",
     "kind": "verb",
     "en": "to form, mold",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gevormd"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vormen",
@@ -35021,16 +32782,7 @@
     "nl": "vreemd",
     "kind": "adjective",
     "en": "strange, weird, odd",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vreemder"
-      },
-      {
-        "label": "Superlative",
-        "text": "vreemdst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vreemd",
@@ -35101,16 +32853,7 @@
     "nl": "vriendelijk",
     "kind": "adjective",
     "en": "friendly, kind",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vriendelijker"
-      },
-      {
-        "label": "Superlative",
-        "text": "vriendelijkst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vriendelijk",
@@ -35181,16 +32924,7 @@
     "nl": "vrij",
     "kind": "adjective",
     "en": "free; off (from work or school)",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vrijer"
-      },
-      {
-        "label": "Superlative",
-        "text": "vrijst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vrij",
@@ -35242,16 +32976,7 @@
     "nl": "vroeg",
     "kind": "adjective",
     "en": "early",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vroeger"
-      },
-      {
-        "label": "Superlative",
-        "text": "vroegst"
-      }
-    ],
+    "forms": [],
     "groups": [
       "pair-time"
     ],
@@ -35286,16 +33011,7 @@
     "nl": "vrouwelijk",
     "kind": "adjective",
     "en": "womanly, feminine",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vrouwelijker"
-      },
-      {
-        "label": "Superlative",
-        "text": "vrouwelijkst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vrouwelijk",
@@ -35328,16 +33044,7 @@
     "nl": "vuil",
     "kind": "adjective",
     "en": "foul, dirty, filthy",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "vuiler"
-      },
-      {
-        "label": "Superlative",
-        "text": "vuilst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "vuil",
@@ -35422,12 +33129,7 @@
     "nl": "waaien",
     "kind": "verb",
     "en": "to blow",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gewaaid"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "waaien",
@@ -35530,12 +33232,7 @@
     "nl": "wachten",
     "kind": "verb",
     "en": "to wait",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gewacht"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "wachten",
@@ -35568,16 +33265,7 @@
     "nl": "wakker",
     "kind": "adjective",
     "en": "awake",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "wakkerder"
-      },
-      {
-        "label": "Superlative",
-        "text": "wakkerst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "wakker",
@@ -35657,12 +33345,7 @@
     "nl": "wandelen",
     "kind": "verb",
     "en": "to stroll, be on a walk (‘to go for a walk’ = ‘gaan wandelen’)",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gewandeld"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "wandelen",
@@ -35715,20 +33398,6 @@
     "imported": true
   },
   {
-    "nl": "waren",
-    "kind": "verb",
-    "en": "were (plural past of zijn)",
-    "forms": [],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "id": "course-46cddc407fcbb2c3",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 11_17-11-26.pdf",
-      "location": "p. 44"
-    },
-    "imported": true
-  },
-  {
     "nl": "warme",
     "kind": "adjective",
     "en": "warm (attributive form)",
@@ -35741,25 +33410,6 @@
       "location": "p. 1"
     },
     "imported": true
-  },
-  {
-    "nl": "was",
-    "kind": "verb",
-    "en": "was (singular past of zijn)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "zijn"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "zijn",
-    "id": "course-b63b99f6383ba713",
-    "source": {
-      "file": "Dutch Language and Cultures_Les 10_12-11-26.pdf",
-      "location": "p. 56"
-    }
   },
   {
     "nl": "Washington",
@@ -36082,12 +33732,7 @@
     "nl": "weggaan",
     "kind": "verb",
     "en": "to go away, to leave",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "weggegaan"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "weggaan",
@@ -36129,12 +33774,7 @@
     "nl": "weken",
     "kind": "verb",
     "en": "to soak",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geweekt"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "weken",
@@ -36403,12 +34043,7 @@
     "nl": "weten",
     "kind": "verb",
     "en": "to know (knowledge), to be aware of something",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geweten"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "weten",
@@ -36535,12 +34170,7 @@
     "nl": "willen",
     "kind": "verb",
     "en": "to want, desire",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gewild"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "willen",
@@ -36956,12 +34586,7 @@
     "nl": "worden",
     "kind": "verb",
     "en": "to become, to get, to grow, to turn",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "geworden"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "worden",
@@ -37060,16 +34685,7 @@
     "nl": "zacht",
     "kind": "adjective",
     "en": "soft",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "zachter"
-      },
-      {
-        "label": "Superlative",
-        "text": "zachtst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zacht",
@@ -37232,38 +34848,10 @@
     }
   },
   {
-    "nl": "zei",
-    "kind": "verb",
-    "en": "to say, tell (past-tense form)",
-    "forms": [
-      {
-        "label": "Base form",
-        "text": "zeggen"
-      }
-    ],
-    "groups": [],
-    "topic": "Course vocabulary",
-    "dictionary": "zeggen",
-    "id": "course-4d018842d51975cd",
-    "source": {
-      "file": "Deel 1_Les 4_Lied Clouseau_Pronomen_Omcircel het correcte woord.pdf",
-      "location": "p. 1"
-    }
-  },
-  {
     "nl": "zeker",
     "kind": "adjective",
     "en": "certain, sure",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "zekerder"
-      },
-      {
-        "label": "Superlative",
-        "text": "zekerst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zeker",
@@ -37469,16 +35057,7 @@
     "nl": "ziek",
     "kind": "adjective",
     "en": "sick, ill",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "zieker"
-      },
-      {
-        "label": "Superlative",
-        "text": "ziekst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "ziek",
@@ -37511,12 +35090,7 @@
     "nl": "zien",
     "kind": "verb",
     "en": "to see",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gezien"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zien",
@@ -37615,12 +35189,7 @@
     "nl": "zingen",
     "kind": "verb",
     "en": "to sing",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gezongen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zingen",
@@ -37653,12 +35222,7 @@
     "nl": "zinnen",
     "kind": "verb",
     "en": "to contemplate, to plot",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gezonnen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zinnen",
@@ -37705,12 +35269,7 @@
     "nl": "zitten",
     "kind": "verb",
     "en": "to sit",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gezeten"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zitten",
@@ -37861,12 +35420,7 @@
     "nl": "zonnen",
     "kind": "verb",
     "en": "to sunbathe",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gezond"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zonnen",
@@ -37880,16 +35434,7 @@
     "nl": "zonnig",
     "kind": "adjective",
     "en": "sunny",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "zonniger"
-      },
-      {
-        "label": "Superlative",
-        "text": "zonnigst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zonnig",
@@ -38124,16 +35669,7 @@
     "nl": "zwart",
     "kind": "adjective",
     "en": "black",
-    "forms": [
-      {
-        "label": "Comparative",
-        "text": "zwarter"
-      },
-      {
-        "label": "Superlative",
-        "text": "zwartst"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zwart",
@@ -38199,12 +35735,7 @@
     "nl": "zwemmen",
     "kind": "verb",
     "en": "to swim",
-    "forms": [
-      {
-        "label": "Past participle",
-        "text": "gezwommen"
-      }
-    ],
+    "forms": [],
     "groups": [],
     "topic": "Course vocabulary",
     "dictionary": "zwemmen",
@@ -38319,8 +35850,8 @@
     "id": "lesson-62cdb50ec4d16767",
     "nl": "over tien minuten",
     "en": "in ten minutes",
-    "kind": "phrase",
-    "topic": "Daily life",
+    "kind": "preposition",
+    "topic": "Prepositions",
     "source": {
       "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
       "location": "p. 7"
@@ -38332,8 +35863,8 @@
     "id": "lesson-0befefb05b58004e",
     "nl": "over drie kwartier",
     "en": "in forty-five minutes",
-    "kind": "phrase",
-    "topic": "Daily life",
+    "kind": "preposition",
+    "topic": "Prepositions",
     "source": {
       "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
       "location": "p. 8"
@@ -38358,8 +35889,8 @@
     "id": "lesson-83477a2c374e8e30",
     "nl": "tot twaalf uur",
     "en": "until twelve o’clock",
-    "kind": "phrase",
-    "topic": "Daily life",
+    "kind": "preposition",
+    "topic": "Prepositions",
     "source": {
       "file": "Dutch Language and Cultures_Les 14_26-11-26.pdf",
       "location": "p. 10"
@@ -38607,14 +36138,6 @@
       {
         "label": "Present",
         "text": "ik sta klaar"
-      },
-      {
-        "label": "Past",
-        "text": "stond klaar"
-      },
-      {
-        "label": "Past participle",
-        "text": "klaargestaan"
       }
     ],
     "groups": []
@@ -38633,14 +36156,6 @@
       {
         "label": "Present",
         "text": "ik kom binnen"
-      },
-      {
-        "label": "Past",
-        "text": "kwam binnen"
-      },
-      {
-        "label": "Past participle",
-        "text": "binnengekomen"
       }
     ],
     "groups": []
@@ -38672,14 +36187,6 @@
       {
         "label": "Present",
         "text": "ik bereid voor"
-      },
-      {
-        "label": "Past",
-        "text": "bereidde voor"
-      },
-      {
-        "label": "Past participle",
-        "text": "voorbereid"
       }
     ],
     "groups": []
@@ -38698,14 +36205,6 @@
       {
         "label": "Present",
         "text": "ik verplaats"
-      },
-      {
-        "label": "Past",
-        "text": "verplaatste"
-      },
-      {
-        "label": "Past participle",
-        "text": "verplaatst"
       }
     ],
     "groups": []
@@ -38728,7 +36227,7 @@
     "nl": "te huur",
     "en": "for rent",
     "kind": "phrase",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 14"
@@ -38932,14 +36431,6 @@
       {
         "label": "Present",
         "text": "ik bedank"
-      },
-      {
-        "label": "Past",
-        "text": "bedankte"
-      },
-      {
-        "label": "Past participle",
-        "text": "bedankt"
       }
     ],
     "groups": []
@@ -39263,14 +36754,6 @@
       {
         "label": "Present",
         "text": "ik tank"
-      },
-      {
-        "label": "Past",
-        "text": "tankte"
-      },
-      {
-        "label": "Past participle",
-        "text": "getankt"
       }
     ],
     "groups": []
@@ -39289,14 +36772,6 @@
       {
         "label": "Present",
         "text": "ik parkeer"
-      },
-      {
-        "label": "Past",
-        "text": "parkeerde"
-      },
-      {
-        "label": "Past participle",
-        "text": "geparkeerd"
       }
     ],
     "groups": []
@@ -39364,14 +36839,6 @@
       {
         "label": "Present",
         "text": "ik rijd in"
-      },
-      {
-        "label": "Past",
-        "text": "reed in"
-      },
-      {
-        "label": "Past participle",
-        "text": "ingereden"
       }
     ],
     "groups": []
@@ -39390,14 +36857,6 @@
       {
         "label": "Present",
         "text": "ik geloof"
-      },
-      {
-        "label": "Past",
-        "text": "geloofde"
-      },
-      {
-        "label": "Past participle",
-        "text": "geloofd"
       }
     ],
     "groups": []
@@ -39429,14 +36888,6 @@
       {
         "label": "Present",
         "text": "ik krijg"
-      },
-      {
-        "label": "Past",
-        "text": "kreeg"
-      },
-      {
-        "label": "Past participle",
-        "text": "gekregen"
       }
     ],
     "groups": []
@@ -39455,14 +36906,6 @@
       {
         "label": "Present",
         "text": "ik verhuis"
-      },
-      {
-        "label": "Past",
-        "text": "verhuisde"
-      },
-      {
-        "label": "Past participle",
-        "text": "verhuisd"
       }
     ],
     "groups": []
@@ -39481,14 +36924,6 @@
       {
         "label": "Present",
         "text": "ik kies"
-      },
-      {
-        "label": "Past",
-        "text": "koos"
-      },
-      {
-        "label": "Past participle",
-        "text": "gekozen"
       }
     ],
     "groups": []
@@ -39516,7 +36951,7 @@
     "nl": "het balkon",
     "en": "balcony",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 73"
@@ -39534,7 +36969,7 @@
     "nl": "de studio",
     "en": "studio apartment",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 75"
@@ -39570,7 +37005,7 @@
     "nl": "de zolder",
     "en": "attic",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 76"
@@ -39588,7 +37023,7 @@
     "nl": "de eerste verdieping",
     "en": "the first floor above ground level",
     "kind": "phrase",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 76"
@@ -39601,7 +37036,7 @@
     "nl": "het gelijkvloers",
     "en": "ground floor (Belgian Dutch)",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 76"
@@ -39614,7 +37049,7 @@
     "nl": "de kelder",
     "en": "basement, cellar",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 76"
@@ -39632,7 +37067,7 @@
     "nl": "de woonkamer",
     "en": "living room",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 77"
@@ -39650,7 +37085,7 @@
     "nl": "de hal",
     "en": "entrance hall",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 78"
@@ -39668,7 +37103,7 @@
     "nl": "de eetkamer",
     "en": "dining room",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 79"
@@ -39686,7 +37121,7 @@
     "nl": "het terras",
     "en": "terrace, patio",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 79"
@@ -39704,7 +37139,7 @@
     "nl": "de garage",
     "en": "garage",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 79"
@@ -39722,7 +37157,7 @@
     "nl": "de vaatwasmachine",
     "en": "dishwasher",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 80"
@@ -39740,7 +37175,7 @@
     "nl": "de afwasmachine",
     "en": "dishwasher",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 80"
@@ -39758,7 +37193,7 @@
     "nl": "de kleerkast",
     "en": "wardrobe (Belgian Dutch)",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 81"
@@ -39776,7 +37211,7 @@
     "nl": "de trap",
     "en": "stairs, staircase",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 83"
@@ -39794,7 +37229,7 @@
     "nl": "de lift",
     "en": "elevator, lift",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 83"
@@ -39812,7 +37247,7 @@
     "nl": "ik neem de trap",
     "en": "I take the stairs",
     "kind": "phrase",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 83"
@@ -39825,7 +37260,7 @@
     "nl": "ik neem de lift",
     "en": "I take the elevator",
     "kind": "phrase",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 83"
@@ -39838,7 +37273,7 @@
     "nl": "de studentenkamer",
     "en": "student room",
     "kind": "noun",
-    "topic": "Daily life",
+    "topic": "Places",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 84"
@@ -39856,7 +37291,7 @@
     "nl": "rustige buurt",
     "en": "quiet neighborhood",
     "kind": "phrase",
-    "topic": "Daily life",
+    "topic": "Descriptions",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 84"
@@ -39869,7 +37304,7 @@
     "nl": "drukke buurt",
     "en": "busy neighborhood",
     "kind": "phrase",
-    "topic": "Daily life",
+    "topic": "Descriptions",
     "source": {
       "file": "Dutch Language and Cultures_Les 15_01-12-26.pdf",
       "location": "p. 84"

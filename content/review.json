@@ -470,7 +470,7 @@
     ]
   },
   "irregular-verbs": {
-    "title": "Exceptions · common irregular verbs",
+    "title": "Irregular verbs in the present tense",
     "members": [
       "zijn",
       "hebben",
@@ -479,24 +479,24 @@
     ],
     "rows": [
       [
-        "zijn · past participle",
-        "geweest",
-        "been"
+        "zijn",
+        "ik ben; jij bent; hij is; wij zijn",
+        "I am, you are, he is, we are"
       ],
       [
-        "hebben · past participle",
-        "gehad",
-        "had"
+        "hebben",
+        "ik heb; jij hebt; zij heeft; wij hebben",
+        "I have, you have, she has, we have"
       ],
       [
-        "gaan · past participle",
-        "gegaan",
-        "gone"
+        "gaan",
+        "ik ga; jij gaat; hij gaat; wij gaan",
+        "I go, you go, he goes, we go"
       ],
       [
-        "doen · past participle",
-        "gedaan",
-        "done"
+        "doen",
+        "ik doe; jij doet; zij doet; wij doen",
+        "I do, you do, she does, we do"
       ]
     ]
   },
@@ -529,56 +529,40 @@
       ]
     ]
   },
-  "irregular-comparisons": {
-    "title": "Exceptions · irregular comparisons",
-    "members": [
-      "goed",
-      "beter",
-      "best",
-      "graag",
-      "liever",
-      "veel"
-    ],
-    "rows": [
-      [
-        "",
-        "goed; beter; best",
-        "good; better; best"
-      ],
-      [
-        "",
-        "graag; liever; liefst",
-        "gladly; preferably; most willingly"
-      ],
-      [
-        "",
-        "veel; meer; meest",
-        "much or many; more; most"
-      ]
-    ]
-  },
   "modal-inversion": {
     "title": "Exceptions · modal verb inversion",
     "members": [
       "kunnen",
       "willen",
-      "zullen"
+      "zullen",
+      "mogen",
+      "moeten"
     ],
     "rows": [
       [
         "kunnen",
-        "je kunt; kun je?",
-        "you can; can you?"
+        "Jij kunt fietsen. Kun jij fietsen?",
+        "The main verb stays in the infinitive at the end."
       ],
       [
         "willen",
-        "je wilt; wil je?",
-        "you want; do you want?"
+        "Jij wilt koffie drinken. Wil jij koffie drinken?",
+        "With jij after the verb, use wil."
       ],
       [
         "zullen",
-        "je zult; zul je?",
-        "you will; will you?"
+        "Jij zult morgen komen. Morgen zul jij komen.",
+        "With jij after the verb, use zul or zal."
+      ],
+      [
+        "mogen",
+        "Jij mag hier parkeren. Mag jij hier parkeren?",
+        "Mag stays the same."
+      ],
+      [
+        "moeten",
+        "Jij moet vertrekken. Moet jij vertrekken?",
+        "Moet stays the same."
       ]
     ]
   },
@@ -933,6 +917,162 @@
         "Getting upstairs",
         "Ik neem de trap.",
         "I take the stairs."
+      ]
+    ]
+  },
+  "course-negation": {
+    "title": "Negation · niet and geen",
+    "members": [
+      "niet",
+      "geen"
+    ],
+    "rows": [
+      [
+        "Noun",
+        "Ik drink geen koffie.",
+        "I drink no coffee."
+      ],
+      [
+        "Adjective",
+        "De kamer is niet groot.",
+        "The room is not big."
+      ],
+      [
+        "Place",
+        "Ik woon niet in Brussel.",
+        "I do not live in Brussels."
+      ]
+    ]
+  },
+  "course-demonstratives": {
+    "title": "This and that",
+    "members": [
+      "dit",
+      "dat",
+      "deze",
+      "die"
+    ],
+    "rows": [
+      [
+        "het-word",
+        "dit boek; dat boek",
+        "this book; that book"
+      ],
+      [
+        "de-word",
+        "deze kamer; die kamer",
+        "this room; that room"
+      ],
+      [
+        "Plural",
+        "deze boeken; die boeken",
+        "these books; those books"
+      ]
+    ]
+  },
+  "course-pronouns": {
+    "title": "Possession and object pronouns",
+    "members": [
+      "mijn",
+      "mij",
+      "jouw",
+      "jou",
+      "ons",
+      "onze",
+      "hun",
+      "hen"
+    ],
+    "rows": [
+      [
+        "Possession",
+        "mijn boek; ons boek; onze boeken",
+        "my book; our book; our books"
+      ],
+      [
+        "After met",
+        "met mij; met jou; met hen",
+        "with me; with you; with them"
+      ]
+    ]
+  },
+  "course-questions": {
+    "title": "Questions and inversion",
+    "members": [
+      "wonen",
+      "werken",
+      "spreken",
+      "komen",
+      "gaan",
+      "hoe laat",
+      "hoe ver"
+    ],
+    "rows": [
+      [
+        "Statement",
+        "Jij werkt in Leuven.",
+        "Subject before the verb."
+      ],
+      [
+        "Yes/no question",
+        "Werk jij in Leuven?",
+        "Verb before the subject."
+      ],
+      [
+        "Question word",
+        "Waar werk jij?",
+        "Question word, verb, subject."
+      ],
+      [
+        "Time first",
+        "Morgen werk jij in Leuven.",
+        "The verb stays in second position."
+      ]
+    ]
+  },
+  "course-articles": {
+    "title": "De, het and een",
+    "members": [
+      "de",
+      "het",
+      "een",
+      "meisje",
+      "het kind",
+      "de man",
+      "de trein",
+      "de auto",
+      "de koffie",
+      "het bier",
+      "het water",
+      "het fruitsap",
+      "het broodje",
+      "het mes",
+      "de vork"
+    ],
+    "rows": [
+      [
+        "People",
+        "de man; het kind; het meisje",
+        "People usually take de. Learn the exceptions."
+      ],
+      [
+        "Drinks",
+        "de koffie; het bier; het water",
+        "Many drinks take de. Learn the exceptions."
+      ],
+      [
+        "Vehicles",
+        "de auto; de trein",
+        "Vehicles generally take de."
+      ],
+      [
+        "Indefinite singular",
+        "een boek; een krant",
+        "Use een for an unspecified countable thing."
+      ],
+      [
+        "Definite plural",
+        "de boeken; de kranten",
+        "Use de in the plural."
       ]
     ]
   }

@@ -1,5 +1,4 @@
 import vocabulary from '../content/words.json';
-import lessons from '../content/lessons.json';
 import review from '../content/review.json';
 import quizAlternatives from '../content/quiz-alternatives.json';
 import { createQuiz, normalize } from './quiz';
@@ -9,19 +8,16 @@ export { normalize } from './quiz';
 export type Word = (typeof vocabulary)[number];
 export const words = vocabulary;
 const quiz = createQuiz(words, quizAlternatives);
-const quizRevision = 3;
+const quizRevision = 4;
 const groups: Record<string, { title: string; rows: string[][]; members?: string[] }> = review;
-const lessonWords = new Map(Object.entries(lessons).map(([lesson, ids]) => [lesson, new Set(ids)]));
 export const allTopics = 'All topics';
 const legacyWithoutNumbers = 'All except numbers';
 const wordKinds = { Nouns: 'noun', Verbs: 'verb', Adjectives: 'adjective' };
 export const topics = [allTopics, ...Object.keys(wordKinds),
-  ...lessonWords.keys(), ...[...new Set(words.map(word => word.topic))].filter(topic => !(topic in wordKinds))];
+  ...[...new Set(words.map(word => word.topic))].filter(topic => !(topic in wordKinds))];
 
 function matchesTopic(word: Word, topic: string): boolean {
   if (topic === allTopics) return true;
-  const lesson = lessonWords.get(topic);
-  if (lesson) return lesson.has(word.id);
   if (word.topic === 'Numbers') return topic === 'Numbers';
   const kind = wordKinds[topic as keyof typeof wordKinds];
   return kind ? word.kind === kind : word.topic === topic;
@@ -123,10 +119,11 @@ function optionsFor(id: string | undefined, mode: QuestionMode): string[] {
 }
 
 export function selectedTopics(session: Session): string[] {
-  const selection = session.topics ?? (session.topic === allTopics ? [] : [session.topic]);
-  if (!selection.includes(legacyWithoutNumbers)) return selection;
-  const included = selection.filter(topic => topic !== legacyWithoutNumbers && topic !== 'Numbers');
-  return included.length ? included : topics.filter(topic => topic !== allTopics && topic !== 'Numbers');
+  const selection = session.topics ?? [session.topic];
+  const included = selection.filter(topic => topic !== allTopics && topics.includes(topic));
+  if (!selection.includes(legacyWithoutNumbers)) return included;
+  const withoutNumbers = included.filter(topic => topic !== 'Numbers');
+  return withoutNumbers.length ? withoutNumbers : topics.filter(topic => topic !== allTopics && topic !== 'Numbers');
 }
 
 export function createSession(
@@ -267,7 +264,7 @@ export function mergeStudy(study: Study, saved: Study): Study {
 function refreshQueue(session: Session): Session {
   const queue = session.queue.filter(id => getWord(id));
   const currentRemoved = queue[0] !== session.queue[0];
-  const refreshOptions = currentRemoved || (!session.result && session.quizRevision !== quizRevision);
+  const refreshOptions = currentRemoved || session.quizRevision !== quizRevision;
   if (queue.length === session.queue.length && !refreshOptions) return session;
   const size = session.completed
     ? new Set([...session.completed, ...queue]).size
@@ -276,7 +273,7 @@ function refreshQueue(session: Session): Session {
   if (!refreshOptions) return updated;
   return { ...updated, options: optionsFor(queue[0], questionMode(updated)), quizRevision,
     isRetry: session.completed?.includes(queue[0]),
-    selected: undefined, result: undefined };
+    selected: currentRemoved ? undefined : session.selected, result: currentRemoved ? undefined : session.result };
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
